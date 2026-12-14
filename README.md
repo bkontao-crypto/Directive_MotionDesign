@@ -48,7 +48,7 @@ Les fichiers déjà présents dans le dépôt d'origine doivent être conservés
 
 ## Signature de production
 
-Lorsque le projet demande une signature de producteur, utiliser exactement : **MisterDesign 70 76 84 94**.
+Par défaut, ajouter à chaque production la signature de producteur exacte : **MisterDesign 70 76 84 94**. Elle n'est omise que si l'utilisateur demande de la retirer ou si le brief prévoit une autre signature.
 
 ## Système autonome de production (extension V2)
 
@@ -67,7 +67,7 @@ L'extension V2 fait du dépôt un système de directives permanent. Au lieu de r
 - Aucun brief obligatoire ; une seule question à la fois, et seulement si elle est indispensable. Sinon, une hypothèse raisonnable, signalée brièvement.
 - Fidélité à la référence lorsqu'elle est désignée comme modèle ; création libre dans le cas contraire.
 - Contrôle complet du fichier exporté ; aucune réussite déclarée sans preuve vérifiable.
-- Signature `MisterDesign 70 76 84 94` uniquement si elle est demandée ou prévue par le brief.
+- Signature `MisterDesign 70 76 84 94` ajoutée par défaut ; omise seulement si l'utilisateur demande de la retirer ou si le brief prévoit une autre signature.
 - Fichiers originaux jamais écrasés ; confirmation demandée avant toute action irréversible ou publication externe.
 
 L'ordre de priorité décrit plus haut s'applique aussi aux règles permanentes (section 1).

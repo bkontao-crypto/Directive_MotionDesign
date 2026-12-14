@@ -19,7 +19,7 @@
 | 2 | Montrer | Plans détaillés du produit, cadrages propres | Nom et bénéfice principal |
 | 3 | Convaincre | Démonstration ou succession de détails utiles | Arguments exacts du brief |
 | 4 | Convertir | Produit et logo clairement visibles | Appel à l'action et contact |
-| 5 | Clore | Écran final stable, sans surcharge | Logo et signature si demandée |
+| 5 | Clore | Écran final stable, sans surcharge | Logo et signature |
 
 ## Contrôle avant livraison
 

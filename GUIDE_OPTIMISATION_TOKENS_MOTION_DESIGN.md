@@ -143,11 +143,11 @@ Ne pas prétendre avoir exporté, vérifié, publié ou synchronisé un élémen
 
 ## 13. Signature de production
 
-Lorsque le projet demande une signature de producteur, utiliser exactement :
+Ajouter par défaut la signature de producteur, en utilisant exactement :
 
 **MisterDesign 70 76 84 94**
 
-La placer de façon élégante et lisible, sans masquer le contenu principal. Ne pas l'ajouter si l'utilisateur ne la demande pas ou si le brief prévoit une autre signature.
+La placer de façon élégante et lisible, sans masquer le contenu principal. Ne pas l'ajouter si l'utilisateur demande de la retirer ou si le brief prévoit une autre signature.
 
 ## 14. Instruction finale à l'agent IA
 

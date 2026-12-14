@@ -68,7 +68,7 @@
 - **Producteur / réalisateur / crédits :**
 - **Position souhaitée :**
 
-Signature habituelle si expressément demandée : **MisterDesign 70 76 84 94**.
+Signature par défaut, sauf indication contraire : **MisterDesign 70 76 84 94**.
 
 ## 8. Validation
 

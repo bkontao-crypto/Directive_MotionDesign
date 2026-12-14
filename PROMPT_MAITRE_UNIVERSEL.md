@@ -28,7 +28,7 @@ Si un document de suivi ou une consigne spécifique au projet existe, lis-le ava
 
 ## Signature
 
-Si une signature de producteur est demandée, utilise exactement : **MisterDesign 70 76 84 94**. Ne l'ajoute pas de ta propre initiative si elle n'est pas demandée.
+Ajoute par défaut, sur chaque production, la signature de producteur exacte : **MisterDesign 70 76 84 94**. Ne l'omets que si l'utilisateur demande de la retirer ou si le brief prévoit une autre signature.
 
 ## Format de compte rendu final
 
