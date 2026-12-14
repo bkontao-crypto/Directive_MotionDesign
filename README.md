@@ -13,6 +13,17 @@ Référentiel réutilisable pour guider des agents IA dans la conception, la rep
 
 - [`Master-Prompt-Direction-Artistique de production .md`](Master-Prompt-Direction-Artistique%20de%20production%20.md) — master prompt de direction artistique, de reproduction fidèle et de production Motion Design premium.
 
+### Extension V2 — système autonome
+
+- [`PROMPT_DEMARRAGE_UNIQUE.md`](PROMPT_DEMARRAGE_UNIQUE.md) — unique instruction à donner à un nouvel agent.
+- [`AI_SYSTEM/REGLES_PERMANENTES.md`](AI_SYSTEM/REGLES_PERMANENTES.md) — règles applicables à toutes les productions.
+- [`AI_SYSTEM/PROCEDURE_NOUVELLE_PRODUCTION.md`](AI_SYSTEM/PROCEDURE_NOUVELLE_PRODUCTION.md) — déroulement standard d'une mission.
+- [`templates/BRIEF_PROJET_FACULTATIF.md`](templates/BRIEF_PROJET_FACULTATIF.md) — brief court et facultatif.
+- [`workspace/PROJETS/README.md`](workspace/PROJETS/README.md) — organisation de la mémoire de projet.
+- [`README_AJOUT_AU_DEPOT.md`](README_AJOUT_AU_DEPOT.md) — note d'accompagnement de l'extension.
+
+Le brief complet [`templates/BRIEF_PROJET.md`](templates/BRIEF_PROJET.md) reste inchangé : la version courte de l'extension V2 est ajoutée à côté, sous un autre nom, afin de ne remplacer aucun document.
+
 ## Principe directeur
 
 Respecter le brief, les ressources et les références fournis. Optimiser les tokens et le temps d'exécution sans supprimer les contrôles essentiels, sans inventer de validations et sans dénaturer une référence.
@@ -38,3 +49,34 @@ Les fichiers déjà présents dans le dépôt d'origine doivent être conservés
 ## Signature de production
 
 Lorsque le projet demande une signature de producteur, utiliser exactement : **MisterDesign 70 76 84 94**.
+
+## Système autonome de production (extension V2)
+
+L'extension V2 fait du dépôt un système de directives permanent. Au lieu de recoller les consignes à chaque projet, l'agent charge les règles du dépôt une seule fois ; il suffit ensuite d'envoyer la demande et les médias.
+
+### Fonctionnement
+
+1. **Démarrage** : donner à l'agent l'accès au dépôt et, s'il ne peut pas le lire directement, le contenu de [`PROMPT_DEMARRAGE_UNIQUE.md`](PROMPT_DEMARRAGE_UNIQUE.md).
+2. **Chargement** : l'agent lit [`AI_SYSTEM/REGLES_PERMANENTES.md`](AI_SYSTEM/REGLES_PERMANENTES.md), puis le guide et le prompt maître, et consulte la mémoire du projet concerné. Il répond : « Directives Motion Design chargées. »
+3. **Demande** : un message libre accompagné des médias suffit. Le brief est facultatif.
+4. **Production** : l'agent suit [`AI_SYSTEM/PROCEDURE_NOUVELLE_PRODUCTION.md`](AI_SYSTEM/PROCEDURE_NOUVELLE_PRODUCTION.md) : comprendre la demande, clarifier seulement si nécessaire, préparer, produire, puis contrôler et livrer.
+5. **Mémoire de projet** : un sous-dossier par projet dans [`workspace/PROJETS/`](workspace/PROJETS/README.md) (brief, décisions, sources, livraison).
+
+### Principes appliqués par l'agent
+
+- Aucun brief obligatoire ; une seule question à la fois, et seulement si elle est indispensable. Sinon, une hypothèse raisonnable, signalée brièvement.
+- Fidélité à la référence lorsqu'elle est désignée comme modèle ; création libre dans le cas contraire.
+- Contrôle complet du fichier exporté ; aucune réussite déclarée sans preuve vérifiable.
+- Signature `MisterDesign 70 76 84 94` uniquement si elle est demandée ou prévue par le brief.
+- Fichiers originaux jamais écrasés ; confirmation demandée avant toute action irréversible ou publication externe.
+
+L'ordre de priorité décrit plus haut s'applique aussi aux règles permanentes (section 1).
+
+### Limites à connaître
+
+- Un dépôt GitHub conserve les règles mais ne force pas l'agent à les charger : il doit avoir accès au dépôt et être instruit de lire le prompt de démarrage.
+- La mémoire entre sessions dépend de l'outil utilisé. Sans persistance, joindre le dossier du projet lors de la reprise d'une mission.
+
+### Cohabitation avec les documents existants
+
+Les documents du dépôt d'origine (Master Prompt, guide, prompt maître, brief complet, exemple) sont conservés tels quels. Ils ne sont pas fusionnés avec l'extension V2.
