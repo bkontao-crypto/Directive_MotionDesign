@@ -30,3 +30,7 @@ Réaliser le montage et les animations selon les règles permanentes et le guide
 ## Étape 5 — Contrôler et livrer
 
 Visionner et écouter l'export complet. Corriger les défauts, réexporter et vérifier à nouveau. Livrer les fichiers réels et un bref compte rendu factuel.
+
+## Étape 6 — Capitaliser l'expérience
+
+Ajouter une entrée courte et vérifiée à `AI_SYSTEM/MEMOIRE_EXPERIENCES.md` (modèle et règles dans ce fichier) : ce qui a bien fonctionné, les pièges rencontrés, les mesures vérifiées et les limites. Sans accès en écriture au dépôt, remettre l'entrée rédigée à l'utilisateur.

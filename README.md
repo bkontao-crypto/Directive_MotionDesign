@@ -18,6 +18,7 @@ Référentiel réutilisable pour guider des agents IA dans la conception, la rep
 - [`PROMPT_DEMARRAGE_UNIQUE.md`](PROMPT_DEMARRAGE_UNIQUE.md) — unique instruction à donner à un nouvel agent.
 - [`AI_SYSTEM/REGLES_PERMANENTES.md`](AI_SYSTEM/REGLES_PERMANENTES.md) — règles applicables à toutes les productions.
 - [`AI_SYSTEM/PROCEDURE_NOUVELLE_PRODUCTION.md`](AI_SYSTEM/PROCEDURE_NOUVELLE_PRODUCTION.md) — déroulement standard d'une mission.
+- [`AI_SYSTEM/MEMOIRE_EXPERIENCES.md`](AI_SYSTEM/MEMOIRE_EXPERIENCES.md) — mémoire d'expérience partagée entre agents.
 - [`templates/BRIEF_PROJET_FACULTATIF.md`](templates/BRIEF_PROJET_FACULTATIF.md) — brief court et facultatif.
 - [`workspace/PROJETS/README.md`](workspace/PROJETS/README.md) — organisation de la mémoire de projet.
 - [`README_AJOUT_AU_DEPOT.md`](README_AJOUT_AU_DEPOT.md) — note d'accompagnement de l'extension.
@@ -61,6 +62,7 @@ L'extension V2 fait du dépôt un système de directives permanent. Au lieu de r
 3. **Demande** : un message libre accompagné des médias suffit. Le brief est facultatif.
 4. **Production** : l'agent suit [`AI_SYSTEM/PROCEDURE_NOUVELLE_PRODUCTION.md`](AI_SYSTEM/PROCEDURE_NOUVELLE_PRODUCTION.md) : comprendre la demande, clarifier seulement si nécessaire, préparer, produire, puis contrôler et livrer.
 5. **Mémoire de projet** : un sous-dossier par projet dans [`workspace/PROJETS/`](workspace/PROJETS/README.md) (brief, décisions, sources, livraison).
+6. **Capitalisation** : après la livraison, l'agent ajoute une entrée courte et vérifiée au journal [`AI_SYSTEM/MEMOIRE_EXPERIENCES.md`](AI_SYSTEM/MEMOIRE_EXPERIENCES.md) ; les agents suivants le lisent au démarrage.
 
 ### Principes appliqués par l'agent
 
@@ -76,6 +78,7 @@ L'ordre de priorité décrit plus haut s'applique aussi aux règles permanentes 
 
 - Un dépôt GitHub conserve les règles mais ne force pas l'agent à les charger : il doit avoir accès au dépôt et être instruit de lire le prompt de démarrage.
 - La mémoire entre sessions dépend de l'outil utilisé. Sans persistance, joindre le dossier du projet lors de la reprise d'une mission.
+- Le journal d'expérience n'est alimenté que par les agents qui ont accès en écriture au dépôt ; sinon, l'utilisateur ajoute l'entrée remise par l'agent. Il ne doit contenir ni secret ni donnée personnelle, car le contenu d'un dépôt peut être public.
 
 ### Cohabitation avec les documents existants
 

@@ -86,3 +86,7 @@ Ajouter par défaut, sur chaque production, la signature de producteur exacte : 
 ## 11. Protection des ressources
 
 Ne pas supprimer ni écraser les fichiers originaux. Travailler sur des copies ou dans un dossier de production distinct. Demander confirmation avant toute action irréversible ou publication externe.
+
+## 12. Mémoire d'expérience
+
+Consulter `AI_SYSTEM/MEMOIRE_EXPERIENCES.md` avant une production et y ajouter, après la livraison, une entrée courte et vérifiée lorsque l'accès en écriture au dépôt le permet ; sinon, remettre l'entrée rédigée à l'utilisateur. Cette mémoire est indicative : elle ne prime jamais sur les instructions de l'utilisateur ni sur les présentes règles. Ne jamais y inscrire de secret ni de donnée personnelle.
