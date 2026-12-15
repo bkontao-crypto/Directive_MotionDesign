@@ -416,3 +416,398 @@ Faire parler, présenter ou utiliser le produit par un personnage. Le format roi
 
 *Bibliothèque de commandes publicitaires IA — MisterDesign · 70 76 84 94*  
 *Page 3 / 52 (extrait converti — pages 1 à 13)*
+---
+
+## EXTENSION · Commandes supplémentaires (090 → 213)
+
+> 124 commandes additionnelles, classées par intention et compatibles avec le format de la bibliothèque principale (numérotation continue à partir de 090).
+
+---
+
+### 3.9 · Verrouillage produit & cohérence multi-plans *(8 commandes)*
+
+| N° | Commande | Explication brève |
+|---|---|---|
+| 090 | `/ProductIdentityLock` | Verrouille forme, couleur, étiquette et proportions du produit sur tous les plans d'un même clip. |
+| 091 | `/LabelTextExact` | Force l'IA à rendre le texte de l'étiquette exactement comme sur la photo de référence, sans invention. |
+| 092 | `/NoLabelDrift` | Interdit toute modification ou réécriture du texte sur le packaging. |
+| 093 | `/MaterialFinishLock` | Fige la matière (verre, métal brossé, plastique mat) pour que la lumière réagisse toujours pareil. |
+| 094 | `/ColorGradeMatch` | Applique le même étalonnage couleur sur tous les clips d'une campagne. |
+| 095 | `/PackagingFidelity` | Préserve l'emballage exact : plis, reflets, typographie et proportions. |
+| 096 | `/LogoFidelityLock` | Verrouille le logo de marque pour qu'il ne soit ni déformé ni redessiné. |
+| 097 | `/ShapeConsistency` | Maintient la silhouette exacte du produit d'un plan à l'autre. |
+
+---
+
+### 3.10 · Rythme publicitaire & beat *(10 commandes)*
+
+| N° | Commande | Explication brève |
+|---|---|---|
+| 098 | `/HookFirst3Seconds` | Force une accroche visuelle ou verbale dès la première seconde. |
+| 099 | `/BeatCut` | Coupe l'image sur le beat de la musique (cut on beat). |
+| 100 | `/SpeedRamp` | Ralentit puis accélère brusquement pour créer un pic d'attention. |
+| 101 | `/FreezeFrameCTA` | Fige l'image sur le produit + logo + contact à la fin. |
+| 102 | `/EndCardHold` | Maintient l'écran final au moins 2 secondes (coordonnées lisibles). |
+| 103 | `/RhythmSync` | Synchronise les mouvements du produit avec les temps forts de la musique. |
+| 104 | `/DropBeatReveal` | Révèle le produit exactement sur le drop musical. |
+| 105 | `/MultiCutMontage` | Enchaîne plusieurs plans courts sur un rythme rapide. |
+| 106 | `/CountdownReveal` | Compte à rebours visuel avant la révélation du produit. |
+| 107 | `/PulseZoom` | Zoom bref et pulsé synchronisé sur le beat. |
+
+---
+
+### 3.11 · UGC réaliste & crédibilité *(12 commandes)*
+
+| N° | Commande | Explication brève |
+|---|---|---|
+| 108 | `/PhoneSelfieDrift` | Caméra tenue à bout de bras, tremblement naturel, autofocus qui cherche. |
+| 109 | `/NoRingLight` | Interdit le ring light et l'éclairage « glam » artificiel. |
+| 110 | `/ImperfectFraming` | Cadrage légèrement bancal, produit parfois coupé. |
+| 111 | `/NaturalRoomTone` | Son ambiant réel (pas de musique, pas de voix off léchée). |
+| 112 | `/LateSmile` | Sourire qui arrive en retard, expression non performée. |
+| 113 | `/NoPresenterVoice` | Interdit le ton « présentateur » ou « influenceur ». |
+| 114 | `/HandheldShake` | Ajoute un léger tremblement caméra à la main. |
+| 115 | `/WindowLightOnly` | Éclairage uniquement par une fenêtre, lumière naturelle du jour. |
+| 116 | `/EverydayClothes` | Personnage en vêtements ordinaires, pas stylisés. |
+| 117 | `/RoomBackground` | Décor de chambre ou salon banal, pas de studio. |
+| 118 | `/SpontaneousLaugh` | Rire spontané non scénarisé. |
+| 119 | `/CandidGlance` | Regard furtif hors caméra, comme pris sur le vif. |
+
+---
+
+### 3.12 · Luxe & éditorial avancé *(14 commandes)*
+
+| N° | Commande | Explication brève |
+|---|---|---|
+| 120 | `/JewelLighting` | Éclairage latéral doux + rim light + spotlight sur fond sombre. |
+| 121 | `/SlowOrbit` | Orbite lente autour du produit, sans rotation rapide. |
+| 122 | `/MistDrift` | Brume fine qui dérive autour du produit. |
+| 123 | `/ReflectiveSurface` | Surface réfléchissante (marbre, eau, verre) sous le produit. |
+| 124 | `/GoldenHighlight` | Reflets dorés chauds sur les arêtes du produit. |
+| 125 | `/EditorialCloseUp` | Gros plan qui remplit le cadre, sans plan large. |
+| 126 | `/SilkDrape` | Tissu de soie qui glisse autour du produit. |
+| 127 | `/ChampagneLight` | Lumière pétillante et chaleureuse façon champagne. |
+| 128 | `/VelvetBackdrop` | Fond velours sombre, matière riche et profonde. |
+| 129 | `/PearlSheen` | Reflets nacrés subtils sur les surfaces. |
+| 130 | `/CandleGlow` | Lumière de bougie chaude et vacillante. |
+| 131 | `/GoldDust` | Poussière dorée en suspension autour du produit. |
+| 132 | `/PerfumeMistBottle` | Brume de parfum en suspension, gouttelettes fines. |
+| 133 | `/MarblePedestalLux` | Socle en marbre avec veines dorées et éclairage muséal. |
+
+---
+
+### 3.13 · Secteurs & univers de marque *(15 commandes)*
+
+| N° | Commande | Explication brève |
+|---|---|---|
+| 134 | `/RealEstateAd` | Publicité immobilière : extérieur, intérieur, visite fluide. |
+| 135 | `/AutomotiveAd` | Publicité automobile : carrosserie, reflets, mouvement. |
+| 136 | `/FashionEditorialAd` | Publicité mode façon magazine éditorial. |
+| 137 | `/JewelryAd` | Publicité bijoux : macro, éclats, reflets précieux. |
+| 138 | `/WineSpiritsAd` | Publicité vins et spiritueux : verre, reflets, brume. |
+| 139 | `/FitnessAd` | Publicité fitness : mouvement, sueur, énergie. |
+| 140 | `/EducationAd` | Publicité formation : clarté, confiance, résultat. |
+| 141 | `/SaaSAd` | Publicité logiciel en ligne : interface, bénéfice, essai gratuit. |
+| 142 | `/MobileAppAd` | Publicité application mobile : écran, geste, téléchargement. |
+| 143 | `/HealthcareAd` | Publicité santé : propreté, clarté, confiance. |
+| 144 | `/FinanceAd` | Publicité finance : sérieux, chiffres, sécurité. |
+| 145 | `/TravelAd` | Publicité voyage : paysage, évasion, mouvement. |
+| 146 | `/HotelAd` | Publicité hôtel : chambre, service, expérience. |
+| 147 | `/RestaurantAd` | Publicité restaurant : plat, ambiance, convivialité. |
+| 148 | `/NGOAd` | Publicité ONG : émotion, cause, appel au don. |
+
+---
+
+### 3.14 · Production & livraison *(15 commandes)*
+
+| N° | Commande | Explication brève |
+|---|---|---|
+| 149 | `/SafeZoneVertical` | Marge de sécurité pour les zones UI TikTok/Reels (texte jamais coupé). |
+| 150 | `/CaptionsOn` | Sous-titres incrustés lisibles sans le son. |
+| 151 | `/CleanVersion` | Version sans texte pour adaptation ultérieure. |
+| 152 | `/AspectRatioLock` | Verrouille le format (9:16, 16:9, 1:1) sur toute la campagne. |
+| 153 | `/AudioDucking` | Musique baissée automatiquement sous la voix off (−6 dB). |
+| 154 | `/LoudnessNormalize` | Normalise le volume (−14 LUFS réseaux / −23 LUFS TV). |
+| 155 | `/SubtitlesFR` | Sous-titres en français synchronisés. |
+| 156 | `/EndSlateLogo` | Écran de fin avec logo, baseline et contact. |
+| 157 | `/QRCodeEndCard` | Écran final avec QR code scannable. |
+| 158 | `/ExportMP4H264` | Export MP4 H.264 compatible toutes plateformes. |
+| 159 | `/ExportProRes` | Export ProRes pour archive et montage. |
+| 160 | `/ThumbnailFrame` | Extrait la meilleure image pour la miniature. |
+| 161 | `/PosterFrame` | Extrait l'image clé pour l'affiche. |
+| 162 | `/GifLoop` | Boucle courte façon GIF pour réseaux. |
+| 163 | `/CoverFrameLinkedIn` | Image de couverture carrée pour LinkedIn. |
+
+---
+
+### 3.15 · Effets spéciaux & particules *(12 commandes)*
+
+| N° | Commande | Explication brève |
+|---|---|---|
+| 164 | `/ParticleBurst` | Explosion de particules au moment clé. |
+| 165 | `/SparkTrail` | Traînée d'étincelles derrière le produit. |
+| 166 | `/EnergyAura` | Aura énergétique pulsante autour du produit. |
+| 167 | `/LiquidSplash` | Éclaboussure de liquide au ralenti. |
+| 168 | `/SmokeReveal` | Révélation par volute de fumée. |
+| 169 | `/FireIgnite` | Flamme qui s'allume et éclaire le produit. |
+| 170 | `/IceFrost` | Givre qui se forme progressivement sur le produit. |
+| 171 | `/LightningStrike` | Éclair bref qui illumine le produit. |
+| 172 | `/PortalOpen` | Portail dimensionnel qui s'ouvre. |
+| 173 | `/HologramScan` | Scan holographique du produit. |
+| 174 | `/GlitchEffect` | Effet glitch digital ponctuel. |
+| 175 | `/NeonGlowPulse` | Lueur néon pulsée autour du produit. |
+
+---
+
+### 3.16 · Transformations & surréalisme *(12 commandes)*
+
+| N° | Commande | Explication brève |
+|---|---|---|
+| 176 | `/ExplodedViewTech` | Produit désassemblé en pièces flottantes. |
+| 177 | `/ReassemblyReveal` | Pièces qui se réassemblent pour former le produit final. |
+| 178 | `/MorphProduct` | Transformation fluide d'un objet en un autre. |
+| 179 | `/ScaleChange` | Produit qui rétrécit ou grandit de façon surréaliste. |
+| 180 | `/GravityFlip` | Gravité inversée, le produit tombe vers le haut. |
+| 181 | `/TimeFreeze` | Temps figé autour du produit en mouvement. |
+| 182 | `/ReverseAction` | Action jouée à l'envers. |
+| 183 | `/PortalTravel` | Produit qui traverse un portail vers un autre univers. |
+| 184 | `/MirrorWorld` | Reflet dans un miroir qui devient un monde. |
+| 185 | `/FloatingFragments` | Fragments qui flottent et s'agencent autour du produit. |
+| 186 | `/LiquidMetal` | Produit qui se liquéfie puis se reforme. |
+| 187 | `/GrowFromSeed` | Produit qui pousse depuis une graine ou une base. |
+
+---
+
+### 3.17 · Éclairage & photographie avancés *(12 commandes)*
+
+| N° | Commande | Explication brève |
+|---|---|---|
+| 188 | `/RembrandtLight` | Éclairage Rembrandt classique, clair-obscur élégant. |
+| 189 | `/ButterflyLight` | Éclairage papillon symétrique pour le portrait. |
+| 190 | `/SplitLighting` | Lumière divisée entre deux tonalités (chaud/froid). |
+| 191 | `/RimLight` | Contre-jour léger qui détache le produit du fond. |
+| 192 | `/BacklightHalo` | Halo lumineux derrière le produit. |
+| 193 | `/SoftBoxStudio` | Éclairage studio diffus, sans ombre dure. |
+| 194 | `/HardShadowEditorial` | Ombres dures façon éditorial mode. |
+| 195 | `/GoldenHourOutdoor` | Lumière dorée extérieure, fin de journée. |
+| 196 | `/BlueHourMoody` | Ambiance bleue froide de fin de journée. |
+| 197 | `/NeonCityNight` | Néons urbains, ambiance nuit. |
+| 198 | `/VolumetricFog` | Faisceaux lumineux traversant une brume. |
+| 199 | `/CausticsWater` | Reflets ondulés de l'eau sur le produit. |
+
+---
+
+### 3.18 · Caméra & mouvements *(12 commandes)*
+
+| N° | Commande | Explication brève |
+|---|---|---|
+| 200 | `/SlowPushIn` | Poussée lente vers le produit. |
+| 201 | `/DollyZoom` | Zoom simultané avec recul pour un effet vertige. |
+| 202 | `/WhipPan` | Balayage rapide entre deux plans. |
+| 203 | `/CraneUp` | Montée de grue depuis le produit vers le décor. |
+| 204 | `/TrackingSide` | Travelling latéral qui suit le produit. |
+| 205 | `/ArcShot` | Arc de caméra autour du produit. |
+| 206 | `/HandheldFollow` | Suivi à l'épaule, caméra à la main. |
+| 207 | `/MacroDrift` | Dérive très lente en macro. |
+| 208 | `/TopDownFlat` | Vue du dessus totalement plate (flat lay). |
+| 209 | `/DutchAngle` | Angle incliné pour un effet dynamique. |
+| 210 | `/FocusPull` | Passage net/flou entre deux plans. |
+| 211 | `/ParallaxMove` | Mouvement avec parallaxe entre premier et arrière-plan. |
+
+---
+
+### 3.19 · Textures & matières *(12 commandes)*
+
+| N° | Commande | Explication brève |
+|---|---|---|
+| 212 | `/BrushedMetal` | Métal brossé fin, reflets doux. |
+| 213 | `/RawConcrete` | Béton brut, matière architecturale. |
+| 214 | `/NaturalWood` | Bois naturel, veinage visible. |
+| 215 | `/SoftFabric` | Tissu doux avec plis naturels. |
+| 216 | `/LeatherGrain` | Grain de cuir réaliste. |
+| 217 | `/FrostedGlass` | Verre dépoli, transparence douce. |
+| 218 | `/LiquidMetalChrome` | Chrome liquide très réfléchissant. |
+| 219 | `/MatteCeramic` | Céramique mate, toucher doux. |
+| 220 | `/GlossyLacquer` | Laque brillante, reflets nets. |
+| 221 | `/PaperTexture` | Papier texturé, aspect imprimé. |
+| 222 | `/StoneMarble` | Marbre veiné naturel. |
+| 223 | `/CrystalClear` | Cristal pur, transparence parfaite. |
+
+---
+
+### 3.20 · Formats & réseaux sociaux *(12 commandes)*
+
+| N° | Commande | Explication brève |
+|---|---|---|
+| 224 | `/TikTokNative` | Format natif TikTok, vertical, dynamique. |
+| 225 | `/ReelsNative` | Format natif Instagram Reels. |
+| 226 | `/ShortsNative` | Format natif YouTube Shorts. |
+| 227 | `/StoriesNative` | Format Stories vertical avec zones UI respectées. |
+| 228 | `/LinkedInSquare` | Format carré 1:1 professionnel pour LinkedIn. |
+| 229 | `/FacebookFeed` | Format feed Facebook, texte lisible. |
+| 230 | `/TwitterCard` | Format carte Twitter/X. |
+| 231 | `/PinterestPin` | Format vertical Pinterest. |
+| 232 | `/SnapAd` | Format vertical Snapchat. |
+| 233 | `/YouTubePreRoll` | Format 16:9 pré-roll YouTube. |
+| 234 | `/OOHBillboard` | Format affichage grand format horizontal. |
+| 235 | `/BannerSet` | Déclinaison en bannières web (leaderboard, MPU, skyscraper). |
+
+---
+
+### 3.21 · Storytelling & persuasion *(12 commandes)*
+
+| N° | Commande | Explication brève |
+|---|---|---|
+| 236 | `/ProblemAgitateSolution` | Structure classique : problème, agitation, solution. |
+| 237 | `/HeroJourney` | Le client est le héros, la marque le guide. |
+| 238 | `/ThreeActStory` | Structure en trois actes (mise en place, conflit, résolution). |
+| 239 | `/ObjectionHandling` | Traite une objection dans la pub (prix, doute, efficacité). |
+| 240 | `/SocialProof` | Intègre preuve sociale (avis, chiffres, logos clients). |
+| 241 | `/BeforeAfterProof` | Comparaison avant/après comme preuve. |
+| 242 | `/TransformationStory` | Histoire d'une transformation réussie. |
+| 243 | `/BehindTheScenes` | Coulisses de la fabrication ou de la marque. |
+| 244 | `/FounderStory` | Le fondateur raconte l'origine de la marque. |
+| 245 | `/CustomerSuccess` | Mise en avant d'un client satisfait. |
+| 246 | `/UrgencyScarcity` | Crée un sentiment d'urgence ou de rareté. |
+| 247 | `/PriceRevealDrama` | Révélation du prix comme climax émotionnel. |
+
+---
+
+### 3.22 · Humour & ton décalé *(10 commandes)*
+
+| N° | Commande | Explication brève |
+|---|---|---|
+| 248 | `/AbsurdTwist` | Situation absurde puis retournement logique. |
+| 249 | `/DeadpanDelivery` | Ton pince-sans-rire, aucune expression. |
+| 250 | `/Slapstick` | Gag physique, chute, choc. |
+| 251 | `/MemeStyle` | Format mème, texte incrusté. |
+| 252 | `/ParodyAd` | Parodie d'une pub connue. |
+| 253 | `/UnexpectedEnding` | Fin qui surprend le spectateur. |
+| 254 | `/TalkingAnimal` | Animal qui parle ou réagit. |
+| 255 | `/AnimatedObject` | Objet inanimé qui prend vie. |
+| 256 | `/PunVisual` | Jeu de mots visuel. |
+| 257 | `/ExaggeratedReaction` | Réaction exagérée et comique. |
+
+---
+
+### 3.23 · Événements & monumental *(10 commandes)*
+
+| N° | Commande | Explication brève |
+|---|---|---|
+| 258 | `/ConcertStageAd` | Produit sur scène de concert, lumières, foule. |
+| 259 | `/StadiumProjection` | Produit projeté sur un écran de stade géant. |
+| 260 | `/TimesSquareAd` | Produit sur écran géant à Times Square. |
+| 261 | `/CityBillboard` | Affichage géant sur un immeuble. |
+| 262 | `/FestivalBanner` | Bannière de festival, ambiance foule. |
+| 263 | `/GiantDroneShow` | Drone show géant formant le produit. |
+| 264 | `/FireworksReveal` | Feu d'artifice révélant le produit. |
+| 265 | `/CrowdReaction` | Foule qui réagit au produit. |
+| 266 | `/RedCarpetMoment` | Produit sur tapis rouge, flashs, photographes. |
+| 267 | `/LaunchEvent` | Lancement officiel, scène, projecteurs. |
+
+---
+
+### 3.24 · Culture, communauté & identité *(10 commandes)*
+
+| N° | Commande | Explication brève |
+|---|---|---|
+| 268 | `/AfricanHeritage` | Esthétique et motifs inspirés du patrimoine africain. |
+| 269 | `/WaxPattern` | Motifs wax colorés et élégants. |
+| 270 | `/BogolanTexture` | Textures bogolan, teintures naturelles. |
+| 271 | `/KenteStripes` | Rayures kente, couleurs royales. |
+| 272 | `/SaharaLandscape` | Paysage saharien, dunes, lumière chaude. |
+| 273 | `/SahelStyle` | Style sahélien, terre, poussière dorée. |
+| 274 | `/UrbanStreetwear` | Style streetwear urbain, culture de rue. |
+| 275 | `/CraftArtisan` | Mains d'artisan, savoir-faire, matière. |
+| 276 | `/CommunityGathering` | Scène de communauté, convivialité. |
+| 277 | `/FestiveColors` | Explosion de couleurs festives. |
+
+---
+
+### 3.25 · Négatif & garde-fous *(10 commandes)*
+
+| N° | Commande | Explication brève |
+|---|---|---|
+| 278 | `/NoExtraText` | Interdit tout texte non demandé sur l'image. |
+| 279 | `/NoWeirdHands` | Interdit les mains déformées ou à doigts supplémentaires. |
+| 280 | `/NoExtraFingers` | Interdit les doigts en trop sur les mains. |
+| 281 | `/NoDeformation` | Interdit toute déformation du produit ou du corps. |
+| 282 | `/NoDuplication` | Interdit les objets dupliqués ou clones. |
+| 283 | `/NoBlur` | Interdit le flou involontaire. |
+| 284 | `/NoWatermark` | Interdit tout filigrane ou watermark. |
+| 285 | `/NoBrandInvention` | Interdit d'inventer une marque ou un logo. |
+| 286 | `/NoBackgroundNoise` | Nettoie l'arrière-plan des éléments parasites. |
+| 287 | `/NoGarbledText` | Interdit les textes illisibles ou déformés. |
+
+---
+
+### 3.26 · Variantes & déclinaisons *(8 commandes)*
+
+| N° | Commande | Explication brève |
+|---|---|---|
+| 288 | `/ColorVariantWarm` | Variante chaude de la palette (orange/rouge). |
+| 289 | `/ColorVariantCool` | Variante froide de la palette (bleu/cyan). |
+| 290 | `/ColorVariantMono` | Variante monochrome élégante. |
+| 291 | `/SeasonalHoliday` | Variante saisonnière (fêtes, Noël, Ramadan...). |
+| 292 | `/SeasonalSummer` | Variante estivale lumineuse. |
+| 293 | `/SeasonalWinter` | Variante hivernale froide et feutrée. |
+| 294 | `/ShortVersion15s` | Version courte 15 secondes pour réseaux. |
+| 295 | `/Bumper6s` | Version bumper de 6 secondes (logo reveal seul). |
+
+---
+
+### 3.27 · Techniques IA avancées *(10 commandes)*
+
+| N° | Commande | Explication brève |
+|---|---|---|
+| 296 | `/ImageToVideo` | Génère une vidéo à partir de l'image fixe du produit. |
+| 297 | `/TextToVideo` | Génère une vidéo à partir d'un texte descriptif. |
+| 298 | `/ImageToImage` | Retravaille une image existante avec un style. |
+| 299 | `/StyleTransfer` | Applique un style artistique à la scène. |
+| 300 | `/InpaintingClean` | Nettoie une zone de l'image sans toucher au produit. |
+| 301 | `/OutpaintingExtend` | Étend le décor au-delà du cadre de l'image. |
+| 302 | `/Upscale4K` | Étend l'image en 4K haute définition. |
+| 303 | `/FrameInterpolation` | Interpole les images pour une vidéo fluide. |
+| 304 | `/MotionBrush` | Animer une partie précise de l'image (mouvement ciblé). |
+| 305 | `/DepthControl` | Contrôle la profondeur de champ entre produit et décor. |
+
+---
+
+### 3.28 · Combinaisons gagnantes supplémentaires *(10 combos)*
+
+| N° | Combinaison | Usage |
+|---|---|---|
+| 306 | `/HeroProduct + /ProductIdentityLock + /LabelTextExact + /SlowOrbit + /JewelLighting + /NegativePrompt` | Packshot animé « zéro défaut » : le produit reste 100 % fidèle. |
+| 307 | `/UGCFrench + /PhoneSelfieDrift + /NoRingLight + /ImperfectFraming + /NaturalRoomTone + /HookFirst3Seconds + /CaptionsOn` | UGC « vrai client » crédible pour TikTok/Reels. |
+| 308 | `/BrandCampaign + /HookFirst3Seconds + /ProductReveal + /BeatCut + /FreezeFrameCTA + /EndCardHold` | Lancement de marque en teaser 15 s. |
+| 309 | `/PremiumProduct + /JewelLighting + /SlowOrbit + /MistDrift + /ReflectiveSurface + /GoldenHighlight + /EditorialCloseUp + /SlowMotion` | Luxe éditorial (parfum, bijou, mode). |
+| 310 | `/RealEstateAd + /LifestyleAd + /SlowPushIn + /GoldenHourOutdoor` | Immobilier chaleureux. |
+| 311 | `/AutomotiveAd + /OrbitCamera + /CinematicLighting + /SpeedRamp` | Automobile dynamique. |
+| 312 | `/FashionEditorialAd + /EditorialCloseUp + /JewelLighting + /SlowOrbit` | Mode éditoriale. |
+| 313 | `/WineSpiritsAd + /MistDrift + /GoldenHighlight + /SlowPushIn` | Vins et spiritueux. |
+| 314 | `/SaaSAd + /TalkingHead + /CleanBackground + /CaptionsOn + /CTAEndCard` | Logiciel/SaaS avec témoignage. |
+| 315 | `/RestaurantAd + /LifestyleAd + /CinematicLighting + /BeatCut` | Restaurant chaleureux et appétissant. |
+
+---
+
+## 🔧 Commandes de contrôle & négatif universel
+
+À ajouter à la fin de **chaque** prompt produit :
+
+```
+/ProductIdentityLock + /LabelTextExact + /NoExtraText + /NoWeirdHands + /NoDeformation + /NoDuplication + /NoBlur + /NoWatermark
+```
+
+**Version texte :**
+> « Le produit reste 100 % identique à la photo de référence : forme, couleur, étiquette, matière. Aucune invention de texte. Aucune déformation, aucun doigt en trop, aucun doublon, aucun watermark. Mouvements fluides et réalistes. Rendu professionnel, photoréaliste. »
+
+---
+
+## 📌 Règle d'or rappelée
+
+> **Le produit doit rester reconnaissable.** Préserve sa forme, sa marque, son logo, son emballage, ses couleurs et les détails essentiels. Les effets agissent **autour** du produit, jamais **sur** son identité.
+
+---
+
+*Extension de la bibliothèque — MisterDesign · 70 76 84 94 · Édition novembre 2026*
+*124 commandes additionnelles · numérotation 090 → 315 (les combos 306-315 sont des exemples prêts à l'emploi)*
