@@ -811,3 +811,193 @@ Faire parler, présenter ou utiliser le produit par un personnage. Le format roi
 
 *Extension de la bibliothèque — MisterDesign · 70 76 84 94 · Édition novembre 2026*
 *124 commandes additionnelles · numérotation 090 → 315 (les combos 306-315 sont des exemples prêts à l'emploi)*
+---
+
+## EXTENSION 2 · Commandes supplémentaires (316 → 411)
+
+> 96 commandes additionnelles, numérotation continue après le pack précédent (090 → 315).
+> Format identique : `N° · Commande · Explication brève`.
+
+---
+
+### 3.29 · Paramètres techniques natifs (Midjourney / Veo / Seedance) *(12 commandes)*
+
+| N° | Commande | Explication brève |
+|---|---|---|
+| 316 | `--ar 9:16` | Force le format vertical natif pour Reels, TikTok et Shorts. |
+| 317 | `--ar 16:9` | Force le format horizontal natif pour YouTube et sites web. |
+| 318 | `--ar 1:1` | Force le format carré natif pour LinkedIn et Facebook. |
+| 319 | `--s 0` | Réduit la stylisation à zéro : rendu le plus fidèle possible au prompt (produit, photo). |
+| 320 | `--style raw` | Désactive l'embellissement automatique : interprétation littérale du prompt, idéal produit. |
+| 321 | `--no text, watermark, extra fingers` | Négation native : retire texte, filigrane et doigts en trop. |
+| 322 | `--seed <nombre>` | Fixe la graine aléatoire pour reproduire ou varier une génération. |
+| 323 | `--cref <URL>` | Référence personnage : garde le même visage/identité sur plusieurs images. |
+| 324 | `--sref <URL>` | Référence style : applique l'ambiance, les couleurs et la matière d'une image source. |
+| 325 | `--oref <URL>` | Référence objet/personnage (V7) : insère un élément précis dans une nouvelle scène. |
+| 326 | `--motion low` | Mouvement faible : caméra stable, mouvements subtils, visages préservés. |
+| 327 | `--motion high` | Mouvement fort : caméra dynamique, actions marquées (risque d'artefacts). |
+
+---
+
+### 3.30 · Storyboard & composition par depth-map *(8 commandes)*
+
+| N° | Commande | Explication brève |
+|---|---|---|
+| 328 | `/DepthMapStoryboard` | Convertit un storyboard en carte de profondeur (blanc = proche, noir = loin) pour piloter la caméra. |
+| 329 | `/DepthCameraLock` | Verrouille la composition et le placement spatial via la depth-map, sans décrire l'angle en texte. |
+| 330 | `/LookReferenceSeparate` | Sépare la référence « look » (style) de la référence « composition » (depth-map). |
+| 331 | `/StoryboardFirst` | Génère d'abord un storyboard normal, puis le convertit en depth-map (plus fiable que de partir de zéro). |
+| 332 | `/MultiReferenceSeedance` | Utilise 3 références simultanées : style + depth-map + character sheet. |
+| 333 | `/CompositionLock` | Fige la disposition des éléments dans le cadre sur toute la séquence. |
+| 334 | `/CameraPathFromDepth` | Déduit le mouvement caméra depuis la depth-map plutôt que de le décrire en prose. |
+| 335 | `/ShotDriftPrevention` | Empêche les plans de « dériver » d'un clip à l'autre en gardant les mêmes références. |
+
+---
+
+### 3.31 · Cohérence multi-clips & seed *(8 commandes)*
+
+| N° | Commande | Explication brève |
+|---|---|---|
+| 336 | `/SameSeedAllClips` | Utilise le même seed sur tous les clips pour une cohérence visuelle et vocale. |
+| 337 | `/CharacterSheetLock` | Fournit une fiche personnage (face + corps entier) réutilisée à l'identique. |
+| 338 | `/CharacterDescriptionCopy` | Copie-colle la même description de personnage dans chaque prompt, sans la modifier. |
+| 339 | `/VoiceStyleLock` | Fixe le style de voix (timbre, accent, débit) pour tous les dialogues. |
+| 340 | `/ScenePromptGenerator` | Demande à l'IA de générer plusieurs prompts de scène à partir d'une fiche personnage. |
+| 341 | `/ConsistentPacing` | Impose le même rythme de coupe sur tous les clips d'une campagne. |
+| 342 | `/ClipStitching` | Génère deux clips courts (4 s) et les assemble plutôt qu'un seul clip de 8 s. |
+| 343 | `/SingleScenePerPrompt` | Un prompt = une seule scène ; éviter d'enchaîner « A puis B puis C » dans un clip court. |
+
+---
+
+### 3.32 · Dialogue, voix & timing *(10 commandes)*
+
+| N° | Commande | Explication brève |
+|---|---|---|
+| 344 | `/DialogueColonFormat` | Utilise `:` après l'action du locuteur au lieu de guillemets pour éviter que le texte soit rendu à l'image. |
+| 345 | `/NoQuotationMarks` | Interdit les guillemets dans le prompt pour empêcher l'apparition de texte incrusté. |
+| 346 | `/BeatTiming` | Découpe l'action en « beats » (petites étapes, gestes, pauses) pour un timing précis. |
+| 347 | `/PauseBeforeLine` | Insère une pause avant une réplique pour laisser la voix respirer. |
+| 348 | `/LongerClipForDialogue` | Allonge la durée du clip pour que le dialogue ne soit pas compressé ou précipité. |
+| 349 | `/MouthSyncCheck` | Vérifie que la bouche du personnage bouge bien quand le dialogue est prononcé. |
+| 350 | `/VoiceToneSpec` | Spécifie le ton de voix : posé, affirmé, mystérieux, premium, direct. |
+| 351 | `/AccentSpec` | Précise l'accent (français standard, africain francophone, neutre international). |
+| 352 | `/SpeechRateSlow` | Ralentit le débit sur les chiffres et l'email (CTA final). |
+| 353 | `/MicroPauseEmail` | Ajoute une micro-pause après « arobase » dans la lecture de l'email. |
+
+---
+
+### 3.33 · Erreurs fréquentes à éviter *(10 commandes)*
+
+| N° | Commande | Explication brève |
+|---|---|---|
+| 354 | `/NoFirstFrameRedescribe` | Ne pas redécrire la première image : cela confond le modèle et altère le clip. |
+| 355 | `/NoVagueTerms` | Interdit « belle photo », « beau », « bonne lumière » : trop vague pour guider l'IA. |
+| 356 | `/NoContradictions` | Interdit de demander à la fois « lumineux » et « sombre » dans le même prompt. |
+| 357 | `/NoChainedEvents` | Interdit d'enchaîner plusieurs événements distincts dans un clip court. |
+| 358 | `/NoOverloadedPrompt` | Réduit le prompt à 30–60 mots-clés utiles ; au-delà, le focus se dilue. |
+| 359 | `/NoStyleConflict` | Retire les mots de style qui contredisent la référence visuelle fournie. |
+| 360 | `/NoRedundantCharacter` | Ne pas répéter la description du personnage si l'image source le montre déjà. |
+| 361 | `/NoUnstableTiming` | Évite de forcer des timings trop précis (0–3 s) si le modèle ne les gère pas de façon stable. |
+| 362 | `/NoWeakEndpoint` | Vérifie le point final avant d'étendre un clip : une fin faible propage la faiblesse. |
+| 363 | `/NoMultipleCameraMoves` | Un seul mouvement caméra clair par plan, pas trois mouvements simultanés. |
+
+---
+
+### 3.34 · Secteurs complémentaires *(12 commandes)*
+
+| N° | Commande | Explication brève |
+|---|---|---|
+| 364 | `/LuxuryWatchAd` | Publicité montre de luxe : macro, reflets, mécanisme, fond sombre. |
+| 365 | `/CosmeticsAd` | Publicité cosmétique : texture, peau, éclat, macro produit. |
+| 366 | `/SkincareAd` | Publicité soin : fraîcheur, hydratation, douceur, lumière naturelle. |
+| 367 | `/SportswearAd` | Publicité sport : mouvement, énergie, textile technique. |
+| 368 | `/GamingAd` | Publicité jeu vidéo : univers, action, effets, écran. |
+| 369 | `/MusicAlbumAd` | Publicité album/musique : ambiance, artiste, pochettes. |
+| 370 | `/BookLaunchAd` | Publicité livre : objet, papier, lecture, ambiance. |
+| 371 | `/InteriorDesignAd` | Publicité décoration : pièce, matière, lumière, harmonie. |
+| 372 | `/ArchitectureAd` | Publicité architecture : volume, lignes, lumière, matière. |
+| 373 | `/PhotographyServiceAd` | Publicité service photo : coulisses, matériel, résultat. |
+| 374 | `/CoachingAd` | Publicité coaching : confiance, progression, résultat. |
+| 375 | `/HandmadeCraftAd` | Publicité artisanat : mains, matière, savoir-faire, détail. |
+
+---
+
+### 3.35 · Formats publicitaires complémentaires *(10 commandes)*
+
+| N° | Commande | Explication brève |
+|---|---|---|
+| 376 | `/Teaser15s` | Teaser court de 15 secondes pour lancement. |
+| 377 | `/Trailer30s` | Format bande-annonce de 30 secondes avec montée en tension. |
+| 378 | `/Explainer60s` | Vidéo explicative de 60 secondes (problème → solution → preuve → CTA). |
+| 379 | `/Testimonial30s` | Témoignage client structuré en 30 secondes. |
+| 380 | `/Demo60s` | Démonstration produit en 60 secondes. |
+| 381 | `/CountdownAd` | Publicité avec compte à rebours avant offre ou lancement. |
+| 382 | `/SplitScreenAd` | Écran divisé pour comparer deux produits ou deux états. |
+| 383 | `/PictureInPictureAd` | Incrustation d'un écran dans un autre (démo + visage). |
+| 384 | `/LoopingAd` | Publicité conçue pour boucler parfaitement (début = fin). |
+| 385 | `/InteractiveChoiceAd` | Publicité avec choix visuel ou embranchement (version interactive). |
+
+---
+
+### 3.36 · Post-production & finition *(10 commandes)*
+
+| N° | Commande | Explication brève |
+|---|---|---|
+| 386 | `/ColorGradeTealOrange` | Étalonnage cinéma teal & orange (contraste chaud/froid). |
+| 387 | `/ColorGradeWarm` | Étalonnage chaud : oranges, dorés, peaux lumineuses. |
+| 388 | `/ColorGradeCool` | Étalonnage froid : bleus, cyans, ambiance tech. |
+| 389 | `/FilmGrain35mm` | Ajoute un grain de film 35 mm pour un rendu cinéma. |
+| 390 | `/VignetteSoft` | Vignettage doux pour concentrer le regard sur le produit. |
+| 391 | `/LensFlareSubtle` | Flare d'objectif subtil pour un rendu premium. |
+| 392 | `/DepthOfFieldShallow` | Faible profondeur de champ : produit net, fond flou. |
+| 393 | `/MotionBlurNatural` | Flou de mouvement naturel sur les actions rapides. |
+| 394 | `/ChromaticAberration` | Légère aberration chromatique pour un look objectif réel. |
+| 395 | `/SoundDesignWhoosh` | Ajoute un whoosh de transition synchronisé. |
+
+---
+
+### 3.37 · Accessibilité & inclusion *(6 commandes)*
+
+| N° | Commande | Explication brève |
+|---|---|---|
+| 396 | `/DiverseCasting` | Personnages variés en âge, genre et origine. |
+| 397 | `/RealBodyShapes` | Corps réalistes et variés, sans retouche excessive. |
+| 398 | `/AccessibleContrast` | Contraste texte/fond suffisant pour la lisibilité. |
+| 399 | `/LargeTextMobile` | Texte à l'écran assez grand pour être lu sur mobile. |
+| 400 | `/CaptionsAlways` | Sous-titres systématiques pour les contenus sans son. |
+| 401 | `/AltTextDescription` | Génère une description alt-text du visuel pour l'accessibilité. |
+
+---
+
+### 3.38 · Combinaisons gagnantes · second lot *(10 combos)*
+
+| N° | Combinaison | Usage |
+|---|---|---|
+| 402 | `/DepthMapStoryboard + /LookReferenceSeparate + /MultiReferenceSeedance + /CompositionLock` | Storyboard depth-map + look séparé : contrôle total de la caméra sans prose. |
+| 403 | `/SameSeedAllClips + /CharacterSheetLock + /VoiceStyleLock + /ConsistentPacing` | Cohérence personnage + voix + rythme sur toute une campagne. |
+| 404 | `/DialogueColonFormat + /NoQuotationMarks + /BeatTiming + /LongerClipForDialogue` | Dialogue propre, sans texte parasite, avec un timing naturel. |
+| 405 | `/LuxuryWatchAd + /MacroProduct + /JewelLighting + /SlowOrbit + /ColorGradeWarm` | Montre de luxe : macro, lumière bijou, orbite lente, étalonnage chaud. |
+| 406 | `/CosmeticsAd + /SkincareAd + /ReflectiveSurface + /SoftBoxStudio + /DepthOfFieldShallow` | Cosmétique/soin : surface réfléchissante, studio doux, fond flou. |
+| 407 | `/Teaser15s + /HookFirst3Seconds + /DropBeatReveal + /FreezeFrameCTA + /EndCardHold` | Teaser 15 s : accroche, drop, figé CTA, maintien écran final. |
+| 408 | `/LoopingAd + /BeatCut + /RhythmSync + /NoChainedEvents` | Pub bouclable, calée sur le beat, sans événements enchaînés. |
+| 409 | `/ColorGradeTealOrange + /FilmGrain35mm + /LensFlareSubtle + /VignetteSoft` | Finition cinéma : teal & orange, grain, flare, vignette. |
+| 410 | `/DiverseCasting + /RealBodyShapes + /AccessibleContrast + /CaptionsAlways` | Campagne inclusive et accessible. |
+| 411 | `/ProductIdentityLock + /NoFirstFrameRedescribe + /NoVagueTerms + /NoChainedEvents + /NoMultipleCameraMoves` | Prompt « zéro erreur » : produit verrouillé, pas de redescription, pas de vague, un seul mouvement. |
+
+---
+
+## 🔧 Rappel · Prompt « zéro défaut » universel
+
+À ajouter en fin de **chaque** prompt produit :
+
+```
+/ProductIdentityLock + /LabelTextExact + /NoExtraText + /NoWeirdHands + /NoDeformation + /NoDuplication + /NoBlur + /NoWatermark + /NoFirstFrameRedescribe + /NoVagueTerms
+```
+
+**Version texte :**
+> « Le produit reste 100 % identique à la photo de référence : forme, couleur, étiquette, matière. Aucune invention de texte. Aucune déformation, aucun doigt en trop, aucun doublon, aucun watermark. Ne pas redécrire la première image. Mouvements fluides et réalistes. Rendu professionnel, photoréaliste. »
+
+---
+
+*Extension 2 de la bibliothèque — MisterDesign · 70 76 84 94 · Édition novembre 2026*
+*96 commandes additionnelles · numérotation 316 → 411*
