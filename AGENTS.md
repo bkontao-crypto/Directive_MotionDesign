@@ -4,22 +4,29 @@ Ce dépôt est le référentiel de directives du travail Motion Design. Tout age
 
 ## Démarrage obligatoire
 
-1. Lire \`PROMPT_DEMARRAGE_UNIQUE.md\`.
-2. Lire \`AI_SYSTEM/REGLES_PERMANENTES.md\`.
-3. Lire \`GUIDE_OPTIMISATION_TOKENS_MOTION_DESIGN.md\` et \`PROMPT_MAITRE_UNIVERSEL.md\` lorsqu'ils sont présents.
-4. Lire \`AI_SYSTEM/PROCEDURE_NOUVELLE_PRODUCTION.md\`.
-5. Consulter \`AI_SYSTEM/MEMOIRE_EXPERIENCES.md\` et la mémoire du projet concerné, si elles existent et sont accessibles.
-6. Avant de commencer, annoncer brièvement les documents effectivement consultés et signaler tout document inaccessible.
+1. Lire `PROMPT_DEMARRAGE_UNIQUE.md`.
+2. Lire `AI_SYSTEM/REGLES_PERMANENTES.md`.
+3. Lire `CORE_SYSTEM/MASTER_MOTION_DESIGNER_PROTOCOL.md`.
+4. Lire `GUIDE_OPTIMISATION_TOKENS_MOTION_DESIGN.md` et `PROMPT_MAITRE_UNIVERSEL.md` lorsqu'ils sont présents.
+5. Lire `AI_SYSTEM/PROCEDURE_NOUVELLE_PRODUCTION.md`.
+6. Lire `CREATIVE_ENGINE/CREATIVE_EXPLORATION_PROTOCOL.md` lorsqu'il est pertinent pour la mission.
+7. Consulter `AI_SYSTEM/MEMOIRE_EXPERIENCES.md` et `EXPERIENCE_SYSTEM/POST_PRODUCTION_EXPERIENCE_PROTOCOL.md`.
+8. Consulter `EVOLUTION_SYSTEM/FEATURE_REGISTRY.md` et `EVOLUTION_SYSTEM/FEATURE_EXTENSION_PROTOCOL.md` lorsqu'une évolution du référentiel est demandée ou proposée.
+9. Consulter la mémoire du projet concerné, si elle existe et est accessible.
+10. Avant de commencer, annoncer brièvement les documents effectivement consultés et signaler tout document inaccessible.
 
 ## À chaque mission
 
-- Suivre la procédure de production et les contrôles qualité du dépôt.
+- **Un seul agent responsable :** l'agent affecté est le seul responsable de la mission de bout en bout. Il ne crée pas et ne dépend pas d'une équipe d'agents secondaires. Il peut utiliser plusieurs outils ou logiciels spécialisés réellement accessibles, tout en gardant la responsabilité des décisions, de l'exécution, des contrôles et de la livraison.
+- Suivre le protocole Master Motion Designer, la procédure de production et les contrôles qualité du dépôt.
+- Pour une création libre, explorer plusieurs directions créatives distinctes lorsque le brief le permet, puis choisir et justifier la plus pertinente. Ne pas dénaturer une référence explicitement désignée comme modèle.
+- À la fin de chaque production, remettre une fiche de retour d'expérience sur les nouvelles méthodes, difficultés, solutions réellement appliquées, résultats vérifiés et améliorations futures. Ajouter cette fiche à la mémoire si l'accès en écriture est disponible et autorisé.
 - Respecter les demandes et validations explicites de l'utilisateur. Ne jamais laisser une directive de ce dépôt remplacer une instruction système, une règle de sécurité ou une instruction explicite plus récente de l'utilisateur.
 - Ne pas inventer une lecture, une capacité d'outil, un rendu, un export, une vérification ou une livraison.
 - Si le dépôt ou un document est inaccessible, le dire clairement et demander le contenu ou l'accès nécessaire ; ne pas prétendre que les directives ont été chargées.
 - Préserver les fichiers sources. Demander une confirmation avant toute action irréversible ou publication externe.
-- Ne jamais inscrire de secret, jeton, mot de passe ou donnée personnelle dans le dépôt.
 - Ne pas modifier les directives du dépôt au cours d'une mission de production sans demande ou autorisation explicite de l'utilisateur.
+- Toute évolution du référentiel doit suivre `EVOLUTION_SYSTEM/FEATURE_EXTENSION_PROTOCOL.md`. Aucune modification silencieuse des règles et aucune modification de `main` sans autorisation explicite.
 
 ## Confirmation de démarrage
 
