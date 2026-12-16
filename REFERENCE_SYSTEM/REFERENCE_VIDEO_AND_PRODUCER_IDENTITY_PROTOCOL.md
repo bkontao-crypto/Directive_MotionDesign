@@ -92,3 +92,8 @@ Avant d'intégrer un logo visible dans la vidéo de référence ou demandé dans
 ## 10. Format par défaut
 
 En l'absence d'une consigne de format, préparer le master en vertical TikTok 9:16, 1080 × 1920. Une référence de format différent ne remplace pas automatiquement cette valeur par défaut : suivre le brief explicite, ou demander confirmation si le ratio est déterminant pour la fidélité de la référence.
+
+
+## Analyse de référence destinée à une reconstruction future
+
+Lorsque la finalité de la référence est de créer un guide réutilisable pour de futurs agents, appliquer `MOTION_REFERENCE_INTELLIGENCE/README.md` et ses protocoles. MRI produit un rapport Markdown durable, pas une vidéo finale. La référence originale et ses dérivés ne sont pas archivés dans le dépôt. Le degré de fidélité, les droits, les observations, les estimations et les inconnues doivent être documentés. La règle de branche par référence et l'absence de fusion automatique sont définies dans `MOTION_REFERENCE_INTELLIGENCE/BRANCH_WORKFLOW.md`.
