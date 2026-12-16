@@ -49,3 +49,12 @@ Ce journal décrit les changements apportés aux directives. Il ne remplace pas 
 - Définition du format par défaut TikTok vertical 9:16, 1080 × 1920, sauf instruction contraire, avec recomposition dédiée pour les autres plateformes.
 - Mise à jour des instructions de démarrage, du prompt permanent, du protocole central, des documents de ressources et de l'identité sociale.
 - Statut : documenté sur la branche de travail ; non fusionné dans main, en attente de revue du propriétaire.
+
+## 2026-12-16 — Excellence créative, clarification interactive et dossiers producteur
+
+- Ajout du protocole impératif `CREATIVE_ENGINE/INTERACTIVE_BRIEF_AND_CREATIVE_EXCELLENCE.md`.
+- Clarifications présentées sous forme de formulaires compacts à choix recommandés, avec champ libre pour la réponse personnelle de l'utilisateur.
+- Exigence de recherche, d'expérimentation et d'innovation au-delà des seules connaissances déjà inscrites dans le dépôt.
+- Standard créatif renforcé : accroche visuelle dès la première seconde, mouvements intentionnels, captivants et storyboard intégral, timecodé et sans omission.
+- Création des dossiers `Photo du producteur ou  tu peux proposer/` et `Les Logos/`, avec règles d'inventaire, de sélection des variantes et de protection des fichiers personnels.
+- Instructions permanentes et registre F-014 actualisés. Ces changements restent sur la branche de travail, non fusionnés dans `main`.
