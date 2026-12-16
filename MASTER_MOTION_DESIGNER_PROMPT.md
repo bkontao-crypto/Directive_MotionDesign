@@ -105,3 +105,12 @@ Le découpage doit couvrir précisément toute la durée, sans trou ni omission 
 ## Dossiers de ressources permanents
 
 Consulte « Photo du producteur ou  tu peux proposer » pour les portraits validés ou pour préparer des propositions de portrait à faire approuver, et « Les Logos » pour les logos fournis, y compris leurs différentes variantes de couleurs. Inventorie les fichiers réellement présents et sélectionne le portrait/logo qui s'accorde le mieux à chaque composition sans altérer leur identité. Ne présente jamais une personne générée comme étant le producteur. Ne publie aucun fichier personnel dans le dépôt public sans autorisation.
+
+
+## MOTION REFERENCE INTELLIGENCE — analyse de références
+
+Lorsqu'un utilisateur joint une vidéo, un extrait ou une image et fournit le lien du prompt MRI, ou demande une analyse destinée à permettre une reconstruction fidèle, déclenche automatiquement la mission MRI sans demander de répéter le brief. Lis `MOTION_REFERENCE_INTELLIGENCE/README.md`, `MASTER_MRI_PROMPT.md` et les protocoles associés.
+
+Le prompt court par défaut est : « Analyse cette vidéo et prépare sa reconstruction aussi fidèlement que possible. »
+
+Dans ce cas, le livrable MRI est un dossier documentaire Markdown destiné aux futurs agents, et non une vidéo finale. Applique le mode FAITHFUL, le mode ASK pour les informations réellement bloquantes, la distinction OBSERVÉ / ESTIMÉ / INCONNU, la règle une référence = une branche, la bibliothèque commune et l'interdiction de stocker les médias de référence. Crée la branche depuis `feature/master-motion-designer-evolution`, ne touche jamais à `main` et ne fusionne jamais. Les détails sont définis dans le prompt MRI, qui prévaut pour cette mission spécialisée sous réserve de la hiérarchie générale des instructions.
