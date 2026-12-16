@@ -33,6 +33,8 @@ Le brief structuré est facultatif. Selon le projet, l'utilisateur peut transmet
 
 L'agent doit inventorier les fichiers accessibles, analyser leur contenu avec les outils disponibles, signaler les limites et préserver les originaux. Il ne doit jamais prétendre avoir analysé un fichier inaccessible.
 
+Voir [`SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md`](SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md) pour la règle automatique des appels sociaux sur chaque vidéo.
+
 Voir [`RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md`](RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md), le [protocole vidéo de référence et identité du producteur](REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md) et le [modèle facultatif d'inventaire](templates/INVENTAIRE_RESSOURCES.md).
 
 ### Référence vidéo et signature du producteur
@@ -49,6 +51,7 @@ L'utilisateur peut aussi fournir une vidéo de référence, son portrait et son 
 - [`PROMPT_MAITRE_UNIVERSEL.md`](PROMPT_MAITRE_UNIVERSEL.md) — méthode universelle de production.
 - [`RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md`](RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md) — analyse des pièces jointes et médias.
 - [`REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md`](REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md) — vidéo de référence, portrait, logo, apparitions du producteur et ratios.
+- [`SOCIAL_GROWTH_SYSTEM/`](SOCIAL_GROWTH_SYSTEM/) — CTA sociaux automatiques, cadence de 30 secondes, textes, branding, comptes et contrôle qualité.
 - [`templates/INVENTAIRE_RESSOURCES.md`](templates/INVENTAIRE_RESSOURCES.md) — inventaire facultatif.
 - [`AI_SYSTEM/REGLES_PERMANENTES.md`](AI_SYSTEM/REGLES_PERMANENTES.md) — règles permanentes.
 - [`AI_SYSTEM/PROCEDURE_NOUVELLE_PRODUCTION.md`](AI_SYSTEM/PROCEDURE_NOUVELLE_PRODUCTION.md) — déroulement standard.
@@ -59,6 +62,12 @@ L'utilisateur peut aussi fournir une vidéo de référence, son portrait et son 
 - [`EVOLUTION_SYSTEM/FEATURE_REGISTRY.md`](EVOLUTION_SYSTEM/FEATURE_REGISTRY.md) — registre des fonctionnalités.
 - [`GUIDE_OPTIMISATION_TOKENS_MOTION_DESIGN.md`](GUIDE_OPTIMISATION_TOKENS_MOTION_DESIGN.md) — méthode et optimisation.
 - [`templates/BRIEF_PROJET.md`](templates/BRIEF_PROJET.md) — modèle de brief facultatif.
+
+## Social Growth System — règle générale
+
+Chaque vidéo comprend automatiquement un appel final à suivre/s'abonner à Mister Design sur Facebook et TikTok. Si la durée totale dépasse 30 secondes, des rappels intermédiaires sont prévus à intervalles d'environ 30 secondes, avec adaptation aux respirations du récit. La règle n'est désactivée que si l'utilisateur le demande explicitement pour cette production. Le système ne fabrique jamais de faux identifiants, liens ou QR codes. Les CTA sont storyboardés et inclus dans la durée totale du master.
+
+Les protocoles sont dans `SOCIAL_GROWTH_SYSTEM/` : protocole maître, timing, bibliothèque de textes, animation/branding, configuration des comptes et contrôle qualité.
 
 ## Cycle d'une production
 
