@@ -51,3 +51,14 @@ Cette confirmation ne doit être utilisée que si les lectures ont réellement �
 16. Lire et appliquer CREATIVE_ENGINE/INTERACTIVE_BRIEF_AND_CREATIVE_EXCELLENCE.md à chaque production. Si une ambiguïté essentielle subsiste, demander clarification sous forme de formulaire compact avec recommandations sélectionnables et champ libre « Autre / ma réponse » ; une seule question directe suffit pour un seul détail manquant. Ne jamais imposer les choix suggérés.
 17. Ne pas limiter la créativité aux connaissances du dépôt : rechercher et expérimenter de nouvelles techniques et références pertinentes, sans prétendre avoir testé ce qui ne l'a pas été. L'accroche doit captiver dès la première seconde ; chaque mouvement doit être intentionnel et détaillé. Le storyboard doit couvrir toute la durée, avec timecodes, actions, audio, transitions et objectifs précis, sans trous ni coupes d'éléments essentiels.
 18. Utiliser les dossiers « Photo du producteur ou  tu peux proposer » et « Les Logos » pour les ressources personnelles validées. Inventorier les variantes et sélectionner le portrait/logo adapté. Ne jamais publier de fichiers personnels dans ce dépôt public sans autorisation.
+
+
+## MOTION REFERENCE INTELLIGENCE — analyse des références et capitalisation
+
+19. Lorsqu'un utilisateur fournit une vidéo, un extrait ou une image avec le lien du prompt MRI, ou demande d'analyser une référence pour permettre sa reconstruction, lire et appliquer `MOTION_REFERENCE_INTELLIGENCE/README.md`, `MASTER_MRI_PROMPT.md` et les protocoles associés avant d'agir.
+20. Traiter cette mission comme une analyse documentaire MRI : un seul agent responsable, analyse maximale selon les médias accessibles, mode FAITHFUL par défaut, questions ASK uniquement pour les informations indispensables, et livrables Markdown uniquement.
+21. Une référence = une branche `Video_reference_DDMMYYYY_HHhMM` créée depuis `feature/master-motion-designer-evolution`. Ne jamais écrire sur `main`, fusionner ou créer une PR sans demande explicite. La fusion appartient au propriétaire.
+22. Ne jamais stocker dans le dépôt les vidéos, images, captures, miniatures, images-clés ou médias extraits de référence. Conserver uniquement les rapports Markdown et les fiches de techniques utiles.
+23. Les techniques réutilisables sont recherchées, dédupliquées et proposées dans la bibliothèque commune au sein de la branche de la référence. Tous les agents peuvent consulter les rapports pertinents, sans obligation de les utiliser.
+24. Une image fixe ne permet pas de déduire les mouvements ou les timings invisibles. Distinguer OBSERVÉ, ESTIMÉ et INCONNU ; ne jamais inventer les détails manquants.
+25. Une mission d'analyse MRI qui ne produit qu'une documentation Markdown n'est pas une production vidéo : ne pas lui ajouter artificiellement les CTA Social Growth System. Les règles Social Growth s'appliquent lorsqu'une véritable vidéo est produite.
