@@ -45,3 +45,10 @@ Ajouter ici uniquement les propositions réellement formulées. Ne pas inventer 
 | F-013 | Recherche obligatoire des logos officiels des entités existantes, interdiction d'inventer un logo tiers présenté comme authentique, création de remplacement uniquement après autorisation explicite ; format vidéo par défaut TikTok vertical 9:16 sauf avis contraire | BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md | Documenté |
 
 | F-014 | Clarification interactive avec recommandations et champ libre ; innovation au-delà du dépôt ; accroche impérative dès la première seconde ; animation intentionnelle et storyboard intégral précis ; dossiers permanents pour portrait du producteur et variantes de logos | `CREATIVE_ENGINE/INTERACTIVE_BRIEF_AND_CREATIVE_EXCELLENCE.md`, `Photo du producteur ou  tu peux proposer/`, `Les Logos/` | Documenté |
+
+ 
+## Capacité MRI ajoutée
+
+| ID | Capacité | Source | Statut |
+|---|---|---|---|
+| F-015 | MOTION REFERENCE INTELLIGENCE : analyse détaillée de vidéos/images de référence, rapports Markdown de reconstruction, une branche par référence, propositions de techniques réutilisables et bibliothèque consultable par tous les agents | `MOTION_REFERENCE_INTELLIGENCE/`, `MODEL_LIBRARY/` | Documenté — tests pratiques à réaliser |
