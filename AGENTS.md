@@ -16,7 +16,7 @@ Ce dépôt est le référentiel de directives du travail Motion Design. Tout age
 10. Consulter `AI_SYSTEM/MEMOIRE_EXPERIENCES.md` et `EXPERIENCE_SYSTEM/POST_PRODUCTION_EXPERIENCE_PROTOCOL.md`.
 11. Consulter `EVOLUTION_SYSTEM/FEATURE_REGISTRY.md` et `EVOLUTION_SYSTEM/FEATURE_EXTENSION_PROTOCOL.md` lorsqu'une évolution du référentiel est demandée ou proposée.
 12. Consulter la mémoire du projet concerné, si elle existe et est accessible.
-12. Avant de commencer, annoncer brièvement les documents effectivement consultés et signaler tout document inaccessible.
+13. Avant de commencer, annoncer brièvement les documents effectivement consultés et signaler tout document inaccessible.
 
 ## À chaque mission
 
