@@ -20,6 +20,18 @@
 
 Statuts possibles : reçu, analysé, utilisé, doublon, illisible, non pris en charge, à clarifier.
 
+## Vidéo de référence et identité du producteur (facultatif)
+- Vidéo de référence :
+- Type de référence : inspiration / style à suivre / reproduction autorisée
+- Timecodes et apparitions à étudier :
+- Portrait du producteur :
+- Logo du producteur :
+- Nom et fonction exacts à afficher :
+- Apparitions souhaitées : début / récurrentes / conclusion / autre
+- Ratio principal : 9:16 / 16:9 / 1:1 / 4:5 / autre
+- Déclinaisons nécessaires :
+- Autorisation d'utilisation du portrait et du logo confirmée :
+
 ## Éléments obligatoires
 - Textes exacts :
 - Logo / identité visuelle :
