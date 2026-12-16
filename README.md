@@ -33,7 +33,11 @@ Le brief structuré est facultatif. Selon le projet, l'utilisateur peut transmet
 
 L'agent doit inventorier les fichiers accessibles, analyser leur contenu avec les outils disponibles, signaler les limites et préserver les originaux. Il ne doit jamais prétendre avoir analysé un fichier inaccessible.
 
-Voir [`RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md`](RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md) et le [modèle facultatif d'inventaire](templates/INVENTAIRE_RESSOURCES.md).
+Voir [`RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md`](RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md), le [protocole vidéo de référence et identité du producteur](REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md) et le [modèle facultatif d'inventaire](templates/INVENTAIRE_RESSOURCES.md).
+
+### Référence vidéo et signature du producteur
+
+L'utilisateur peut aussi fournir une vidéo de référence, son portrait et son logo. L'agent analyse le rythme et les apparitions du producteur, puis peut intégrer son image progressivement et terminer par une signature de marque validée. Le protocole protège l'identité du portrait, l'intégrité du logo et distingue l'inspiration d'une reproduction. Les formats verticaux 9:16, horizontaux 16:9, carrés et autres ratios sont planifiés selon la diffusion ; les déclinaisons multiples nécessitent une recomposition dédiée.
 
 ## Documents principaux
 
@@ -44,6 +48,7 @@ Voir [`RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md`](RESOURCE_SYSTEM/R
 - [`PROMPT_DEMARRAGE_UNIQUE.md`](PROMPT_DEMARRAGE_UNIQUE.md) — procédure de chargement et de lancement.
 - [`PROMPT_MAITRE_UNIVERSEL.md`](PROMPT_MAITRE_UNIVERSEL.md) — méthode universelle de production.
 - [`RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md`](RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md) — analyse des pièces jointes et médias.
+- [`REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md`](REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md) — vidéo de référence, portrait, logo, apparitions du producteur et ratios.
 - [`templates/INVENTAIRE_RESSOURCES.md`](templates/INVENTAIRE_RESSOURCES.md) — inventaire facultatif.
 - [`AI_SYSTEM/REGLES_PERMANENTES.md`](AI_SYSTEM/REGLES_PERMANENTES.md) — règles permanentes.
 - [`AI_SYSTEM/PROCEDURE_NOUVELLE_PRODUCTION.md`](AI_SYSTEM/PROCEDURE_NOUVELLE_PRODUCTION.md) — déroulement standard.
