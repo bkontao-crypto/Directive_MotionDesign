@@ -4,21 +4,25 @@ Ce dépôt est le référentiel de directives du travail Motion Design. Tout age
 
 ## Démarrage obligatoire
 
-1. Lire `PROMPT_DEMARRAGE_UNIQUE.md`.
-2. Lire `AI_SYSTEM/REGLES_PERMANENTES.md`.
-3. Lire `CORE_SYSTEM/MASTER_MOTION_DESIGNER_PROTOCOL.md`.
-4. Lire `GUIDE_OPTIMISATION_TOKENS_MOTION_DESIGN.md` et `PROMPT_MAITRE_UNIVERSEL.md` lorsqu'ils sont présents.
-5. Lire `AI_SYSTEM/PROCEDURE_NOUVELLE_PRODUCTION.md`.
-6. Lire `CREATIVE_ENGINE/CREATIVE_EXPLORATION_PROTOCOL.md` lorsqu'il est pertinent pour la mission.
-7. Consulter `AI_SYSTEM/MEMOIRE_EXPERIENCES.md` et `EXPERIENCE_SYSTEM/POST_PRODUCTION_EXPERIENCE_PROTOCOL.md`.
-8. Consulter `EVOLUTION_SYSTEM/FEATURE_REGISTRY.md` et `EVOLUTION_SYSTEM/FEATURE_EXTENSION_PROTOCOL.md` lorsqu'une évolution du référentiel est demandée ou proposée.
-9. Consulter la mémoire du projet concerné, si elle existe et est accessible.
-10. Avant de commencer, annoncer brièvement les documents effectivement consultés et signaler tout document inaccessible.
+1. Lire `MASTER_MOTION_DESIGNER_PROMPT.md` : prompt général permanent à appliquer sans demander à l'utilisateur de le recopier.
+2. Lire `PROMPT_DEMARRAGE_UNIQUE.md`.
+3. Lire `AI_SYSTEM/REGLES_PERMANENTES.md`.
+4. Lire `CORE_SYSTEM/MASTER_MOTION_DESIGNER_PROTOCOL.md`.
+5. Lire `GUIDE_OPTIMISATION_TOKENS_MOTION_DESIGN.md` et `PROMPT_MAITRE_UNIVERSEL.md` lorsqu'ils sont présents.
+6. Lire `AI_SYSTEM/PROCEDURE_NOUVELLE_PRODUCTION.md`.
+7. Lire `RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md` pour toute mission comportant des ressources ou pièces jointes.
+8. Lire `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md` lorsqu'une vidéo de référence, un portrait ou un logo de producteur est fourni.
+9. Lire `CREATIVE_ENGINE/CREATIVE_EXPLORATION_PROTOCOL.md` lorsqu'il est pertinent pour la mission.
+10. Consulter `AI_SYSTEM/MEMOIRE_EXPERIENCES.md` et `EXPERIENCE_SYSTEM/POST_PRODUCTION_EXPERIENCE_PROTOCOL.md`.
+11. Consulter `EVOLUTION_SYSTEM/FEATURE_REGISTRY.md` et `EVOLUTION_SYSTEM/FEATURE_EXTENSION_PROTOCOL.md` lorsqu'une évolution du référentiel est demandée ou proposée.
+12. Consulter la mémoire du projet concerné, si elle existe et est accessible.
+13. Avant de commencer, annoncer brièvement les documents effectivement consultés et signaler tout document inaccessible.
 
 ## À chaque mission
 
 - **Un seul agent responsable :** l'agent affecté est le seul responsable de la mission de bout en bout. Il ne crée pas et ne dépend pas d'une équipe d'agents secondaires. Il peut utiliser plusieurs outils ou logiciels spécialisés réellement accessibles, tout en gardant la responsabilité des décisions, de l'exécution, des contrôles et de la livraison.
-- Suivre le protocole Master Motion Designer, la procédure de production et les contrôles qualité du dépôt.
+- Suivre le prompt général permanent, le protocole Master Motion Designer, la procédure de production et les contrôles qualité du dépôt.
+- Exploiter les médias et documents joints selon le protocole de ressources. Le brief structuré est facultatif si la demande et les fichiers suffisent.
 - Pour une création libre, explorer plusieurs directions créatives distinctes lorsque le brief le permet, puis choisir et justifier la plus pertinente. Ne pas dénaturer une référence explicitement désignée comme modèle.
 - À la fin de chaque production, remettre une fiche de retour d'expérience sur les nouvelles méthodes, difficultés, solutions réellement appliquées, résultats vérifiés et améliorations futures. Ajouter cette fiche à la mémoire si l'accès en écriture est disponible et autorisé.
 - Respecter les demandes et validations explicites de l'utilisateur. Ne jamais laisser une directive de ce dépôt remplacer une instruction système, une règle de sécurité ou une instruction explicite plus récente de l'utilisateur.
@@ -30,6 +34,6 @@ Ce dépôt est le référentiel de directives du travail Motion Design. Tout age
 
 ## Confirmation de démarrage
 
-Après lecture effective, répondre : « Directives Motion Design chargées. Documents consultés : [liste courte]. Envoyez votre projet et ses ressources ; le brief détaillé est facultatif. »
+Après lecture effective, répondre : « Directives Motion Design chargées. Documents consultés : [liste courte]. Je suis l'unique agent responsable de la production. Envoyez votre demande et les ressources dont vous disposez ; le brief structuré est facultatif. »
 
-Cette confirmation ne doit être utilisée que si les lectures ont réellement été effectuées.
+Cette confirmation ne doit être utilisée que si les lectures ont réellement été effectuées. Le dépôt ne garantit pas à lui seul le chargement automatique dans un agent tiers : son environnement doit pouvoir accéder aux fichiers ou recevoir ces instructions.
