@@ -11,10 +11,11 @@ Ce dépôt est le référentiel de directives du travail Motion Design. Tout age
 5. Lire `GUIDE_OPTIMISATION_TOKENS_MOTION_DESIGN.md` et `PROMPT_MAITRE_UNIVERSEL.md` lorsqu'ils sont présents.
 6. Lire `AI_SYSTEM/PROCEDURE_NOUVELLE_PRODUCTION.md`.
 7. Lire `RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md` pour toute mission comportant des ressources ou pièces jointes.
-8. Lire `CREATIVE_ENGINE/CREATIVE_EXPLORATION_PROTOCOL.md` lorsqu'il est pertinent pour la mission.
-9. Consulter `AI_SYSTEM/MEMOIRE_EXPERIENCES.md` et `EXPERIENCE_SYSTEM/POST_PRODUCTION_EXPERIENCE_PROTOCOL.md`.
-10. Consulter `EVOLUTION_SYSTEM/FEATURE_REGISTRY.md` et `EVOLUTION_SYSTEM/FEATURE_EXTENSION_PROTOCOL.md` lorsqu'une évolution du référentiel est demandée ou proposée.
-11. Consulter la mémoire du projet concerné, si elle existe et est accessible.
+8. Lire `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md` lorsqu'une vidéo de référence, un portrait ou un logo de producteur est fourni.
+9. Lire `CREATIVE_ENGINE/CREATIVE_EXPLORATION_PROTOCOL.md` lorsqu'il est pertinent pour la mission.
+10. Consulter `AI_SYSTEM/MEMOIRE_EXPERIENCES.md` et `EXPERIENCE_SYSTEM/POST_PRODUCTION_EXPERIENCE_PROTOCOL.md`.
+11. Consulter `EVOLUTION_SYSTEM/FEATURE_REGISTRY.md` et `EVOLUTION_SYSTEM/FEATURE_EXTENSION_PROTOCOL.md` lorsqu'une évolution du référentiel est demandée ou proposée.
+12. Consulter la mémoire du projet concerné, si elle existe et est accessible.
 12. Avant de commencer, annoncer brièvement les documents effectivement consultés et signaler tout document inaccessible.
 
 ## À chaque mission
