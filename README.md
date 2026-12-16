@@ -95,3 +95,16 @@ Le dépôt centralise des directives, mais ne peut pas garantir leur chargement 
 ## Logos officiels et format vidéo par défaut
 
 Le protocole BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md impose une recherche prioritaire des logos officiels pour toute entité existante. Il est interdit d'inventer ou de générer un logo tiers présenté comme authentique. Si aucun logo officiel exploitable n'est trouvé, l'agent demande si l'utilisateur possède déjà le fichier ou autorise explicitement un visuel original non officiel ; aucune création n'est faite sans accord. Le format par défaut est TikTok vertical 9:16 (1080 × 1920), sauf instruction contraire. Les demandes explicites de format et les contraintes de plateforme priment.
+
+## Excellence créative et clarification interactive
+
+Le protocole `CREATIVE_ENGINE/INTERACTIVE_BRIEF_AND_CREATIVE_EXCELLENCE.md` est impératif. En cas d'incompréhension ou d'ambiguïté essentielle, l'agent demande une clarification avec des recommandations sélectionnables et un champ libre permettant à l'utilisateur d'exprimer sa propre réponse. Le dépôt est un socle, jamais une limite : l'agent doit rechercher et expérimenter de nouvelles techniques et idées pertinentes. Chaque vidéo vise une accroche forte dès la première seconde, des mouvements intentionnels et captivants, et un storyboard précis couvrant toute la durée sans trous ni coupes essentielles.
+
+## Dossiers permanents du producteur
+
+- `Photo du producteur ou  tu peux proposer/` — portraits validés et propositions de références de portrait à faire approuver.
+- `Les Logos/` — logos fournis par le propriétaire, avec leurs variantes de couleurs et versions adaptées aux différents fonds.
+
+Ces dossiers contiennent des README et peuvent être vides au départ. Les fichiers personnels ne doivent pas être publiés dans ce dépôt public sans autorisation.
+
+Voir `CREATIVE_ENGINE/INTERACTIVE_BRIEF_AND_CREATIVE_EXCELLENCE.md` pour les règles complètes.

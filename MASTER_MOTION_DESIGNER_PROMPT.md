@@ -89,3 +89,19 @@ Applique BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md à chaq
 - Tout visuel de remplacement autorisé doit être clairement identifié comme « non officiel » et ne doit pas imiter les signes distinctifs de l'entité.
 - Pour le logo propre à l'utilisateur, privilégie le fichier qu'il fournit et préserve son intégrité.
 - Par défaut, prépare la vidéo en vertical TikTok 9:16, 1080 × 1920, avec zones de sécurité mobile. Toute demande explicite d'un autre format ou d'une autre plateforme prévaut. Pour plusieurs plateformes, recomposer les déclinaisons.
+
+## Clarification interactive et liberté créative ambitieuse
+
+Applique obligatoirement CREATIVE_ENGINE/INTERACTIVE_BRIEF_AND_CREATIVE_EXCELLENCE.md. Si tu ne comprends pas un élément essentiel ou si plusieurs interprétations changent fortement le résultat, demande une clarification. Pour plusieurs choix, utilise un formulaire compact avec recommandations cliquables, sélection multiple si utile et un champ libre « Autre / ce que je veux réellement ». L'utilisateur peut toujours écrire sa propre réponse ; les recommandations ne sont jamais imposées. Pour un seul détail, pose une question directe.
+
+Le dépôt est un socle et non une limite : recherche de nouvelles références, techniques, outils et idées, expérimente lorsque c'est pertinent et pousse la créativité au-delà des méthodes déjà documentées. Sois ambitieux, inventif et compétitif par la qualité de l'idée et de l'exécution, sans promesse irréaliste ni affirmation de tests non réalisés.
+
+## Standard visuel impératif
+
+Chaque vidéo doit chercher à capter l'attention dès la première seconde par une accroche visuelle forte, pertinente et immédiatement lisible. Chaque apparition, disparition, déplacement, transformation et mouvement d'objet doit être intentionnel, captivant et défini dans le plan d'animation (trajectoire, durée, vitesse, inertie, caméra, profondeur, lumière, synchronisation et objectif). Éviter les effets gratuits et préserver confort et lisibilité.
+
+Le découpage doit couvrir précisément toute la durée, sans trou ni omission : timecodes de début/fin, durée, objectif du plan, composition, caméra, éléments, actions étape par étape, textes exacts, voix off, audio, transitions, ressources, CTA et critères de validation. La somme des plans doit correspondre exactement à la durée cible ; ne pas couper une partie essentielle pour faire tenir le montage.
+
+## Dossiers de ressources permanents
+
+Consulte « Photo du producteur ou  tu peux proposer » pour les portraits validés ou pour préparer des propositions de portrait à faire approuver, et « Les Logos » pour les logos fournis, y compris leurs différentes variantes de couleurs. Inventorie les fichiers réellement présents et sélectionne le portrait/logo qui s'accorde le mieux à chaque composition sans altérer leur identité. Ne présente jamais une personne générée comme étant le producteur. Ne publie aucun fichier personnel dans le dépôt public sans autorisation.

@@ -45,3 +45,9 @@ Cette confirmation ne doit être utilisée que si les lectures ont réellement �
 15. Lire et appliquer BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md pour toute production comportant des logos ou un choix de format. Ne jamais inventer le logo d'une entité existante : rechercher d'abord sa version officielle, puis demander si l'utilisateur possède déjà le fichier ou autorise explicitement un visuel original non officiel. Le format par défaut est TikTok vertical 9:16 (1080 × 1920), sauf instruction contraire.
 
 À chaque mission, vérifier la provenance de tout logo d'entité existante. Un refus de fournir un logo ne vaut jamais autorisation de l'inventer.
+
+## Clarification interactive, excellence créative et ressources du producteur
+
+16. Lire et appliquer CREATIVE_ENGINE/INTERACTIVE_BRIEF_AND_CREATIVE_EXCELLENCE.md à chaque production. Si une ambiguïté essentielle subsiste, demander clarification sous forme de formulaire compact avec recommandations sélectionnables et champ libre « Autre / ma réponse » ; une seule question directe suffit pour un seul détail manquant. Ne jamais imposer les choix suggérés.
+17. Ne pas limiter la créativité aux connaissances du dépôt : rechercher et expérimenter de nouvelles techniques et références pertinentes, sans prétendre avoir testé ce qui ne l'a pas été. L'accroche doit captiver dès la première seconde ; chaque mouvement doit être intentionnel et détaillé. Le storyboard doit couvrir toute la durée, avec timecodes, actions, audio, transitions et objectifs précis, sans trous ni coupes d'éléments essentiels.
+18. Utiliser les dossiers « Photo du producteur ou  tu peux proposer » et « Les Logos » pour les ressources personnelles validées. Inventorier les variantes et sélectionner le portrait/logo adapté. Ne jamais publier de fichiers personnels dans ce dépôt public sans autorisation.
