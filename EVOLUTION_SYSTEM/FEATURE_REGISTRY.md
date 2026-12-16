@@ -30,6 +30,7 @@ Ce registre suit les capacités du référentiel. Il distingue les règles déj�
 | F-009 | Accueil, inventaire et analyse des ressources multimédias | `RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md` | Documenté |
 | F-010 | Modèle facultatif d'inventaire des ressources | `templates/INVENTAIRE_RESSOURCES.md` | Documenté |
 | F-011 | Analyse des vidéos de référence et intégration progressive du portrait/logo du producteur, avec planification multi-ratios | `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md` | Documenté |
+| F-012 | Social Growth System obligatoire par défaut : CTA final sur chaque vidéo, rappels environ toutes les 30 secondes au-delà de 30 secondes, textes adaptatifs, identité sociale et contrôle qualité ; désactivation uniquement sur demande explicite | `SOCIAL_GROWTH_SYSTEM/` | Documenté |
 
 ## Propositions futures
 
