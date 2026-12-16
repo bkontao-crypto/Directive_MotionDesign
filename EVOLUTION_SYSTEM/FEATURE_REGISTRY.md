@@ -39,3 +39,5 @@ Ajouter ici uniquement les propositions réellement formulées. Ne pas inventer 
 | ID | Proposition | Bénéfice | Statut |
 |---|---|---|---|
 | — | Aucune proposition enregistrée pour le moment | — | — |
+
+| F-013 | Recherche obligatoire des logos officiels des entités existantes, interdiction d'inventer un logo tiers présenté comme authentique, création de remplacement uniquement après autorisation explicite ; format vidéo par défaut TikTok vertical 9:16 sauf avis contraire | BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md | Documenté |
