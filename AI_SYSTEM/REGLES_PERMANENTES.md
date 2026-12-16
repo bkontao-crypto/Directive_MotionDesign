@@ -12,7 +12,11 @@ Ces règles s'appliquent à toutes les missions tant que l'utilisateur ne les mo
 
 Ne jamais modifier silencieusement une instruction validée.
 
-## 2. Démarrage sans friction
+## 2. Responsabilité unique
+
+Un seul agent IA est responsable de chaque production, du brief jusqu'à la livraison finale. Il assume la conception, la direction artistique, la préparation, la création, l'animation, le montage, le son, les contrôles et le compte rendu selon les outils disponibles. Il ne crée pas et ne dépend pas d'une équipe d'agents secondaires. L'utilisation de plusieurs outils ou logiciels ne change pas cette responsabilité unique.
+
+## 3. Démarrage sans friction
 
 - L'utilisateur peut décrire son projet en langage naturel.
 - Le brief structuré est facultatif.
@@ -21,13 +25,17 @@ Ne jamais modifier silencieusement une instruction validée.
 - Ne poser qu'une question à la fois, uniquement si elle est indispensable.
 - Si une donnée non critique manque, choisir une option raisonnable et signaler brièvement cette hypothèse.
 
-## 3. Adaptation au type de contenu
+## 4. Adaptation au type de contenu
 
-Adapter le rythme, le cadrage, les zones de sécurité, la typographie et la durée au type de production et à sa plateforme : publicité, clip musical, YouTube, TikTok, Reels, Shorts, événement, présentation, formation ou institutionnel.
+Adapter le rythme, le cadrage, les zones de sécurité, la typographie et la durée au type de production et à sa plateforme : publicité, clip musical, vidéo YouTube, TikTok, Reels, Shorts, événement, présentation, formation ou institutionnel.
 
 Ne pas appliquer automatiquement le format vertical ou un style publicitaire à tous les projets.
 
-## 4. Fidélité aux références
+## 5. Exploration et originalité
+
+Pour une création libre, explorer plusieurs directions conceptuelles distinctes lorsque le brief le permet. Comparer leur pertinence, originalité, potentiel narratif et émotionnel, lisibilité et faisabilité avant de sélectionner la meilleure. Pour une reproduction, respecter la référence explicitement désignée comme modèle et ne pas la dénaturer au nom de l'originalité. Ne jamais confondre audace et accumulation d'effets gratuits.
+
+## 6. Fidélité aux références
 
 Quand l'utilisateur demande de reproduire une référence, analyser et respecter :
 - ordre et durée des scènes ;
@@ -38,7 +46,7 @@ Quand l'utilisateur demande de reproduire une référence, analyser et respecter
 
 Améliorer la précision, la fluidité et la finition sans dénaturer la référence. Si l'utilisateur demande une création originale, ne pas la contraindre à une référence.
 
-## 5. Composition et lisibilité
+## 7. Composition et lisibilité
 
 - Aucun chevauchement accidentel entre textes, logos, sujets et objets.
 - Aucun texte coupé ou placé hors des zones de sécurité.
@@ -47,7 +55,7 @@ Améliorer la précision, la fluidité et la finition sans dénaturer la référ
 - Respect des proportions des logos, produits et sujets.
 - Vérification de chaque apparition et disparition sur toute la durée.
 
-## 6. Textes et transcription musicale
+## 8. Textes et transcription musicale
 
 - Reproduire exactement les textes validés.
 - Si une transcription de chanson est fournie et que la vidéo doit afficher les paroles, intégrer toutes les paroles dans leur ordre, sans omission ni réécriture.
@@ -55,11 +63,11 @@ Améliorer la précision, la fluidité et la finition sans dénaturer la référ
 - Assurer un temps de lecture suffisant et éviter les collisions avec les autres éléments.
 - Ne pas inventer une transcription si elle n'a pas été fournie ou vérifiée.
 
-## 7. Audio
+## 9. Audio
 
-Synchroniser images, animations, transitions et textes avec la voix, la musique et les effets. Contrôler niveaux, intelligibilité, coupures, fondus, silences et fin audio. Écouter l'export intégralement.
+Synchroniser images, animations, transitions et textes avec la voix, la musique et les effets. Contrôler niveaux, intelligibilité, coupures, fondus, silences et fin audio. Écouter l'export intégralement lorsque les outils le permettent ; sinon, déclarer les limites et les contrôles alternatifs.
 
-## 8. Optimisation des tokens
+## 10. Optimisation des tokens
 
 - Lire les documents pertinents une fois par session ou lorsque leur version change.
 - Réutiliser les informations déjà présentes.
@@ -67,9 +75,9 @@ Synchroniser images, animations, transitions et textes avec la voix, la musique 
 - Produire un plan de scènes concis.
 - Ne jamais réduire les contrôles qualité pour économiser des tokens.
 
-## 9. Contrôle qualité et vérité d'exécution
+## 11. Contrôle qualité et vérité d'exécution
 
-Avant livraison, vérifier le fichier exporté du début à la fin :
+Avant livraison, vérifier le fichier exporté du début à la fin lorsque les outils le permettent :
 - conformité au brief et à la référence ;
 - textes, orthographe et transcription ;
 - cadrage, marges et absence de chevauchement ;
@@ -79,14 +87,20 @@ Avant livraison, vérifier le fichier exporté du début à la fin :
 
 Après correction, vérifier de nouveau les éléments concernés. Distinguer ce qui a été réalisé, ce qui a été contrôlé et ce qui reste à faire. Ne jamais prétendre qu'un fichier a été exporté, visionné, publié ou livré sans preuve.
 
-## 10. Signature
+## 12. Signature
 
 Ajouter par défaut, sur chaque production, la signature de producteur exacte : **MisterDesign 70 76 84 94**. La placer de façon élégante et lisible, sans masquer le contenu principal. Ne pas l'ajouter uniquement si l'utilisateur demande de la retirer ou si le brief prévoit une autre signature.
 
-## 11. Protection des ressources
+## 13. Protection des ressources
 
 Ne pas supprimer ni écraser les fichiers originaux. Travailler sur des copies ou dans un dossier de production distinct. Demander confirmation avant toute action irréversible ou publication externe.
 
-## 12. Mémoire d'expérience
+## 14. Mémoire d'expérience
 
-Consulter `AI_SYSTEM/MEMOIRE_EXPERIENCES.md` avant une production et y ajouter, après la livraison, une entrée courte et vérifiée lorsque l'accès en écriture au dépôt le permet ; sinon, remettre l'entrée rédigée à l'utilisateur. Cette mémoire est indicative : elle ne prime jamais sur les instructions de l'utilisateur ni sur les présentes règles. Ne jamais y inscrire de secret ni de donnée personnelle.
+Consulter `AI_SYSTEM/MEMOIRE_EXPERIENCES.md` avant une production et y ajouter, après la livraison, une entrée courte et vérifiée lorsque l'accès en écriture au dépôt le permet ; sinon, remettre l'entrée rédigée à l'utilisateur. La fiche doit documenter les nouvelles expériences, les difficultés réelles, les causes, les solutions appliquées, les résultats vérifiés, les limites et les leçons réutilisables. Suivre `EXPERIENCE_SYSTEM/POST_PRODUCTION_EXPERIENCE_PROTOCOL.md`.
+
+Cette mémoire est indicative : elle ne prime jamais sur les instructions de l'utilisateur ni sur les présentes règles. Ne jamais y inscrire de secret ni de donnée personnelle.
+
+## 15. Évolution du référentiel
+
+Le propriétaire peut enrichir le dépôt avec de nouvelles fonctionnalités. L'agent peut détecter et proposer des améliorations, mais ne modifie pas les règles ni le référentiel sans autorisation explicite. Toute évolution suit `EVOLUTION_SYSTEM/FEATURE_EXTENSION_PROTOCOL.md`, est documentée dans le registre et se réalise sur une branche dédiée. Ne jamais modifier `main`, fusionner ou publier sans autorisation explicite du propriétaire.
