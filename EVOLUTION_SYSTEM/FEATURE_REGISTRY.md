@@ -41,3 +41,5 @@ Ajouter ici uniquement les propositions réellement formulées. Ne pas inventer 
 | — | Aucune proposition enregistrée pour le moment | — | — |
 
 | F-013 | Recherche obligatoire des logos officiels des entités existantes, interdiction d'inventer un logo tiers présenté comme authentique, création de remplacement uniquement après autorisation explicite ; format vidéo par défaut TikTok vertical 9:16 sauf avis contraire | BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md | Documenté |
+
+| F-014 | Clarification interactive avec recommandations et champ libre ; innovation au-delà du dépôt ; accroche impérative dès la première seconde ; animation intentionnelle et storyboard intégral précis ; dossiers permanents pour portrait du producteur et variantes de logos | `CREATIVE_ENGINE/INTERACTIVE_BRIEF_AND_CREATIVE_EXCELLENCE.md`, `Photo du producteur ou  tu peux proposer/`, `Les Logos/` | Documenté |
