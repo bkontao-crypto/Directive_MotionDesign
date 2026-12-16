@@ -1,3 +1,15 @@
+## 2026-12-16 — MOTION REFERENCE INTELLIGENCE (MRI)
+
+- Ajout du prompt permanent et des protocoles MRI pour analyser les vidéos, extraits et images et produire des dossiers Markdown de reconstruction.
+- Définition du mode FAITHFUL par défaut, du mode ASK pour les informations indispensables et de la distinction OBSERVÉ / ESTIMÉ / INCONNU.
+- Définition d'une branche indépendante par référence, créée depuis `feature/master-motion-designer-evolution`, sans écriture sur `main`, fusion ou PR automatiques.
+- Interdiction de stocker les vidéos, images, captures, miniatures, images-clés ou médias extraits dans le dépôt.
+- Création de la bibliothèque `MODEL_LIBRARY/` : rapports Markdown et fiches de techniques réutilisables.
+- Proposition automatique des techniques pertinentes dans la branche de référence, avec déduplication et statuts Découverte, Documentée, Testée ou Validée.
+- Accès de tous les futurs agents aux rapports pertinents, sans obligation d'utilisation.
+- Intégration de MRI dans les points d'entrée et protocoles de ressources et de référence.
+- **Statut :** documenté sur `feature/master-motion-designer-evolution` ; tests pratiques à réaliser ; aucune fusion effectuée.
+
 # JOURNAL DES ÉVOLUTIONS DU RÉFÉRENTIEL
 
 ## 2026-12-16 — Social Growth System obligatoire
