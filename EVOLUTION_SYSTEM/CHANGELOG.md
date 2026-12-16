@@ -2,6 +2,16 @@
 
 Ce journal décrit les changements apportés aux directives. Il ne remplace pas le journal d'expérience des productions.
 
+## 2026-12-16 — Prompt permanent et gestion des ressources
+
+- Ajout de `MASTER_MOTION_DESIGNER_PROMPT.md` comme prompt général permanent stocké dans le dépôt.
+- Mise à jour de `AGENTS.md` et des procédures de démarrage pour faire charger ce prompt sans demander à l'utilisateur de le recopier.
+- Ajout du protocole d'accueil et d'analyse des briefs, images, photos, logos, vidéos, voix off, musiques, sons, textes, références, chartes, polices et fichiers de projet.
+- Ajout d'un modèle facultatif d'inventaire des ressources.
+- Mise à jour du README pour expliquer l'utilisation du lien du dépôt et les limites techniques d'accès des agents externes.
+- Mise à jour du prompt maître universel et du registre des fonctionnalités.
+- **Statut :** changements documentés sur la branche de travail ; non fusionnés dans `main` et en attente de revue du propriétaire.
+
 ## 2026-12-16 — Évolution Master Motion Designer
 
 - Introduction d'un protocole de responsabilité par un seul agent, de la conception à la livraison.
@@ -10,4 +20,4 @@ Ce journal décrit les changements apportés aux directives. Il ne remplace pas 
 - Ajout d'un processus de proposition et d'intégration contrôlée des nouvelles fonctionnalités.
 - Ajout d'un registre initial des fonctionnalités.
 - Mise à jour des points d'entrée et prompts afin de rendre ces protocoles découvrables par les agents.
-- **Statut :** changements présents sur la branche de travail ; non fusionnés et non validés sur `main`.
+- **Statut :** cette première évolution a été fusionnée dans `main` via la PR #2. La présente extension est une évolution distincte et demeure sur sa branche de travail.
