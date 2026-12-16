@@ -40,3 +40,11 @@ Faire varier la technique selon la direction artistique : révélation typograph
 ## Assets et propriété intellectuelle
 
 Ne pas fabriquer de faux logos sociaux ni déformer les marques des plateformes. Utiliser des ressources officielles ou autorisées et respecter les directives de marque applicables. Ne pas inventer des badges de vérification ou des nombres d'abonnés.
+
+## Logos des plateformes et marques tierces
+
+Ne jamais recréer ou générer les logos Facebook, TikTok ou d'une autre entité existante. Utiliser des ressources officielles ou autorisées, vérifiées selon BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md. Si le fichier officiel n'est pas trouvé, demander l'autorisation avant de concevoir un signe graphique de remplacement, qui doit être explicitement non officiel et ne pas imiter le logo protégé. Les logos de Mister Design fournis par le propriétaire sont prioritaires et doivent rester fidèles.
+
+## Format social par défaut
+
+Le master par défaut est vertical 9:16, 1080 × 1920, adapté à TikTok. Si le propriétaire demande une autre plateforme ou un autre ratio, respecter sa demande et recomposer les éléments sociaux pour chaque format.
