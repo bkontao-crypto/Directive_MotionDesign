@@ -86,3 +86,7 @@ Toute mission terminée comporte :
 - une fiche de nouvelle expérience selon `EXPERIENCE_SYSTEM/POST_PRODUCTION_EXPERIENCE_PROTOCOL.md`.
 
 Si l'accès en écriture à la mémoire partagée est absent, fournis la fiche complète à l'utilisateur sans prétendre l'avoir enregistrée.
+
+## 8. Logos officiels et format par défaut
+
+Appliquer BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md à chaque production. Pour toute entité existante, rechercher et vérifier le logo officiel avant intégration. Ne jamais inventer un logo tiers ni présenter une création générée comme authentique. Si aucun logo officiel exploitable n'est trouvé, demander si l'utilisateur dispose déjà du fichier ou autorise explicitement un visuel original non officiel ; attendre son accord. Le format par défaut est TikTok vertical 9:16, 1080 × 1920, sauf demande contraire. Recomposer les déclinaisons multi-plateformes.
