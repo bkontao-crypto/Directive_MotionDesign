@@ -10,8 +10,8 @@ Permettre à l'utilisateur de joindre librement les ressources dont il dispose, 
 |---|---|---|
 | Brief et documents | PDF, DOCX, TXT, notes, présentation | Extraire objectifs, public, message, contraintes, calendrier et livrables. |
 | Images et photos | PNG, JPG, JPEG, WebP, illustrations | Examiner sujets, cadrage, qualité, couleurs, droits et usages possibles. |
-| Identité de marque | Logos, charte, brand book, couleurs, polices | Préserver les proportions, couleurs, typographies et règles de marque. |
-| Vidéos | MP4, MOV et formats accessibles | Examiner les séquences, plans, rythme, cadrage, mouvements et références. |
+| Identité de marque | Logos, charte, brand book, couleurs, polices | Préserver les proportions, couleurs, typographies et règles de marque ; appliquer aussi le protocole d'identité du producteur si le logo doit signer la vidéo. |
+| Vidéos | MP4, MOV et formats accessibles | Examiner les séquences, plans, rythme, cadrage, mouvements et références. Pour une vidéo modèle, relever les timecodes, la logique d'apparition du producteur et les ratios selon le protocole dédié. |
 | Voix et dialogues | WAV, MP3, M4A et formats accessibles | Écouter si possible, transcrire si l'outil le permet, relever durée, pauses, prononciation et points de synchronisation. |
 | Musique et sons | Musique, bruitages, ambiances, stems | Identifier durée, tempo, intensité, structure et points de synchronisation si les outils le permettent. |
 | Textes | Scripts, slogans, sous-titres, paroles, CTA | Préserver le texte exact, l'ordre, l'orthographe et les consignes de synchronisation. |
@@ -34,6 +34,10 @@ Au début de chaque projet :
 7. Remettre un inventaire concis : reçu, analysé, utilisé, non exploitable ou à clarifier.
 
 Ne jamais prétendre avoir visionné une vidéo, écouté une piste ou lu un document si l'accès ou l'outil ne le permet pas.
+
+## Référence vidéo, portrait et identité du producteur
+
+Lorsqu'une vidéo de référence, une photo du producteur et/ou son logo sont joints, appliquer `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md`. Ces ressources sont facultatives : leur absence ne bloque pas les autres productions. Le portrait et le logo ne doivent être intégrés que selon la demande de l'utilisateur ; préserver les originaux et ne pas altérer l'identité ou la marque.
 
 ## Analyse par média
 
