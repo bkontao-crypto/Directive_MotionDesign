@@ -84,3 +84,11 @@ Avant livraison, vérifier :
 - droits à l'image, licences et autorisations nécessaires.
 
 Documenter dans le retour d'expérience les techniques réellement utilisées, les difficultés de détourage/animation, les solutions vérifiées et les limites restantes.
+
+## 9. Vérification des logos d'entités existantes
+
+Avant d'intégrer un logo visible dans la vidéo de référence ou demandé dans le brief, appliquer BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md. Ne jamais copier automatiquement le logo d'un tiers depuis une référence ni en générer une imitation. Rechercher une version officielle et documenter sa provenance. Si elle est introuvable, demander si l'utilisateur possède le fichier ou autorise un visuel original non officiel ; attendre un accord explicite.
+
+## 10. Format par défaut
+
+En l'absence d'une consigne de format, préparer le master en vertical TikTok 9:16, 1080 × 1920. Une référence de format différent ne remplace pas automatiquement cette valeur par défaut : suivre le brief explicite, ou demander confirmation si le ratio est déterminant pour la fidélité de la référence.

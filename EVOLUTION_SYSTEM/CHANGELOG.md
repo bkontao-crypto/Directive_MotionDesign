@@ -1,5 +1,15 @@
 # JOURNAL DES ÉVOLUTIONS DU RÉFÉRENTIEL
 
+## 2026-12-16 — Social Growth System obligatoire
+
+- Ajout du dossier `SOCIAL_GROWTH_SYSTEM/` avec protocole maître, règles de timing, bibliothèque de textes, animation/branding, configuration des comptes et contrôle qualité.
+- Définition d'une règle automatique : CTA final dans chaque vidéo et rappels intermédiaires environ toutes les 30 secondes lorsque la durée totale dépasse 30 secondes.
+- Désactivation autorisée uniquement sur demande explicite de l'utilisateur pour la production concernée.
+- Ajout de protections contre les faux identifiants, URLs, QR codes, nombres d'abonnés et logos non autorisés.
+- Intégration dans les points d'entrée, prompts, protocole central, accueil des ressources, README et registre F-012.
+- **Statut :** documenté sur la branche de travail ; non fusionné dans `main`, en attente de revue du propriétaire.
+
+
 ## 2026-12-16 — Référence vidéo et identité du producteur
 
 - Ajout du protocole `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md` pour analyser les vidéos de référence, relever les timecodes et les principes d'apparition du producteur.
@@ -30,3 +40,12 @@ Ce journal décrit les changements apportés aux directives. Il ne remplace pas 
 - Ajout d'un registre initial des fonctionnalités.
 - Mise à jour des points d'entrée et prompts afin de rendre ces protocoles découvrables par les agents.
 - **Statut :** cette première évolution a été fusionnée dans `main` via la PR #2. La présente extension est une évolution distincte et demeure sur sa branche de travail.
+
+## 2026-12-16 — Logos officiels et format TikTok par défaut
+
+- Ajout de BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md comme règle impérative pour les logos d'entités existantes et le choix du format vidéo.
+- Recherche prioritaire des logos officiels, traçabilité des sources et interdiction de fabriquer un logo tiers présenté comme authentique.
+- En l'absence de logo officiel exploitable, obligation de demander si l'utilisateur possède déjà le fichier ou autorise explicitement un visuel original non officiel ; aucune invention sans accord.
+- Définition du format par défaut TikTok vertical 9:16, 1080 × 1920, sauf instruction contraire, avec recomposition dédiée pour les autres plateformes.
+- Mise à jour des instructions de démarrage, du prompt permanent, du protocole central, des documents de ressources et de l'identité sociale.
+- Statut : documenté sur la branche de travail ; non fusionné dans main, en attente de revue du propriétaire.

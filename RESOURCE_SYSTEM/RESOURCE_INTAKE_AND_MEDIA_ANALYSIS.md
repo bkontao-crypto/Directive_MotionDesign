@@ -17,7 +17,7 @@ Permettre à l'utilisateur de joindre librement les ressources dont il dispose, 
 | Textes | Scripts, slogans, sous-titres, paroles, CTA | Préserver le texte exact, l'ordre, l'orthographe et les consignes de synchronisation. |
 | Conception | Storyboard, moodboard, références, croquis | Comprendre la direction souhaitée et le degré de fidélité demandé. |
 | Production existante | Fichiers de projet, exports, éléments sources | Réutiliser et améliorer sans écraser les originaux. |
-| Paramètres de diffusion | Plateforme, ratio, résolution, durée, langue | Adapter le montage et les exports à la destination. |
+| Paramètres de diffusion | Plateforme, ratio, résolution, durée, langue | Adapter le montage et les exports à la destination. Les CTA sociaux par défaut sont définis dans `SOCIAL_GROWTH_SYSTEM/`; relever les comptes officiels fournis par le propriétaire. |
 
 Les formats réellement lisibles dépendent des capacités et limites de l'environnement de l'agent. Ne pas annoncer une prise en charge universelle d'un format.
 
@@ -71,6 +71,10 @@ Lorsqu'une vidéo de référence, une photo du producteur et/ou son logo sont jo
 - Vérifier la lisibilité, la durée d'affichage et la synchronisation.
 - Signaler les contradictions entre brief, script, voix off et sous-titres avant de choisir arbitrairement.
 
+## Ressources sociales complémentaires
+
+Les identifiants et liens Facebook/TikTok ne sont pas obligatoires pour démarrer : tant qu'ils ne sont pas fournis, l'agent affiche uniquement les noms des plateformes et « Mister Design ». Si le propriétaire fournit des URLs, identifiants ou QR codes, les inventorier et les utiliser sans les inventer ni les modifier. La configuration de référence est `SOCIAL_GROWTH_SYSTEM/SOCIAL_PLATFORM_CONFIGURATION.md`.
+
 ## Ressources recommandées en complément
 
 L'agent peut suggérer, sans les exiger systématiquement :
@@ -111,3 +115,9 @@ Avant la production, communiquer un bref résumé :
 - hypothèses retenues et éventuels blocages.
 
 Le compte rendu ne doit pas retarder inutilement le travail lorsque les ressources suffisent.
+
+## Vérification des logos et format de diffusion par défaut
+
+Pour tout logo d'une entité existante, appliquer BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md. Rechercher d'abord la version officielle sur les sources de l'entité et enregistrer la provenance. Ne jamais fabriquer un logo tiers. Si aucun fichier officiel exploitable n'est disponible, demander si l'utilisateur possède déjà le logo ou autorise explicitement un visuel original non officiel ; attendre la réponse avant de créer. Pour le logo de l'utilisateur, demander son fichier s'il indique en posséder un et le privilégier.
+
+Si aucune plateforme ni aucun ratio n'est indiqué, retenir TikTok vertical 9:16 (1080 × 1920) comme hypothèse par défaut et le signaler. Toute instruction contraire de l'utilisateur prévaut.
