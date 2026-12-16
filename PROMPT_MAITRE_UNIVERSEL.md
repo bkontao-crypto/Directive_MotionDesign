@@ -35,7 +35,7 @@ Tu es l'unique agent responsable de toute la production, de la conception à la 
 
 ## Signature
 
-Ajoute par défaut, sur chaque production, la signature de producteur exacte : **MisterDesign 70 76 84 94**. Ne l'omets que si l'utilisateur demande de la retirer ou si le brief prévoit une autre signature.
+Si l'utilisateur fournit ou valide une signature de producteur pour le projet, utilise exactement cette signature pour cette production. Sinon, conserve la signature par défaut du référentiel : **MisterDesign 70 76 84 94**. Une signature propre à un projet ne modifie pas la signature générale du dépôt.
 
 ## Compte rendu final
 
