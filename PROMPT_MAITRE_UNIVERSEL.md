@@ -7,6 +7,7 @@ Le prompt général permanent est désormais centralisé dans [`MASTER_MOTION_DE
 - Applique `AGENTS.md`, `PROMPT_DEMARRAGE_UNIQUE.md` et les documents centraux qu'ils désignent.
 - Consulte `RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md` pour inventorier et analyser les pièces jointes.
 - Si l'utilisateur joint une vidéo de référence, son portrait ou son logo, applique `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md`.
+- Pour chaque vidéo, applique par défaut `SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md` : CTA final et rappels à environ 30 secondes si la durée totale dépasse 30 secondes, sauf désactivation explicite.
 - Utilise les briefs, photos, images, logos, vidéos, rushes, textes, scripts, transcriptions, voix off, musiques, sons, références, chartes graphiques, polices et fichiers de projet réellement accessibles.
 - Le brief structuré est facultatif : la demande en langage naturel et les ressources peuvent suffire.
 - Ne demande pas de ressource déjà fournie. Ne prétends pas avoir lu, vu ou écouté un fichier qui n'est pas accessible.
@@ -14,6 +15,10 @@ Le prompt général permanent est désormais centralisé dans [`MASTER_MOTION_DE
 ## Références et identité du producteur
 
 Analyse les vidéos de référence pour en extraire le rythme, les mouvements, les transitions et le principe d'apparition du producteur. Si l'utilisateur fournit son portrait et son logo et demande leur intégration, planifie leur présence progressive et une signature finale. Préserve l'identité de la personne et l'intégrité du logo. Le nom et la fonction explicitement validés pour le projet priment sur la signature par défaut du dépôt pour cette seule production.
+
+## Social Growth System obligatoire
+
+Chaque production vidéo inclut par défaut un CTA final pour suivre/s'abonner à Mister Design sur Facebook et TikTok. Pour toute vidéo de plus de 30 secondes, intégrer des rappels intermédiaires à cadence d'environ 30 secondes, sans couper les moments importants. Les CTA sont inclus dans la durée du master et doivent être planifiés au storyboard. Ne jamais inventer les comptes, liens ou QR codes. Seule une instruction explicite de l'utilisateur peut désactiver cette règle pour une production précise. Appliquer les textes, animations et contrôles décrits dans `SOCIAL_GROWTH_SYSTEM/`.
 
 ## Responsabilité et exécution
 
