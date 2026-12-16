@@ -1,5 +1,14 @@
 # JOURNAL DES ÉVOLUTIONS DU RÉFÉRENTIEL
 
+## 2026-12-16 — Référence vidéo et identité du producteur
+
+- Ajout du protocole `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md` pour analyser les vidéos de référence, relever les timecodes et les principes d'apparition du producteur.
+- Formalisation de l'intégration facultative du portrait, du logo et de la signature de producteur, avec préservation de l'identité et de l'intégrité de marque.
+- Ajout de règles de planification des apparitions progressives, de distinction entre inspiration et reproduction, et de déclinaisons verticales/horizontales avec recomposition adaptée.
+- Mise à jour des points d'entrée, prompts, protocole de ressources, README et registre des fonctionnalités.
+- **Statut :** documenté sur la branche de travail ; non fusionné dans `main`, en attente de revue du propriétaire.
+
+
 Ce journal décrit les changements apportés aux directives. Il ne remplace pas le journal d'expérience des productions.
 
 ## 2026-12-16 — Prompt permanent et gestion des ressources
