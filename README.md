@@ -108,3 +108,21 @@ Le protocole `CREATIVE_ENGINE/INTERACTIVE_BRIEF_AND_CREATIVE_EXCELLENCE.md` est 
 Ces dossiers contiennent des README et peuvent être vides au départ. Les fichiers personnels ne doivent pas être publiés dans ce dépôt public sans autorisation.
 
 Voir `CREATIVE_ENGINE/INTERACTIVE_BRIEF_AND_CREATIVE_EXCELLENCE.md` pour les règles complètes.
+
+
+## MOTION REFERENCE INTELLIGENCE (MRI)
+
+MRI transforme les vidéos, extraits et images de référence en rapports Markdown techniques et réutilisables pour les futurs agents. L'utilisateur peut transmettre le média avec le lien du prompt permanent et la demande courte : « Analyse cette vidéo et prépare sa reconstruction aussi fidèlement que possible. »
+
+- [Point d'entrée MRI](MOTION_REFERENCE_INTELLIGENCE/README.md)
+- [Prompt permanent MRI](MOTION_REFERENCE_INTELLIGENCE/MASTER_MRI_PROMPT.md)
+- [Protocole d'analyse](MOTION_REFERENCE_INTELLIGENCE/ANALYSIS_PROTOCOL.md)
+- [Standard des rapports](MOTION_REFERENCE_INTELLIGENCE/RECONSTRUCTION_REPORT_STANDARD.md)
+- [Workflow des branches](MOTION_REFERENCE_INTELLIGENCE/BRANCH_WORKFLOW.md)
+- [Bibliothèque de connaissances](MOTION_REFERENCE_INTELLIGENCE/KNOWLEDGE_LIBRARY_PROTOCOL.md)
+- [Contrôle qualité MRI](MOTION_REFERENCE_INTELLIGENCE/QUALITY_CONTROL.md)
+- [Bibliothèque de rapports et techniques](MODEL_LIBRARY/README.md)
+
+Chaque référence dispose de sa branche `Video_reference_DDMMYYYY_HHhMM`, créée depuis `feature/master-motion-designer-evolution`. L'agent ne touche pas à `main` et ne fusionne jamais. Le propriétaire garde la décision de fusion.
+
+La bibliothèque conserve uniquement des rapports Markdown et des fiches techniques. Aucune vidéo, image, capture ou image-clé de référence n'est stockée dans le dépôt. Tous les agents peuvent consulter les rapports pertinents, et les techniques utiles sont proposées dans la bibliothèque commune au sein de la branche de référence.
