@@ -91,3 +91,7 @@ La signature par défaut existante est **MisterDesign 70 76 84 94**. Elle est co
 ## Limites techniques
 
 Le dépôt centralise des directives, mais ne peut pas garantir leur chargement automatique dans un agent tiers. La disponibilité de l'analyse et de la production dépend des formats, tailles de fichiers et outils réellement accessibles. La mémoire entre sessions dépend également de l'environnement de l'agent.
+
+## Logos officiels et format vidéo par défaut
+
+Le protocole BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md impose une recherche prioritaire des logos officiels pour toute entité existante. Il est interdit d'inventer ou de générer un logo tiers présenté comme authentique. Si aucun logo officiel exploitable n'est trouvé, l'agent demande si l'utilisateur possède déjà le fichier ou autorise explicitement un visuel original non officiel ; aucune création n'est faite sans accord. Le format par défaut est TikTok vertical 9:16 (1080 × 1920), sauf instruction contraire. Les demandes explicites de format et les contraintes de plateforme priment.
