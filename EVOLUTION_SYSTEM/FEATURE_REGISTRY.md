@@ -1,0 +1,36 @@
+# REGISTRE DES FONCTIONNALITÉS
+
+Ce registre suit les capacités du référentiel. Il distingue les règles déjà présentes, les nouvelles capacités documentées dans la branche en cours et les propositions futures.
+
+## Statuts
+
+- **Documenté** : décrit dans le dépôt, mais pas nécessairement testé dans tous les environnements.
+- **À tester** : protocole défini, validation pratique encore nécessaire.
+- **Proposé** : idée en attente de décision du propriétaire.
+- **Validé** : accepté explicitement par le propriétaire après revue.
+- **Retiré** : désactivé avec historique conservé.
+
+## Capacités existantes repérées
+
+| ID | Capacité | Source | Statut |
+|---|---|---|---|
+| F-001 | Démarrage et lecture des directives | `AGENTS.md`, prompts de démarrage | Documenté |
+| F-002 | Production Motion Design de bout en bout | `PROMPT_MAITRE_UNIVERSEL.md`, procédure de production | Documenté |
+| F-003 | Mémoire partagée d'expérience | `AI_SYSTEM/MEMOIRE_EXPERIENCES.md` | Documenté |
+
+## Capacités ajoutées dans cette évolution
+
+| ID | Capacité | Source | Statut |
+|---|---|---|---|
+| F-004 | Un seul agent responsable de bout en bout, sans équipe d'agents obligatoire | `CORE_SYSTEM/MASTER_MOTION_DESIGNER_PROTOCOL.md` | Documenté |
+| F-005 | Exploration de plusieurs directions et autocritique | `CREATIVE_ENGINE/CREATIVE_EXPLORATION_PROTOCOL.md` | Documenté |
+| F-006 | Retour d'expérience obligatoire après chaque livraison | `EXPERIENCE_SYSTEM/POST_PRODUCTION_EXPERIENCE_PROTOCOL.md` | Documenté |
+| F-007 | Propositions et intégration contrôlée de nouvelles fonctionnalités | `EVOLUTION_SYSTEM/FEATURE_EXTENSION_PROTOCOL.md` | Documenté |
+
+## Propositions futures
+
+Ajouter ici uniquement les propositions réellement formulées. Ne pas inventer de capacité ni marquer une fonctionnalité comme validée sans décision explicite du propriétaire.
+
+| ID | Proposition | Bénéfice | Statut |
+|---|---|---|---|
+| — | Aucune proposition enregistrée pour le moment | — | — |

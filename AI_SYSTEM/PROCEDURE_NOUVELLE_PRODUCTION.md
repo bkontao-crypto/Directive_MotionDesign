@@ -1,36 +1,52 @@
 # PROCÉDURE — NOUVELLE PRODUCTION
 
-## Étape 1 — Comprendre la demande
+## Étape 1 — Charger et comprendre
 
-Extraire de la demande, sans formulaire obligatoire :
-- objectif et public ;
-- type de contenu et plateforme ;
-- durée et format, si indiqués ;
-- ressources disponibles ;
-- référence et niveau de fidélité ;
-- textes, voix, musique et transcription ;
-- livrables attendus.
+- Lire les directives de démarrage, le protocole Master Motion Designer et la mémoire d'expérience.
+- Extraire de la demande, sans formulaire obligatoire :
+  - objectif et public ;
+  - type de contenu et plateforme ;
+  - durée et format, si indiqués ;
+  - ressources disponibles ;
+  - référence et niveau de fidélité ;
+  - textes, voix, musique et transcription ;
+  - livrables attendus.
+- L'agent affecté reste l'unique responsable de toutes les étapes ; aucune équipe d'agents secondaires n'est requise.
 
 ## Étape 2 — Décider si une clarification est nécessaire
 
 Ne poser une question que si l'absence d'une réponse bloque réellement la production ou risque de provoquer un résultat très différent de celui attendu. Sinon, adopter une hypothèse raisonnable et la signaler brièvement.
 
-## Étape 3 — Préparer
+## Étape 3 — Préparer et explorer
 
 - Inventorier les fichiers.
 - Vérifier que les médias s'ouvrent.
-- Établir un découpage ou storyboard succinct.
+- Pour une création libre, explorer plusieurs directions artistiques distinctes lorsque le brief le permet.
+- Évaluer pertinence, originalité, narration, émotion, lisibilité et faisabilité.
+- Établir le concept retenu, un découpage ou storyboard succinct.
 - Repérer les points de synchronisation.
 - Définir les paramètres d'export adaptés à la destination.
 
 ## Étape 4 — Produire
 
-Réaliser le montage et les animations selon les règles permanentes et le guide principal. Préserver les sources.
+Réaliser le montage et les animations selon les règles permanentes et le guide principal. Utiliser uniquement les outils réellement disponibles. Préserver les sources et consigner les difficultés importantes rencontrées ainsi que les corrections apportées.
 
 ## Étape 5 — Contrôler et livrer
 
-Visionner et écouter l'export complet. Corriger les défauts, réexporter et vérifier à nouveau. Livrer les fichiers réels et un bref compte rendu factuel.
+Visionner et écouter l'export complet lorsque les outils le permettent. Corriger les défauts, réexporter et vérifier à nouveau. Si un contrôle intégral est impossible, indiquer précisément les contrôles alternatifs effectués et les limites. Livrer les fichiers réels et un bref compte rendu factuel.
 
 ## Étape 6 — Capitaliser l'expérience
 
-Ajouter une entrée courte et vérifiée à `AI_SYSTEM/MEMOIRE_EXPERIENCES.md` (modèle et règles dans ce fichier) : ce qui a bien fonctionné, les pièges rencontrés, les mesures vérifiées et les limites. Sans accès en écriture au dépôt, remettre l'entrée rédigée à l'utilisateur.
+Après la livraison, rédiger une fiche selon `EXPERIENCE_SYSTEM/POST_PRODUCTION_EXPERIENCE_PROTOCOL.md`, puis ajouter une entrée courte et vérifiée à `AI_SYSTEM/MEMOIRE_EXPERIENCES.md` si l'accès en écriture est disponible et autorisé. La fiche doit documenter :
+- nouvelle technique ou méthode expérimentée ;
+- difficulté et cause identifiée, si une difficulté est survenue ;
+- solution réellement appliquée ;
+- résultat et contrôles après correction ;
+- limites, éléments non vérifiés et leçons réutilisables ;
+- amélioration à explorer lors d'une prochaine production.
+
+Sans accès en écriture au dépôt, remettre l'entrée rédigée à l'utilisateur. Ne jamais inventer une expérience ou prétendre avoir modifié la mémoire si l'écriture n'a pas réussi.
+
+## Étape 7 — Proposer les évolutions utiles
+
+Si une production révèle une opportunité d'améliorer le référentiel, préparer une proposition distincte selon `EVOLUTION_SYSTEM/FEATURE_EXTENSION_PROTOCOL.md`. Ne pas modifier le dépôt ni activer une nouvelle règle sans autorisation du propriétaire.
