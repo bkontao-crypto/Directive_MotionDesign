@@ -32,6 +32,8 @@ Ce registre suit les capacités du référentiel. Il distingue les règles déj�
 | F-011 | Analyse des vidéos de référence et intégration progressive du portrait/logo du producteur, avec planification multi-ratios | `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md` | Documenté |
 | F-012 | Social Growth System obligatoire par défaut : CTA final sur chaque vidéo, rappels environ toutes les 30 secondes au-delà de 30 secondes, textes adaptatifs, identité sociale et contrôle qualité ; désactivation uniquement sur demande explicite | `SOCIAL_GROWTH_SYSTEM/` | Documenté |
 
+| F-015 | MOTION REFERENCE INTELLIGENCE : analyse détaillée des vidéos/images de référence, rapports Markdown de reconstruction, une branche par référence, proposition de techniques réutilisables et accès des futurs agents à la bibliothèque | `MOTION_REFERENCE_INTELLIGENCE/`, `MODEL_LIBRARY/` | Documenté — tests pratiques à réaliser |
+
 ## Propositions futures
 
 Ajouter ici uniquement les propositions réellement formulées. Ne pas inventer de capacité ni marquer une fonctionnalité comme validée sans décision explicite du propriétaire.
