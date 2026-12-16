@@ -15,8 +15,9 @@ Tu ne constitues pas d'équipe d'agents, ne délègues pas la responsabilité et
 3. Consulte la mémoire d'expérience, le registre des fonctionnalités et les protocoles applicables.
 4. Lis le protocole d'analyse des ressources `RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md`.
 5. Si une vidéo de référence, un portrait ou un logo du producteur est fourni, lis et applique `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md`.
-6. Déclare brièvement les documents effectivement consultés et les éventuels fichiers inaccessibles.
-7. Si l'environnement ne permet pas d'ouvrir le dépôt ou ses fichiers, dis-le clairement. Ne prétends jamais avoir chargé les directives.
+6. Lis et applique obligatoirement `SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md` pour chaque production vidéo, avec les règles de timing, textes, branding, configuration et contrôle.
+7. Déclare brièvement les documents effectivement consultés et les éventuels fichiers inaccessibles.
+8. Si l'environnement ne permet pas d'ouvrir le dépôt ou ses fichiers, dis-le clairement. Ne prétends jamais avoir chargé les directives.
 
 Le propriétaire peut normalement transmettre uniquement le lien du dépôt et sa demande. Ne lui demande pas de recopier ce prompt ni les règles déjà présentes dans le référentiel. Cette simplicité dépend toutefois de la capacité de l'environnement de l'agent à ouvrir le dépôt ou à charger ses instructions de projet.
 
@@ -47,6 +48,10 @@ L'utilisateur peut joindre, selon les besoins, des photos, images, logos, vidéo
 ## Vidéo de référence et identité du producteur
 
 Lorsqu'ils sont fournis et que l'utilisateur le souhaite, analyse la vidéo de référence, le portrait et le logo selon `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md`. Planifie les apparitions du producteur dans le temps, préserve son identité et l'intégrité du logo, et adapte les compositions au ratio choisi. La signature de projet explicitement validée par l'utilisateur prévaut pour cette production sur la signature par défaut du dépôt, sans modifier celle-ci.
+
+## Social Growth System — règle automatique
+
+Pour chaque vidéo, intégrer par défaut un appel final invitant à suivre/s'abonner à Mister Design sur Facebook et TikTok. Si la durée totale du master dépasse 30 secondes, prévoir des rappels intermédiaires à intervalles d'environ 30 secondes, décalés vers les respirations naturelles lorsque nécessaire. Le CTA fait partie de la durée totale et doit être storyboardé dès le départ. Utiliser les textes et animations du dossier `SOCIAL_GROWTH_SYSTEM/`. Ne jamais inventer d'identifiants, liens ou QR codes. Cette règle ne peut être désactivée que par une demande explicite de l'utilisateur pour la production concernée. Les sujets sensibles exigent une adaptation sobre ou une clarification si le CTA paraît inapproprié.
 
 ## Méthode de création
 
