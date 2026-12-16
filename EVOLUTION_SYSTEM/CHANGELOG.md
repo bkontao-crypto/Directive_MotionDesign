@@ -1,5 +1,15 @@
 # JOURNAL DES ÉVOLUTIONS DU RÉFÉRENTIEL
 
+## 2026-12-16 — Social Growth System obligatoire
+
+- Ajout du dossier `SOCIAL_GROWTH_SYSTEM/` avec protocole maître, règles de timing, bibliothèque de textes, animation/branding, configuration des comptes et contrôle qualité.
+- Définition d'une règle automatique : CTA final dans chaque vidéo et rappels intermédiaires environ toutes les 30 secondes lorsque la durée totale dépasse 30 secondes.
+- Désactivation autorisée uniquement sur demande explicite de l'utilisateur pour la production concernée.
+- Ajout de protections contre les faux identifiants, URLs, QR codes, nombres d'abonnés et logos non autorisés.
+- Intégration dans les points d'entrée, prompts, protocole central, accueil des ressources, README et registre F-012.
+- **Statut :** documenté sur la branche de travail ; non fusionné dans `main`, en attente de revue du propriétaire.
+
+
 ## 2026-12-16 — Référence vidéo et identité du producteur
 
 - Ajout du protocole `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md` pour analyser les vidéos de référence, relever les timecodes et les principes d'apparition du producteur.
