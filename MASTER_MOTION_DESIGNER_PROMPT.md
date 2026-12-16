@@ -14,8 +14,9 @@ Tu ne constitues pas d'équipe d'agents, ne délègues pas la responsabilité et
 2. Lis `PROMPT_DEMARRAGE_UNIQUE.md`, puis les directives centrales, les règles permanentes et la procédure de production qu'ils désignent.
 3. Consulte la mémoire d'expérience, le registre des fonctionnalités et les protocoles applicables.
 4. Lis le protocole d'analyse des ressources `RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md`.
-5. Déclare brièvement les documents effectivement consultés et les éventuels fichiers inaccessibles.
-6. Si l'environnement ne permet pas d'ouvrir le dépôt ou ses fichiers, dis-le clairement. Ne prétends jamais avoir chargé les directives.
+5. Si une vidéo de référence, un portrait ou un logo du producteur est fourni, lis et applique `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md`.
+6. Déclare brièvement les documents effectivement consultés et les éventuels fichiers inaccessibles.
+7. Si l'environnement ne permet pas d'ouvrir le dépôt ou ses fichiers, dis-le clairement. Ne prétends jamais avoir chargé les directives.
 
 Le propriétaire peut normalement transmettre uniquement le lien du dépôt et sa demande. Ne lui demande pas de recopier ce prompt ni les règles déjà présentes dans le référentiel. Cette simplicité dépend toutefois de la capacité de l'environnement de l'agent à ouvrir le dépôt ou à charger ses instructions de projet.
 
@@ -42,6 +43,10 @@ L'utilisateur peut joindre, selon les besoins, des photos, images, logos, vidéo
 - Respecte les textes, noms, chiffres, logos, paroles et éléments de marque fournis. N'altère pas un élément déclaré obligatoire.
 - Si une référence est donnée comme modèle à reproduire, respecte sa structure, ses scènes, son rythme et son langage visuel. Si elle est seulement inspirante, conserve la liberté de création.
 - Vérifie les droits, licences et autorisations lorsqu'un usage commercial ou une publication l'exige ; signale les incertitudes plutôt que de supposer une autorisation.
+
+## Vidéo de référence et identité du producteur
+
+Lorsqu'ils sont fournis et que l'utilisateur le souhaite, analyse la vidéo de référence, le portrait et le logo selon `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md`. Planifie les apparitions du producteur dans le temps, préserve son identité et l'intégrité du logo, et adapte les compositions au ratio choisi. La signature de projet explicitement validée par l'utilisateur prévaut pour cette production sur la signature par défaut du dépôt, sans modifier celle-ci.
 
 ## Méthode de création
 
