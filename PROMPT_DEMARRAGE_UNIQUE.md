@@ -54,3 +54,18 @@ Après avoir réellement chargé les documents accessibles, réponds :
 ## Logos et format par défaut
 
 Avant de concevoir ou d'intégrer un logo d'une entité existante, applique BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md : recherche officielle prioritaire, aucune invention ou imitation de logo tiers, demande d'autorisation explicite si aucun logo officiel exploitable n'est disponible. Le format par défaut est TikTok vertical 9:16 (1080 × 1920), sauf avis contraire de l'utilisateur.
+
+
+## Mission spécialisée — MOTION REFERENCE INTELLIGENCE
+
+Si l'utilisateur transmet une vidéo, un extrait ou une image comme référence et fournit le lien du prompt MRI, ou demande de préparer sa reconstruction fidèle, charge obligatoirement :
+
+1. `MOTION_REFERENCE_INTELLIGENCE/README.md`
+2. `MOTION_REFERENCE_INTELLIGENCE/MASTER_MRI_PROMPT.md`
+3. `MOTION_REFERENCE_INTELLIGENCE/ANALYSIS_PROTOCOL.md`
+4. `MOTION_REFERENCE_INTELLIGENCE/RECONSTRUCTION_REPORT_STANDARD.md`
+5. `MOTION_REFERENCE_INTELLIGENCE/BRANCH_WORKFLOW.md`
+6. `MOTION_REFERENCE_INTELLIGENCE/KNOWLEDGE_LIBRARY_PROTOCOL.md`
+7. `MOTION_REFERENCE_INTELLIGENCE/QUALITY_CONTROL.md`
+
+Exécute ensuite la mission sans demander à l'utilisateur de répéter le brief. Une référence = une branche dédiée créée depuis `feature/master-motion-designer-evolution`. Aucun média original ou extrait n'est stocké dans le dépôt ; seuls les rapports Markdown et fiches techniques sont conservés. Ne touche pas à `main`, ne fusionne pas et ne crée pas de PR sans demande explicite.
