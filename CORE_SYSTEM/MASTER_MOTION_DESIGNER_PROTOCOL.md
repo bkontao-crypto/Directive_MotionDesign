@@ -72,7 +72,11 @@ Une vidéo n'est déclarée livrée que si le fichier final existe, est accessib
 
 Les instructions explicites de l'utilisateur, les règles système et de sécurité priment sur ce protocole. Ne publie rien et n'effectue aucune action externe irréversible sans autorisation. Préserve les sources. Ne modifie pas le référentiel de directives pendant une mission de production, sauf demande ou autorisation explicite de l'utilisateur.
 
-## 7. Fin obligatoire de mission
+## 7. Social Growth System obligatoire
+
+Pour toute production vidéo, appliquer automatiquement `SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md` : CTA final sur chaque vidéo et rappels à intervalles d'environ 30 secondes si la durée totale dépasse 30 secondes. Prévoir les CTA dans le storyboard et dans le budget de durée ; ne pas allonger silencieusement le master. Les rappels peuvent être visuels seulement lorsque la voix off ou le récit ne permet pas une interruption. Seule une demande explicite de l'utilisateur désactive cette règle pour la production concernée. Ne jamais inventer d'identifiants, liens ou QR codes. Contrôler les CTA avant livraison.
+
+## 8. Fin obligatoire de mission
 
 Toute mission terminée comporte :
 - les livrables réels et leurs formats ;
