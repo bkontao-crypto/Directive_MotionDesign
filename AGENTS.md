@@ -62,3 +62,5 @@ Cette confirmation ne doit être utilisée que si les lectures ont réellement �
 23. Les techniques réutilisables sont recherchées, dédupliquées et proposées dans la bibliothèque commune au sein de la branche de la référence. Tous les agents peuvent consulter les rapports pertinents, sans obligation de les utiliser.
 24. Une image fixe ne permet pas de déduire les mouvements ou les timings invisibles. Distinguer OBSERVÉ, ESTIMÉ et INCONNU ; ne jamais inventer les détails manquants.
 25. Une mission d'analyse MRI qui ne produit qu'une documentation Markdown n'est pas une production vidéo : ne pas lui ajouter artificiellement les CTA Social Growth System. Les règles Social Growth s'appliquent lorsqu'une véritable vidéo est produite.
+
+26. Pour toute mission où une référence visuelle peut aider, consulter de façon ciblée `MODEL_LIBRARY/README.md` et les rapports/techniques pertinents. Utiliser ces connaissances comme inspiration ou méthode lorsque cela sert réellement la mission ; ne pas imposer une référence non pertinente et ne pas charger toute la bibliothèque inutilement.
