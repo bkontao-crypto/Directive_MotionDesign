@@ -29,6 +29,7 @@ Ce registre suit les capacités du référentiel. Il distingue les règles déj�
 | F-008 | Prompt général permanent stocké dans le dépôt, sans recopie systématique | `MASTER_MOTION_DESIGNER_PROMPT.md`, `AGENTS.md` | Documenté |
 | F-009 | Accueil, inventaire et analyse des ressources multimédias | `RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md` | Documenté |
 | F-010 | Modèle facultatif d'inventaire des ressources | `templates/INVENTAIRE_RESSOURCES.md` | Documenté |
+| F-011 | Analyse des vidéos de référence et intégration progressive du portrait/logo du producteur, avec planification multi-ratios | `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md` | Documenté |
 
 ## Propositions futures
 
