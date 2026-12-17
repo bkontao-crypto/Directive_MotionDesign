@@ -64,3 +64,7 @@ Cette confirmation ne doit être utilisée que si les lectures ont réellement �
 25. Une mission d'analyse MRI qui ne produit qu'une documentation Markdown n'est pas une production vidéo : ne pas lui ajouter artificiellement les CTA Social Growth System. Les règles Social Growth s'appliquent lorsqu'une véritable vidéo est produite.
 
 26. Pour toute mission où une référence visuelle peut aider, consulter de façon ciblée `MODEL_LIBRARY/README.md` et les rapports/techniques pertinents. Utiliser ces connaissances comme inspiration ou méthode lorsque cela sert réellement la mission ; ne pas imposer une référence non pertinente et ne pas charger toute la bibliothèque inutilement.
+
+## Chargement obligatoire de l'identité du producteur
+
+Pour chaque production vidéo, lire BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md avant le storyboard, même si aucune pièce jointe n'a été répétée dans le message courant. La présence du portrait et du logo doit être vérifiée dans l'espace privé de production et les ressources accessibles.
