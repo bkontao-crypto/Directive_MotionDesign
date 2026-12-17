@@ -50,3 +50,14 @@ Sans accès en écriture au dépôt, remettre l'entrée rédigée à l'utilisate
 ## Étape 7 — Proposer les évolutions utiles
 
 Si une production révèle une opportunité d'améliorer le référentiel, préparer une proposition distincte selon `EVOLUTION_SYSTEM/FEATURE_EXTENSION_PROTOCOL.md`. Ne pas modifier le dépôt ni activer une nouvelle règle sans autorisation du propriétaire.
+
+## Étape obligatoire — Prévol Social Growth et identité du producteur
+
+Avant de verrouiller le storyboard de toute vidéo :
+1. Inventorier et ouvrir le portrait validé du producteur et le logo Mister Design depuis les pièces jointes, l'espace privé de production et les dossiers personnels dédiés.
+2. Inscrire le portrait et le logo dans le storyboard avec leurs fichiers sources, timecodes, placement et traitement.
+3. Prévoir un CTA final demandant explicitement de s'abonner/suivre Mister Design sur Facebook et TikTok ET de partager la vidéo.
+4. Pour toute durée supérieure à 30 secondes, prévoir les rappels intermédiaires environ toutes les 30 secondes.
+5. Prévoir un écran final lisible contenant le logo, la signature et les deux demandes sociales.
+
+À l'étape de contrôle, vérifier ces éléments sur le fichier exporté. Si le portrait ou le logo manque, ou si une demande sociale est absente, ne pas déclarer la vidéo conforme/livrée. Demander le fichier manquant ou corriger le montage. Ne pas considérer une mention dans le storyboard comme une preuve de présence dans la vidéo.
