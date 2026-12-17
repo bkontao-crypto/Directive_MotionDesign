@@ -68,7 +68,7 @@ Si l'utilisateur transmet une vidéo, un extrait ou une image comme référence 
 6. `MOTION_REFERENCE_INTELLIGENCE/KNOWLEDGE_LIBRARY_PROTOCOL.md`
 7. `MOTION_REFERENCE_INTELLIGENCE/QUALITY_CONTROL.md`
 
-Exécute ensuite la mission sans demander à l'utilisateur de répéter le brief. Une référence = une branche dédiée créée depuis `feature/master-motion-designer-evolution`. Aucun média original ou extrait n'est stocké dans le dépôt ; seuls les rapports Markdown et fiches techniques sont conservés. Ne touche pas à `main`, ne fusionne pas et ne crée pas de PR sans demande explicite.
+Exécute ensuite la mission sans demander à l'utilisateur de répéter le brief. Une référence = une branche dédiée créée depuis `feature/master-motion-design-skill-v2`. Aucun média original ou extrait n'est stocké dans le dépôt ; seuls les rapports Markdown et fiches techniques sont conservés. Ne touche pas à `main`, ne fusionne pas et ne crée pas de PR sans demande explicite.
 
 ## Règles non facultatives pour chaque vidéo
 
