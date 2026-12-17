@@ -3,6 +3,8 @@
 Valable quand l'animation est dessinée dans une page web (canvas) et qu'il faut un fichier vidéo.
 
 ## 1. Principe
+
+Pour les productions du dépôt Directive_MotionDesign, le format final par défaut est TikTok vertical 9:16 (1080 × 1920). Un autre format n'est utilisé que sur demande explicite de l'utilisateur. Vérifier les dimensions réelles après encodage.
 Rendre chaque image à partir d'un temps précis (`temps = numéro_image / 30`), pas en temps réel. Le résultat est identique à chaque exécution et ne dépend pas de la puissance de la machine.
 
 ## 2. Étapes
