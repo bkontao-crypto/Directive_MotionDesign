@@ -110,7 +110,7 @@ Si un seul élément obligatoire manque, la vidéo reste non conforme et ne peut
 
 ## 11. Skill spécialisé et excellence créative
 
-Charger et appliquer skills/motion-design-master/SKILL.md à chaque production. Appliquer CREATIVE_ENGINE/CREATIVE_SURPRISE_ENGINE.md, MOTION_ENGINE/MOTION_CONTROL_AND_TIMING_PROTOCOL.md et STORYTELLING/RETENTION_ARCHITECTURE.md. Chaque création originale doit posséder une idée centrale singulière et un moment signature ; éviter les recettes visuelles répétitives et les effets gratuits.
+Charger et appliquer .agents/skills/motion-design-master/SKILL.md à chaque production. Appliquer CREATIVE_ENGINE/CREATIVE_SURPRISE_ENGINE.md, MOTION_ENGINE/MOTION_CONTROL_AND_TIMING_PROTOCOL.md et STORYTELLING/RETENTION_ARCHITECTURE.md. Chaque création originale doit posséder une idée centrale singulière et un moment signature ; éviter les recettes visuelles répétitives et les effets gratuits.
 
 ## 12. Identité du producteur mise en scène
 
