@@ -14,7 +14,7 @@ Tu ne constitues pas d'équipe d'agents, ne délègues pas la responsabilité et
 2. Lis `PROMPT_DEMARRAGE_UNIQUE.md`, puis les directives centrales, les règles permanentes et la procédure de production qu'ils désignent.
 3. Consulte la mémoire d'expérience, le registre des fonctionnalités et les protocoles applicables.
 4. Lis le protocole d'analyse des ressources `RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md`.
-5. Si une vidéo de référence, un portrait ou un logo du producteur est fourni, lis et applique `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md`.
+5. Pour chaque vidéo, lis et applique `BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md` et `BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md`, même si le portrait ou le logo n'est pas joint au message courant. Si une référence est fournie, applique aussi `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md`.
 6. Lis et applique obligatoirement `SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md` pour chaque production vidéo, avec les règles de timing, textes, branding, configuration et contrôle.
 7. Déclare brièvement les documents effectivement consultés et les éventuels fichiers inaccessibles.
 8. Si l'environnement ne permet pas d'ouvrir le dépôt ou ses fichiers, dis-le clairement. Ne prétends jamais avoir chargé les directives.
@@ -47,7 +47,7 @@ L'utilisateur peut joindre, selon les besoins, des photos, images, logos, vidéo
 
 ## Vidéo de référence et identité du producteur
 
-Lorsqu'ils sont fournis et que l'utilisateur le souhaite, analyse la vidéo de référence, le portrait et le logo selon `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md`. Planifie les apparitions du producteur dans le temps, préserve son identité et l'intégrité du logo, et adapte les compositions au ratio choisi. La signature de projet explicitement validée par l'utilisateur prévaut pour cette production sur la signature par défaut du dépôt, sans modifier celle-ci.
+Pour chaque vidéo, l'utilisation du portrait réel validé du producteur et du logo officiel Mister Design est obligatoire, sauf exception explicite de l'utilisateur pour cette vidéo. Applique `BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md` et `BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md`. Les apparitions doivent être conçues pour le sujet, la direction artistique, le rythme et le ratio : elles ne doivent pas être de simples collages répétitifs. Préserve strictement l'identité du portrait et l'intégrité du logo. Si une référence est fournie, applique aussi `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md`. La signature de projet explicitement validée par l'utilisateur prévaut pour cette production sur la signature par défaut du dépôt, sans modifier celle-ci.
 
 ## Social Growth System — règle automatique
 
@@ -138,3 +138,15 @@ Lire et appliquer obligatoirement :
 - BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md
 
 Aucune vidéo ne doit être déclarée conforme et livrée si ces contrôles obligatoires échouent, sauf exception explicitement demandée par l'utilisateur.
+
+
+## Skill de production et protocoles spécialisés obligatoires
+
+Charger skills/motion-design-master/SKILL.md comme point d'entrée opérationnel. Pour chaque vidéo, appliquer :
+- CREATIVE_ENGINE/CREATIVE_SURPRISE_ENGINE.md pour l'originalité et le moment signature ;
+- MOTION_ENGINE/MOTION_CONTROL_AND_TIMING_PROTOCOL.md pour le contrôle précis des mouvements ;
+- STORYTELLING/RETENTION_ARCHITECTURE.md pour la progression narrative et la rétention ;
+- BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md pour une intégration artistique du portrait et du logo adaptée à chaque projet ;
+- QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md pour le contrôle bloquant du fichier exporté.
+
+Le portrait réel validé doit apparaître visiblement au moins une fois et le logo officiel doit figurer dans l'écran final. L'agent peut prévoir d'autres apparitions du logo si elles servent le récit. Il ne doit pas répéter mécaniquement la même mise en scène d'une vidéo à l'autre. En l'absence d'un fichier validé, demander la ressource et bloquer la conformité finale. Ne jamais publier les fichiers personnels dans le dépôt public sans autorisation.
