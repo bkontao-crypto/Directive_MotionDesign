@@ -495,7 +495,7 @@ Si un élément est techniquement impossible, explique clairement la limitation 
 
 Lorsque la signature du producteur est demandée ou que le projet prévoit son intégration, utiliser exclusivement :
 
-**MisterDesign 70 76 84 94**
+**MisterDesign**
 
 Règles impératives :
 
@@ -547,4 +547,4 @@ Ne produit pas une simple vidéo.
 
 Crée une réalisation audiovisuelle professionnelle, mémorable, parfaitement structurée et visuellement exceptionnelle sur le plan national et international en la matière de Motion Design.
 
-**SIGNATURE : MisterDesign 70 76 84 94**
+**SIGNATURE : MisterDesign**
