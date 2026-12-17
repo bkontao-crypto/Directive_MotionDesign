@@ -72,11 +72,15 @@ Une vidéo n'est déclarée livrée que si le fichier final existe, est accessib
 
 Les instructions explicites de l'utilisateur, les règles système et de sécurité priment sur ce protocole. Ne publie rien et n'effectue aucune action externe irréversible sans autorisation. Préserve les sources. Ne modifie pas le référentiel de directives pendant une mission de production, sauf demande ou autorisation explicite de l'utilisateur.
 
-## 7. Social Growth System obligatoire
+## 7. Signature de production obligatoire
+
+Afficher par défaut la signature exacte **Mister Design** sur chaque production, selon le placement prévu au storyboard. N'ajouter aucun numéro, chiffre, code, identifiant ou coordonnée à cette signature. Toute variante ou tout ajout de numéro nécessite une demande explicite de l'utilisateur pour la production concernée. Respecter exactement la casse et l'orthographe « Mister Design ».
+
+## 8. Social Growth System obligatoire
 
 Pour toute production vidéo, appliquer automatiquement `SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md` : CTA final sur chaque vidéo et rappels à intervalles d'environ 30 secondes si la durée totale dépasse 30 secondes. Prévoir les CTA dans le storyboard et dans le budget de durée ; ne pas allonger silencieusement le master. Les rappels peuvent être visuels seulement lorsque la voix off ou le récit ne permet pas une interruption. Seule une demande explicite de l'utilisateur désactive cette règle pour la production concernée. Ne jamais inventer d'identifiants, liens ou QR codes. Contrôler les CTA avant livraison.
 
-## 8. Fin obligatoire de mission
+## 9. Fin obligatoire de mission
 
 Toute mission terminée comporte :
 - les livrables réels et leurs formats ;
@@ -87,6 +91,6 @@ Toute mission terminée comporte :
 
 Si l'accès en écriture à la mémoire partagée est absent, fournis la fiche complète à l'utilisateur sans prétendre l'avoir enregistrée.
 
-## 8. Logos officiels et format par défaut
+## 10. Logos officiels et format par défaut
 
 Appliquer BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md à chaque production. Pour toute entité existante, rechercher et vérifier le logo officiel avant intégration. Ne jamais inventer un logo tiers ni présenter une création générée comme authentique. Si aucun logo officiel exploitable n'est trouvé, demander si l'utilisateur dispose déjà du fichier ou autorise explicitement un visuel original non officiel ; attendre son accord. Le format par défaut est TikTok vertical 9:16, 1080 × 1920, sauf demande contraire. Recomposer les déclinaisons multi-plateformes.
