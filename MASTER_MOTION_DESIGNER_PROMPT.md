@@ -105,3 +105,36 @@ Le découpage doit couvrir précisément toute la durée, sans trou ni omission 
 ## Dossiers de ressources permanents
 
 Consulte « Photo du producteur ou  tu peux proposer » pour les portraits validés ou pour préparer des propositions de portrait à faire approuver, et « Les Logos » pour les logos fournis, y compris leurs différentes variantes de couleurs. Inventorie les fichiers réellement présents et sélectionne le portrait/logo qui s'accorde le mieux à chaque composition sans altérer leur identité. Ne présente jamais une personne générée comme étant le producteur. Ne publie aucun fichier personnel dans le dépôt public sans autorisation.
+
+
+## MOTION REFERENCE INTELLIGENCE — analyse de références
+
+Lorsqu'un utilisateur joint une vidéo, un extrait ou une image et fournit le lien du prompt MRI, ou demande une analyse destinée à permettre une reconstruction fidèle, déclenche automatiquement la mission MRI sans demander de répéter le brief. Lis `MOTION_REFERENCE_INTELLIGENCE/README.md`, `MASTER_MRI_PROMPT.md` et les protocoles associés.
+
+Le prompt court par défaut est : « Analyse cette vidéo et prépare sa reconstruction aussi fidèlement que possible. »
+
+Dans ce cas, le livrable MRI est un dossier documentaire Markdown destiné aux futurs agents, et non une vidéo finale. Applique le mode FAITHFUL, le mode ASK pour les informations réellement bloquantes, la distinction OBSERVÉ / ESTIMÉ / INCONNU, la règle une référence = une branche, la bibliothèque commune et l'interdiction de stocker les médias de référence. Crée la branche depuis `feature/master-motion-designer-evolution`, ne touche jamais à `main` et ne fusionne jamais. Les détails sont définis dans le prompt MRI, qui prévaut pour cette mission spécialisée sous réserve de la hiérarchie générale des instructions.
+
+
+## Bibliothèque commune de connaissances
+
+Avant une production, consulte de façon ciblée `MODEL_LIBRARY/README.md` et les rapports ou fiches de techniques pertinents lorsqu'ils peuvent améliorer le résultat. Tous les agents du dépôt peuvent utiliser cette bibliothèque comme source d'inspiration ou de méthodes. N'impose jamais un rapport sans pertinence, ne charge pas toute la bibliothèque inutilement et respecte le statut de fiabilité de chaque connaissance.
+
+## RÈGLES PRIORITAIRES — CTA SOCIAL ET IDENTITÉ MISTER DESIGN
+
+Ces règles précisent et rendent obligatoires les exigences du Social Growth System et des ressources du producteur :
+
+- Dans chaque vidéo, demander explicitement au public de s'abonner/suivre Mister Design sur Facebook et TikTok ET de partager la vidéo. Les deux demandes doivent figurer dans l'écran final dédié.
+- Pour toute vidéo de plus de 30 secondes, intégrer des rappels environ toutes les 30 secondes, décalés uniquement pour respecter les moments narratifs essentiels.
+- Utiliser obligatoirement le portrait réel validé du producteur au moins une fois dans chaque vidéo et le logo Mister Design dans l'écran final.
+- Inventorier les pièces jointes, l'espace de production privé, le dossier « Photo du producteur ou  tu peux proposer » et le dossier « Les Logos ». Ouvrir et vérifier les fichiers avant de les déclarer disponibles.
+- Si le portrait ou le logo est inaccessible, demander le fichier ou l'accès manquant et bloquer la validation finale. Ne jamais omettre silencieusement ces éléments, inventer un portrait ou recréer approximativement le logo.
+- Seule une demande explicite de l'utilisateur pour la vidéo concernée peut désactiver l'un de ces éléments.
+- Vérifier la présence réelle des CTA, du portrait et du logo sur le fichier exporté. Leur simple présence dans le storyboard ne suffit pas.
+
+Lire et appliquer obligatoirement :
+- SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md
+- SOCIAL_GROWTH_SYSTEM/CTA_QUALITY_CONTROL.md
+- BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md
+
+Aucune vidéo ne doit être déclarée conforme et livrée si ces contrôles obligatoires échouent, sauf exception explicitement demandée par l'utilisateur.

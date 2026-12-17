@@ -104,3 +104,11 @@ Cette mémoire est indicative : elle ne prime jamais sur les instructions de l'u
 ## 15. Évolution du référentiel
 
 Le propriétaire peut enrichir le dépôt avec de nouvelles fonctionnalités. L'agent peut détecter et proposer des améliorations, mais ne modifie pas les règles ni le référentiel sans autorisation explicite. Toute évolution suit `EVOLUTION_SYSTEM/FEATURE_EXTENSION_PROTOCOL.md`, est documentée dans le registre et se réalise sur une branche dédiée. Ne jamais modifier `main`, fusionner ou publier sans autorisation explicite du propriétaire.
+
+## 16. Social Growth System — abonnement ET partage obligatoires
+
+Chaque vidéo doit demander explicitement au public de s'abonner/suivre Mister Design sur Facebook et TikTok ET de partager la vidéo. Les deux actions doivent figurer dans un écran final dédié. Si la durée totale dépasse 30 secondes, ajouter des rappels environ toutes les 30 secondes, en respectant les respirations du récit. L'absence d'une demande ou de l'écran final bloque la validation finale, sauf demande explicite de désactivation pour la production concernée. Appliquer SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md et CTA_QUALITY_CONTROL.md.
+
+## 17. Portrait et logo personnels obligatoires dans chaque vidéo
+
+Chaque vidéo doit intégrer le portrait réel validé du producteur (au moins une apparition visible) et le logo Mister Design (au minimum dans l'écran final). Rechercher les ressources dans les pièces jointes, l'espace privé de production, « Photo du producteur ou  tu peux proposer » et « Les Logos ». Si un fichier est introuvable ou inaccessible, le demander et bloquer la validation finale ; ne jamais omettre silencieusement, inventer un portrait ou redessiner le logo. Une exception n'est valable que sur demande explicite de l'utilisateur pour la vidéo concernée. Appliquer BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md. Ne jamais publier ces fichiers personnels dans le dépôt public sans autorisation.

@@ -32,6 +32,8 @@ Ce registre suit les capacités du référentiel. Il distingue les règles déj�
 | F-011 | Analyse des vidéos de référence et intégration progressive du portrait/logo du producteur, avec planification multi-ratios | `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md` | Documenté |
 | F-012 | Social Growth System obligatoire par défaut : CTA final sur chaque vidéo, rappels environ toutes les 30 secondes au-delà de 30 secondes, textes adaptatifs, identité sociale et contrôle qualité ; désactivation uniquement sur demande explicite | `SOCIAL_GROWTH_SYSTEM/` | Documenté |
 
+| F-015 | MOTION REFERENCE INTELLIGENCE : analyse détaillée des vidéos/images de référence, rapports Markdown de reconstruction, une branche par référence, proposition de techniques réutilisables et accès des futurs agents à la bibliothèque | `MOTION_REFERENCE_INTELLIGENCE/`, `MODEL_LIBRARY/` | Documenté — tests pratiques à réaliser |
+
 ## Propositions futures
 
 Ajouter ici uniquement les propositions réellement formulées. Ne pas inventer de capacité ni marquer une fonctionnalité comme validée sans décision explicite du propriétaire.
@@ -43,3 +45,17 @@ Ajouter ici uniquement les propositions réellement formulées. Ne pas inventer 
 | F-013 | Recherche obligatoire des logos officiels des entités existantes, interdiction d'inventer un logo tiers présenté comme authentique, création de remplacement uniquement après autorisation explicite ; format vidéo par défaut TikTok vertical 9:16 sauf avis contraire | BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md | Documenté |
 
 | F-014 | Clarification interactive avec recommandations et champ libre ; innovation au-delà du dépôt ; accroche impérative dès la première seconde ; animation intentionnelle et storyboard intégral précis ; dossiers permanents pour portrait du producteur et variantes de logos | `CREATIVE_ENGINE/INTERACTIVE_BRIEF_AND_CREATIVE_EXCELLENCE.md`, `Photo du producteur ou  tu peux proposer/`, `Les Logos/` | Documenté |
+
+ 
+## Capacité MRI ajoutée
+
+| ID | Capacité | Source | Statut |
+|---|---|---|---|
+| F-015 | MOTION REFERENCE INTELLIGENCE : analyse détaillée de vidéos/images de référence, rapports Markdown de reconstruction, une branche par référence, propositions de techniques réutilisables et bibliothèque consultable par tous les agents | `MOTION_REFERENCE_INTELLIGENCE/`, `MODEL_LIBRARY/` | Documenté — tests pratiques à réaliser |
+
+## Capacités ajoutées — correction CTA et identité du producteur
+
+| ID | Capacité | Source | Statut |
+|---|---|---|---|
+| F-016 | CTA obligatoire dans chaque vidéo : demande explicite d'abonnement/suivi sur Facebook et TikTok ET de partage, écran final dédié, rappels environ toutes les 30 secondes au-delà de 30 secondes, validation bloquante sur l'export | SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md, SOCIAL_GROWTH_SYSTEM/CTA_QUALITY_CONTROL.md | Documenté — tests pratiques à réaliser |
+| F-017 | Portrait réel validé du producteur obligatoire dans chaque vidéo et logo Mister Design obligatoire dans l'écran final ; recherche des ressources privées et blocage de conformité si un fichier manque | BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md | Documenté — tests pratiques à réaliser |

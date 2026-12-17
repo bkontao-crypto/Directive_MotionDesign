@@ -121,3 +121,10 @@ Le compte rendu ne doit pas retarder inutilement le travail lorsque les ressourc
 Pour tout logo d'une entité existante, appliquer BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md. Rechercher d'abord la version officielle sur les sources de l'entité et enregistrer la provenance. Ne jamais fabriquer un logo tiers. Si aucun fichier officiel exploitable n'est disponible, demander si l'utilisateur possède déjà le logo ou autorise explicitement un visuel original non officiel ; attendre la réponse avant de créer. Pour le logo de l'utilisateur, demander son fichier s'il indique en posséder un et le privilégier.
 
 Si aucune plateforme ni aucun ratio n'est indiqué, retenir TikTok vertical 9:16 (1080 × 1920) comme hypothèse par défaut et le signaler. Toute instruction contraire de l'utilisateur prévaut.
+
+
+## Références destinées à MOTION REFERENCE INTELLIGENCE
+
+Lorsqu'une vidéo, un extrait ou une image est transmis pour analyse et documentation de reconstruction, appliquer les protocoles `MOTION_REFERENCE_INTELLIGENCE/`. Le média est une entrée temporaire d'analyse, pas un fichier à archiver dans le dépôt.
+
+Pour une mission MRI, ne jamais ajouter au dépôt la vidéo originale, les photos, les captures, les miniatures, les planches-contacts, les images-clés ou les pistes audio extraites. Le dépôt conserve uniquement les rapports Markdown, les métadonnées textuelles strictement utiles et les fiches de techniques réutilisables. Les limites d'accès au média doivent être signalées.
