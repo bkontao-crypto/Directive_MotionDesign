@@ -116,7 +116,7 @@ Chaque vidéo doit intégrer le portrait réel validé du producteur (au moins u
 
 ## 18. Skill Motion Design obligatoire
 
-Pour toute production vidéo, appliquer skills/motion-design-master/SKILL.md ainsi que les protocoles spécialisés de créativité, mouvement, rétention, identité du producteur et contrôle d'export. Ils complètent les présentes règles et ne les remplacent pas.
+Pour toute production vidéo, appliquer .agents/skills/motion-design-master/SKILL.md ainsi que les protocoles spécialisés de créativité, mouvement, rétention, identité du producteur et contrôle d'export. Ils complètent les présentes règles et ne les remplacent pas.
 
 ## 19. Créativité distinctive et anti-répétition
 
