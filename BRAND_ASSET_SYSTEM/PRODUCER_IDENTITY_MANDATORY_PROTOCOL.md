@@ -66,3 +66,15 @@ Le rapport final doit nommer les fichiers utilisés et indiquer les timecodes co
 ## 7. Protection des fichiers personnels
 
 Les ressources personnelles peuvent rester dans l'espace privé de production et ne doivent pas être ajoutées au dépôt GitHub public sans autorisation explicite. Le dépôt public conserve le protocole et les références de dossiers, pas les photos ni les logos personnels eux-mêmes.
+
+
+## 8. Mise en scène artistique adaptée à chaque vidéo
+
+Appliquer également BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md. La présence obligatoire ne doit pas devenir un collage mécanique :
+- imaginer une intégration distincte, cohérente avec le thème, le ton, la palette, la composition, le rythme et le ratio de la vidéo ;
+- prévoir une apparition du portrait construite comme un vrai plan ou un élément narratif, avec détourage, lumière, profondeur, cadre, parallaxe ou mouvement de caméra selon le concept ;
+- intégrer le logo dans l'univers graphique avec une révélation soignée, sans déformer son dessin ni ses proportions ;
+- garder le logo dans l'écran final et prévoir une apparition supplémentaire uniquement si elle renforce la composition ;
+- éviter les mêmes positions, transitions et effets par défaut à chaque production.
+
+Le storyboard doit expliquer pourquoi le traitement choisi convient à cette vidéo. Le contrôle final vérifie non seulement la présence du portrait et du logo, mais aussi la qualité de leur intégration, leur lisibilité et leur fidélité.
