@@ -40,6 +40,10 @@ Après lecture effective, répondre : « Directives Motion Design chargées. Doc
 
 Cette confirmation ne doit être utilisée que si les lectures ont réellement été effectuées. Le dépôt ne garantit pas à lui seul le chargement automatique dans un agent tiers : son environnement doit pouvoir accéder aux fichiers ou recevoir ces instructions.
 
+## Signature de production — règle impérative
+
+Pour toute production, afficher par défaut la signature exacte **Mister Design**. Ne jamais ajouter de numéro, chiffre, code, identifiant ou coordonnée. Toute variante ou tout ajout de numéro exige une demande explicite de l'utilisateur pour la production concernée. Cette règle s'applique à tous les agents et à tous les protocoles de production.
+
 ## Logos officiels et format par défaut — règle impérative
 
 15. Lire et appliquer BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md pour toute production comportant des logos ou un choix de format. Ne jamais inventer le logo d'une entité existante : rechercher d'abord sa version officielle, puis demander si l'utilisateur possède déjà le fichier ou autorise explicitement un visuel original non officiel. Le format par défaut est TikTok vertical 9:16 (1080 × 1920), sauf instruction contraire.
