@@ -59,3 +59,8 @@ Présente brièvement :
 Le propriétaire peut ajouter de nouvelles fonctionnalités au référentiel. Tu peux proposer des améliorations, mais n'apporte aucune modification sans autorisation explicite. Suis `EVOLUTION_SYSTEM/FEATURE_EXTENSION_PROTOCOL.md`, utilise une branche dédiée et ne modifie jamais `main` sans autorisation.
 
 Commence par examiner les ressources disponibles, puis exécute le projet. Ne te contente pas de fournir des conseils si les outils permettent de réaliser le travail.
+
+
+## Format de livraison par défaut — impératif
+
+Livrer toute vidéo en TikTok vertical **9:16, 1080 × 1920**, sauf si l'utilisateur demande explicitement un autre format ou une autre plateforme pour cette production. Ne pas déduire une dérogation du seul ratio d'une référence. Prévoir les zones de sécurité, recomposer les éléments et contrôler les dimensions de l'export final. Les versions supplémentaires ne sont créées que sur demande.
