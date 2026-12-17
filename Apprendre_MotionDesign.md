@@ -2560,3 +2560,6 @@ Règle pour l'agent IA : à grande échelle, l'ancrage devient plus critique, pa
 - [ ] Produit reconnaissable (forme, logo, couleurs, étiquette)
 
 Résumé : Les savoirs « premium » complémentaires sont le Brand DNA programmatique (extraction des paramètres hex/typo/structure, contraintes déterministes, double filtre Director + Brand Safety, 42%→89% de conformité), le verrouillage d'identité (identity lock explicite, negative cues par mode de défaillance, diagnostic symptom→cause→fix, post-production en dernier recours), et les Master Reference Assets (pack de source de vérité, immovable défini, ré-ancrage périodique, ancrage multimodal, l'échelle multiplie l'incohérence sans ancrage).
+
+
+> **Règle du dépôt Directive_MotionDesign :** sauf demande explicite contraire de l'utilisateur pour une production précise, le format de livraison vidéo par défaut est TikTok vertical 9:16 (1080 × 1920). Les formats 16:9, 1:1 ou 4:5 décrits dans ce document sont des possibilités techniques, pas des formats de livraison par défaut. Vérifier le ratio réel de l'export.

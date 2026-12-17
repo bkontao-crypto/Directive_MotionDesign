@@ -4,7 +4,7 @@ Format conseillé pour consigner une production, sans donnée personnelle ni nom
 
 ```
 ### Entrée N — date — agent — type de production
-- Contexte : durée, format, ressources reçues
+- Contexte : durée, format livré (TikTok 9:16 par défaut, sauf demande contraire explicite), ressources reçues
 - A bien fonctionné :
 - Pièges rencontrés :
 - Non vérifié / limites :

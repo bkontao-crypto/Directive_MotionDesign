@@ -9,7 +9,7 @@ Ce document rassemble, nettoie et classe six séries de commandes en un seul gui
 
 **Utilisable avec n'importe quel générateur d'images ou de vidéos IA :** copiez une commande, combinez-en plusieurs, ajoutez la photo de votre produit.
 
-**MisterDesign — 70 76 84 94**  
+**MisterDesign**  
 *Édition de novembre 2026*
 
 ---
@@ -94,7 +94,8 @@ Chaque commande est un **raccourci créatif** : un nom court qui déclenche un s
 - Éviter les déformations, les duplications et les textes illisibles.
 - Assurer des mouvements **fluides, réalistes et cohérents**.
 - Utiliser un **éclairage professionnel** et une finition commerciale.
-- Adapter le format à la destination : **9:16** pour Reels et TikTok, **16:9** pour une publicité horizontale, **1:1** pour une publication carrée.
+- **Format de livraison par défaut : TikTok vertical 9:16 (1080 × 1920)** pour chaque vidéo. Un autre ratio ou une autre plateforme n'est utilisé que sur demande explicite de l'utilisateur pour cette production.
+- Si une autre destination est explicitement demandée, adapter le format : **9:16** pour Reels et TikTok, **16:9** pour une publicité horizontale, **1:1** pour une publication carrée.
 - Faire en sorte que chaque scène soit **exploitable dans une véritable campagne marketing**.
 
 ### Règle universelle de préservation du produit
@@ -414,7 +415,7 @@ Faire parler, présenter ou utiliser le produit par un personnage. Le format roi
 
 ---
 
-*Bibliothèque de commandes publicitaires IA — MisterDesign · 70 76 84 94*  
+*Bibliothèque de commandes publicitaires IA — MisterDesign · *  
 *Page 3 / 52 (extrait converti — pages 1 à 13)*
 ---
 
@@ -809,7 +810,7 @@ Faire parler, présenter ou utiliser le produit par un personnage. Le format roi
 
 ---
 
-*Extension de la bibliothèque — MisterDesign · 70 76 84 94 · Édition novembre 2026*
+*Extension de la bibliothèque — MisterDesign ·  · Édition novembre 2026*
 *124 commandes additionnelles · numérotation 090 → 315 (les combos 306-315 sont des exemples prêts à l'emploi)*
 ---
 
@@ -999,5 +1000,5 @@ Faire parler, présenter ou utiliser le produit par un personnage. Le format roi
 
 ---
 
-*Extension 2 de la bibliothèque — MisterDesign · 70 76 84 94 · Édition novembre 2026*
+*Extension 2 de la bibliothèque — MisterDesign ·  · Édition novembre 2026*
 *96 commandes additionnelles · numérotation 316 → 411*

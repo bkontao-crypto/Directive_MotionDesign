@@ -39,9 +39,9 @@ Voir [`RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md`](RESOURCE_SYSTEM/R
 
 ### Référence vidéo et signature du producteur
 
-L'utilisateur peut aussi fournir une vidéo de référence, son portrait et son logo. L'agent analyse le rythme et les apparitions du producteur, puis peut intégrer son image progressivement et terminer par une signature de marque validée. Le protocole protège l'identité du portrait, l'intégrité du logo et distingue l'inspiration d'une reproduction. Les formats verticaux 9:16, horizontaux 16:9, carrés et autres ratios sont planifiés selon la diffusion ; les déclinaisons multiples nécessitent une recomposition dédiée.
+Pour chaque vidéo, le portrait réel validé du producteur et le logo Mister Design sont obligatoires. Le portrait doit apparaître de manière visible et soignée au moins une fois ; le logo doit figurer dans l'écran final. Leur mise en scène est conçue spécialement pour le sujet, le style, le rythme et le format de chaque production. Les fichiers personnels restent privés et ne sont pas publiés dans ce dépôt sans autorisation. Une ressource inaccessible bloque la validation finale. Les vidéos de référence servent à analyser les mouvements, le rythme et les principes d'apparition, sans copier les éléments protégés de tiers.
 
-## Documents principaux
+## Skill opérationnel et contrôle d'excellence\n\n- [Skill Master Motion Design](.agents/skills/motion-design-master/SKILL.md) — point d'entrée opérationnel à charger pour chaque production.\n- [Creative Surprise Engine](CREATIVE_ENGINE/CREATIVE_SURPRISE_ENGINE.md) — originalité, moment signature et anti-répétition.\n- [Motion Engine](MOTION_ENGINE/MOTION_CONTROL_AND_TIMING_PROTOCOL.md) — mouvements, trajectoires, easing et synchronisation.\n- [Retention Architecture](STORYTELLING/RETENTION_ARCHITECTURE.md) — accroche, progression, point culminant et conclusion.\n- [Intégration cinématique du producteur](BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md) — portrait et logo mis en scène selon chaque projet.\n- [Export Verification Gate](QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md) — contrôle bloquant du fichier final.\n\n## Documents principaux
 
 - [`AGENTS.md`](AGENTS.md) — point d'entrée obligatoire.
 - [`MASTER_MOTION_DESIGNER_PROMPT.md`](MASTER_MOTION_DESIGNER_PROMPT.md) — prompt général permanent à stocker dans le dépôt.
@@ -94,7 +94,7 @@ Le dépôt centralise des directives, mais ne peut pas garantir leur chargement 
 
 ## Logos officiels et format vidéo par défaut
 
-Le protocole BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md impose une recherche prioritaire des logos officiels pour toute entité existante. Il est interdit d'inventer ou de générer un logo tiers présenté comme authentique. Si aucun logo officiel exploitable n'est trouvé, l'agent demande si l'utilisateur possède déjà le fichier ou autorise explicitement un visuel original non officiel ; aucune création n'est faite sans accord. Le format par défaut est TikTok vertical 9:16 (1080 × 1920), sauf instruction contraire. Les demandes explicites de format et les contraintes de plateforme priment.
+Le protocole BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md impose une recherche prioritaire des logos officiels pour toute entité existante. Il est interdit d'inventer ou de générer un logo tiers présenté comme authentique. Si aucun logo officiel exploitable n'est trouvé, l'agent demande si l'utilisateur possède déjà le fichier ou autorise explicitement un visuel original non officiel ; aucune création n'est faite sans accord. Le format de livraison par défaut de toute vidéo est impérativement TikTok vertical 9:16 (1080 × 1920). Un autre format ou une autre plateforme n'est utilisé que sur demande explicite de l'utilisateur pour cette production. Une référence d'un autre ratio ne change pas cette règle. Les zones de sécurité et les dimensions réelles de l'export sont contrôlées.
 
 ## Excellence créative et clarification interactive
 
@@ -123,6 +123,17 @@ MRI transforme les vidéos, extraits et images de référence en rapports Markdo
 - [Contrôle qualité MRI](MOTION_REFERENCE_INTELLIGENCE/QUALITY_CONTROL.md)
 - [Bibliothèque de rapports et techniques](MODEL_LIBRARY/README.md)
 
-Chaque référence dispose de sa branche `Video_reference_DDMMYYYY_HHhMM`, créée depuis `feature/master-motion-designer-evolution`. L'agent ne touche pas à `main` et ne fusionne jamais. Le propriétaire garde la décision de fusion.
+Chaque référence dispose de sa branche `Video_reference_DDMMYYYY_HHhMM`, créée depuis `feature/master-motion-design-skill-v2`. L'agent ne touche pas à `main` et ne fusionne jamais. Le propriétaire garde la décision de fusion.
 
 La bibliothèque conserve uniquement des rapports Markdown et des fiches techniques. Aucune vidéo, image, capture ou image-clé de référence n'est stockée dans le dépôt. Tous les agents peuvent consulter les rapports pertinents, et les techniques utiles sont proposées dans la bibliothèque commune au sein de la branche de référence.
+
+## Exigences obligatoires à chaque production vidéo
+
+Le Social Growth System impose un CTA final demandant explicitement les deux actions : **s'abonner/suivre Mister Design sur Facebook et TikTok ET partager la vidéo**. Les deux demandes doivent apparaître sur un écran final dédié. Pour les vidéos de plus de 30 secondes, ajouter des rappels environ toutes les 30 secondes. Une absence bloque la validation finale, sauf demande explicite de désactivation par le propriétaire pour la vidéo concernée.
+
+Le portrait réel validé du producteur et le logo personnel Mister Design sont également obligatoires dans chaque vidéo : le portrait apparaît visiblement au moins une fois et le logo figure dans l'écran final. L'agent doit rechercher les fichiers dans les pièces jointes, l'espace privé de production et les dossiers personnels dédiés. Si un fichier est inaccessible, il le demande et bloque la validation finale au lieu de l'omettre. Les fichiers personnels ne sont pas publiés dans ce dépôt public sans autorisation.
+
+Protocoles de référence :
+- SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md
+- SOCIAL_GROWTH_SYSTEM/CTA_QUALITY_CONTROL.md
+- BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md

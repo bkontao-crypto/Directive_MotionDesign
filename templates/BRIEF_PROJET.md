@@ -14,7 +14,7 @@
 ## 2. Destination et caractéristiques
 
 - **Plateforme :**
-- **Format :** vertical 9:16 / horizontal 16:9 / carré 1:1 / autre
+- **Format de livraison :** TikTok vertical 9:16 (1080 × 1920) par défaut / autre format uniquement sur demande explicite
 - **Résolution souhaitée :**
 - **Fréquence d'images :**
 - **Durée cible :**
@@ -68,7 +68,7 @@
 - **Producteur / réalisateur / crédits :**
 - **Position souhaitée :**
 
-Signature par défaut, sauf indication contraire : **MisterDesign 70 76 84 94**.
+Signature par défaut, sauf indication contraire : **MisterDesign**.
 
 ## 8. Validation
 

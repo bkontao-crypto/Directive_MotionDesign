@@ -64,3 +64,8 @@ Avant livraison, contrôler :
 - les zones de sécurité, textes, sous-titres, logos et CTA restent lisibles sur mobile.
 
 En cas de doute sur l'authenticité d'un logo, ne pas l'utiliser comme logo officiel : demander confirmation ou poursuivre sans lui.
+
+
+## 7. Priorité obligatoire du format de livraison TikTok
+
+La règle de la section 6 s'applique à **toute livraison vidéo**, pas uniquement lorsque le format est absent du brief : le master final est obligatoirement en vertical TikTok **9:16, 1080 × 1920** par défaut. Un autre format n'est autorisé que si l'utilisateur demande explicitement, pour cette production, une autre plateforme ou un autre ratio. Une vidéo de référence horizontale/carrée, un exemple, une habitude supposée ou une préférence technique de l'agent ne remplace pas cette demande explicite. L'agent doit annoncer brièvement l'hypothèse TikTok au démarrage, composer pour les zones de sécurité mobile et vérifier le ratio et la résolution du fichier exporté. Ne pas produire de déclinaisons supplémentaires sans demande.

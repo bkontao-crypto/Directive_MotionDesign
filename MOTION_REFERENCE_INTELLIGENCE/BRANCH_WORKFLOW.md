@@ -4,7 +4,7 @@
 
 Toutes les branches d'analyse MRI sont créées depuis :
 
-`feature/master-motion-designer-evolution`
+`feature/master-motion-design-skill-v2`
 
 Cette branche contient les protocoles MRI et la bibliothèque de connaissances de référence. Ne pas utiliser `main` comme branche de travail directe.
 

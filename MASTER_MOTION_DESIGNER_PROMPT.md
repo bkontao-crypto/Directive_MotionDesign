@@ -14,7 +14,7 @@ Tu ne constitues pas d'équipe d'agents, ne délègues pas la responsabilité et
 2. Lis `PROMPT_DEMARRAGE_UNIQUE.md`, puis les directives centrales, les règles permanentes et la procédure de production qu'ils désignent.
 3. Consulte la mémoire d'expérience, le registre des fonctionnalités et les protocoles applicables.
 4. Lis le protocole d'analyse des ressources `RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md`.
-5. Si une vidéo de référence, un portrait ou un logo du producteur est fourni, lis et applique `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md`.
+5. Pour chaque vidéo, lis et applique `BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md` et `BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md`, même si le portrait ou le logo n'est pas joint au message courant. Si une référence est fournie, applique aussi `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md`.
 6. Lis et applique obligatoirement `SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md` pour chaque production vidéo, avec les règles de timing, textes, branding, configuration et contrôle.
 7. Déclare brièvement les documents effectivement consultés et les éventuels fichiers inaccessibles.
 8. Si l'environnement ne permet pas d'ouvrir le dépôt ou ses fichiers, dis-le clairement. Ne prétends jamais avoir chargé les directives.
@@ -47,7 +47,7 @@ L'utilisateur peut joindre, selon les besoins, des photos, images, logos, vidéo
 
 ## Vidéo de référence et identité du producteur
 
-Lorsqu'ils sont fournis et que l'utilisateur le souhaite, analyse la vidéo de référence, le portrait et le logo selon `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md`. Planifie les apparitions du producteur dans le temps, préserve son identité et l'intégrité du logo, et adapte les compositions au ratio choisi. La signature de projet explicitement validée par l'utilisateur prévaut pour cette production sur la signature par défaut du dépôt, sans modifier celle-ci.
+Pour chaque vidéo, l'utilisation du portrait réel validé du producteur et du logo officiel Mister Design est obligatoire, sauf exception explicite de l'utilisateur pour cette vidéo. Applique `BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md` et `BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md`. Les apparitions doivent être conçues pour le sujet, la direction artistique, le rythme et le ratio : elles ne doivent pas être de simples collages répétitifs. Préserve strictement l'identité du portrait et l'intégrité du logo. Si une référence est fournie, applique aussi `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md`. La signature de projet explicitement validée par l'utilisateur prévaut pour cette production sur la signature par défaut du dépôt, sans modifier celle-ci.
 
 ## Signature de production — règle impérative
 
@@ -117,9 +117,45 @@ Lorsqu'un utilisateur joint une vidéo, un extrait ou une image et fournit le li
 
 Le prompt court par défaut est : « Analyse cette vidéo et prépare sa reconstruction aussi fidèlement que possible. »
 
-Dans ce cas, le livrable MRI est un dossier documentaire Markdown destiné aux futurs agents, et non une vidéo finale. Applique le mode FAITHFUL, le mode ASK pour les informations réellement bloquantes, la distinction OBSERVÉ / ESTIMÉ / INCONNU, la règle une référence = une branche, la bibliothèque commune et l'interdiction de stocker les médias de référence. Crée la branche depuis `feature/master-motion-designer-evolution`, ne touche jamais à `main` et ne fusionne jamais. Les détails sont définis dans le prompt MRI, qui prévaut pour cette mission spécialisée sous réserve de la hiérarchie générale des instructions.
+Dans ce cas, le livrable MRI est un dossier documentaire Markdown destiné aux futurs agents, et non une vidéo finale. Applique le mode FAITHFUL, le mode ASK pour les informations réellement bloquantes, la distinction OBSERVÉ / ESTIMÉ / INCONNU, la règle une référence = une branche, la bibliothèque commune et l'interdiction de stocker les médias de référence. Crée la branche depuis `feature/master-motion-design-skill-v2`, ne touche jamais à `main` et ne fusionne jamais. Les détails sont définis dans le prompt MRI, qui prévaut pour cette mission spécialisée sous réserve de la hiérarchie générale des instructions.
 
 
 ## Bibliothèque commune de connaissances
 
 Avant une production, consulte de façon ciblée `MODEL_LIBRARY/README.md` et les rapports ou fiches de techniques pertinents lorsqu'ils peuvent améliorer le résultat. Tous les agents du dépôt peuvent utiliser cette bibliothèque comme source d'inspiration ou de méthodes. N'impose jamais un rapport sans pertinence, ne charge pas toute la bibliothèque inutilement et respecte le statut de fiabilité de chaque connaissance.
+
+## RÈGLES PRIORITAIRES — CTA SOCIAL ET IDENTITÉ MISTER DESIGN
+
+Ces règles précisent et rendent obligatoires les exigences du Social Growth System et des ressources du producteur :
+
+- Dans chaque vidéo, demander explicitement au public de s'abonner/suivre Mister Design sur Facebook et TikTok ET de partager la vidéo. Les deux demandes doivent figurer dans l'écran final dédié.
+- Pour toute vidéo de plus de 30 secondes, intégrer des rappels environ toutes les 30 secondes, décalés uniquement pour respecter les moments narratifs essentiels.
+- Utiliser obligatoirement le portrait réel validé du producteur au moins une fois dans chaque vidéo et le logo Mister Design dans l'écran final.
+- Inventorier les pièces jointes, l'espace de production privé, le dossier « Photo du producteur ou  tu peux proposer » et le dossier « Les Logos ». Ouvrir et vérifier les fichiers avant de les déclarer disponibles.
+- Si le portrait ou le logo est inaccessible, demander le fichier ou l'accès manquant et bloquer la validation finale. Ne jamais omettre silencieusement ces éléments, inventer un portrait ou recréer approximativement le logo.
+- Seule une demande explicite de l'utilisateur pour la vidéo concernée peut désactiver l'un de ces éléments.
+- Vérifier la présence réelle des CTA, du portrait et du logo sur le fichier exporté. Leur simple présence dans le storyboard ne suffit pas.
+
+Lire et appliquer obligatoirement :
+- SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md
+- SOCIAL_GROWTH_SYSTEM/CTA_QUALITY_CONTROL.md
+- BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md
+
+Aucune vidéo ne doit être déclarée conforme et livrée si ces contrôles obligatoires échouent, sauf exception explicitement demandée par l'utilisateur.
+
+
+## Skill de production et protocoles spécialisés obligatoires
+
+Charger .agents/skills/motion-design-master/SKILL.md comme point d'entrée opérationnel. Pour chaque vidéo, appliquer :
+- CREATIVE_ENGINE/CREATIVE_SURPRISE_ENGINE.md pour l'originalité et le moment signature ;
+- MOTION_ENGINE/MOTION_CONTROL_AND_TIMING_PROTOCOL.md pour le contrôle précis des mouvements ;
+- STORYTELLING/RETENTION_ARCHITECTURE.md pour la progression narrative et la rétention ;
+- BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md pour une intégration artistique du portrait et du logo adaptée à chaque projet ;
+- QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md pour le contrôle bloquant du fichier exporté.
+
+Le portrait réel validé doit apparaître visiblement au moins une fois et le logo officiel doit figurer dans l'écran final. L'agent peut prévoir d'autres apparitions du logo si elles servent le récit. Il ne doit pas répéter mécaniquement la même mise en scène d'une vidéo à l'autre. En l'absence d'un fichier validé, demander la ressource et bloquer la conformité finale. Ne jamais publier les fichiers personnels dans le dépôt public sans autorisation.
+
+
+## Format de livraison par défaut — obligatoire
+
+Le format de livraison de toute vidéo est **TikTok vertical 9:16, 1080 × 1920**, sauf demande explicite contraire de l'utilisateur pour la production concernée (autre plateforme ou autre ratio). Appliquer les zones de sécurité TikTok/mobile et contrôler le ratio ainsi que la résolution sur le fichier exporté. Une référence horizontale ou carrée ne modifie pas le format par défaut. Ne livrer d'autres ratios que si l'utilisateur les demande.

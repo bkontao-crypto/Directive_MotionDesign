@@ -905,3 +905,8 @@ résistent à une véritable inspection professionnelle.
 
 **L'EXCELLENCE N'EST PAS UN EFFET VISUEL. C'EST UNE MÉTHODE DE
 PRODUCTION ET DE CONTRÔLE.**
+
+
+## Règle de livraison vidéo par défaut — Directive_MotionDesign
+
+Pour toute production relevant du dépôt Directive_MotionDesign, le master livré doit être TikTok vertical 9:16 (1080 × 1920), sauf demande explicite de l'utilisateur pour une autre plateforme ou un autre ratio. Les exemples et possibilités multi-formats de la présente charte ne changent pas ce défaut. Contrôler les dimensions sur le fichier exporté réel.

@@ -495,7 +495,7 @@ Si un élément est techniquement impossible, explique clairement la limitation 
 
 Lorsque la signature du producteur est demandée ou que le projet prévoit son intégration, utiliser exclusivement :
 
-**MisterDesign 70 76 84 94**
+**MisterDesign**
 
 Règles impératives :
 
@@ -547,4 +547,8 @@ Ne produit pas une simple vidéo.
 
 Crée une réalisation audiovisuelle professionnelle, mémorable, parfaitement structurée et visuellement exceptionnelle sur le plan national et international en la matière de Motion Design.
 
-**SIGNATURE : MisterDesign 70 76 84 94**
+**SIGNATURE : MisterDesign**
+
+## Format de livraison obligatoire par défaut
+
+Pour les productions du dépôt Directive_MotionDesign, livrer par défaut le master en TikTok vertical 9:16 (1080 × 1920). N'utiliser un autre format que si l'utilisateur le demande explicitement pour la production concernée. Une référence horizontale ou carrée ne suffit pas à modifier le format par défaut. Respecter les zones de sécurité et vérifier les dimensions de l'export réel.

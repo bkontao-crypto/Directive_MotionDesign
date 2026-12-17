@@ -37,7 +37,7 @@ Ne jamais prétendre avoir visionné une vidéo, écouté une piste ou lu un doc
 
 ## Référence vidéo, portrait et identité du producteur
 
-Lorsqu'une vidéo de référence, une photo du producteur et/ou son logo sont joints, appliquer `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md`. Ces ressources sont facultatives : leur absence ne bloque pas les autres productions. Le portrait et le logo ne doivent être intégrés que selon la demande de l'utilisateur ; préserver les originaux et ne pas altérer l'identité ou la marque.
+Pour chaque production vidéo, le portrait réel validé du producteur et le logo officiel Mister Design sont obligatoires, même s'ils ne sont pas joints au message courant. Les rechercher dans les pièces jointes, l'espace privé de production et les dossiers personnels dédiés. Leur absence ou leur inaccessibilité bloque la conformité finale : demander le fichier manquant et poursuivre uniquement les étapes préparatoires possibles. Ne jamais fabriquer un portrait ni redessiner le logo. Adapter artistiquement leur apparition à chaque projet selon BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md et BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md. Lorsqu'une vidéo de référence est fournie, appliquer aussi REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md. Les ressources personnelles ne doivent pas être publiées dans le dépôt public sans autorisation.
 
 ## Analyse par média
 
@@ -120,7 +120,7 @@ Le compte rendu ne doit pas retarder inutilement le travail lorsque les ressourc
 
 Pour tout logo d'une entité existante, appliquer BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md. Rechercher d'abord la version officielle sur les sources de l'entité et enregistrer la provenance. Ne jamais fabriquer un logo tiers. Si aucun fichier officiel exploitable n'est disponible, demander si l'utilisateur possède déjà le logo ou autorise explicitement un visuel original non officiel ; attendre la réponse avant de créer. Pour le logo de l'utilisateur, demander son fichier s'il indique en posséder un et le privilégier.
 
-Si aucune plateforme ni aucun ratio n'est indiqué, retenir TikTok vertical 9:16 (1080 × 1920) comme hypothèse par défaut et le signaler. Toute instruction contraire de l'utilisateur prévaut.
+Pour toute vidéo, retenir **TikTok vertical 9:16 (1080 × 1920) comme format de livraison par défaut**, même si la plateforme ou le ratio ne sont pas précisés. N'utiliser un autre format que si l'utilisateur demande explicitement une autre plateforme ou un autre ratio pour cette production. Une référence d'un autre ratio ne remplace pas cette règle. Signaler l'hypothèse TikTok au démarrage ; appliquer les zones de sécurité et vérifier les dimensions du fichier exporté. Toute demande explicite contraire de l'utilisateur prévaut.
 
 
 ## Références destinées à MOTION REFERENCE INTELLIGENCE

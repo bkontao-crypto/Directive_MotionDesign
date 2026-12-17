@@ -69,6 +69,8 @@ Pour une vidéo courte, privilégier une progression narrative : indice visuel d
 
 La signature de production par défaut est exactement **Mister Design**. Ne jamais ajouter de numéro, chiffre, code, identifiant ou coordonnée. Toute variante ou tout ajout de numéro nécessite une demande explicite de l'utilisateur pour la production concernée. Une signature de projet explicitement demandée par l'utilisateur peut remplacer cette signature pour la production concernée. Respecter exactement la casse et l'orthographe validées.
 
+La signature affichée doit suivre le nom et la fonction explicitement fournis ou validés par l'utilisateur. Une signature de projet peut remplacer la signature par défaut du référentiel pour cette production, sans modifier la règle générale du dépôt.
+
 Ne pas ajouter de nom civil, coordonnées, titre professionnel, marque ou revendication de partenariat qui n'a pas été fourni ou validé. Respecter exactement la casse et l'orthographe demandées.
 
 ## 8. Contrôle qualité spécifique
@@ -91,9 +93,13 @@ Avant d'intégrer un logo visible dans la vidéo de référence ou demandé dans
 
 ## 10. Format par défaut
 
-En l'absence d'une consigne de format, préparer le master en vertical TikTok 9:16, 1080 × 1920. Une référence de format différent ne remplace pas automatiquement cette valeur par défaut : suivre le brief explicite, ou demander confirmation si le ratio est déterminant pour la fidélité de la référence.
+Le master final de toute vidéo doit être livré en vertical TikTok 9:16, 1080 × 1920 par défaut, même si la référence est horizontale, carrée ou portrait. Un autre format ne peut être utilisé que si l'utilisateur le demande explicitement pour cette production. Si la fidélité à une référence nécessite réellement un autre ratio, expliquer le compromis et demander une consigne explicite ; ne pas changer le format de sa propre initiative. Les autres déclinaisons ne sont créées que sur demande.
 
 
 ## Analyse de référence destinée à une reconstruction future
 
 Lorsque la finalité de la référence est de créer un guide réutilisable pour de futurs agents, appliquer `MOTION_REFERENCE_INTELLIGENCE/README.md` et ses protocoles. MRI produit un rapport Markdown durable, pas une vidéo finale. La référence originale et ses dérivés ne sont pas archivés dans le dépôt. Le degré de fidélité, les droits, les observations, les estimations et les inconnues doivent être documentés. La règle de branche par référence et l'absence de fusion automatique sont définies dans `MOTION_REFERENCE_INTELLIGENCE/BRANCH_WORKFLOW.md`.
+
+## 11. Règle obligatoire pour le portrait et le logo du propriétaire
+
+Pour toute production vidéo, l'intégration du portrait validé du producteur et du logo Mister Design n'est pas facultative. Appliquer BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md : portrait visible au moins une fois, logo présent dans l'écran final, vérification des fichiers réellement accessibles et blocage de la validation finale si l'un des deux manque. Les indications précédentes relatives à l'utilisation « lorsque l'utilisateur le souhaite » concernent uniquement le traitement créatif d'une référence particulière ; elles ne désactivent pas cette règle permanente. Seule une demande explicite de l'utilisateur pour une vidéo précise peut autoriser une exception.

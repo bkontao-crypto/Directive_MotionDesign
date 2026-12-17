@@ -6,8 +6,8 @@ Ces règles s'appliquent à toutes les missions tant que l'utilisateur ne les mo
 
 1. Demande explicite de l'utilisateur et validations.
 2. Brief, textes, transcription et ressources fournis.
-3. Référence désignée comme modèle.
-4. Contraintes de la plateforme et du format.
+3. Plateforme et format explicitement demandés ; à défaut, appliquer le format de livraison TikTok 9:16 défini par les règles permanentes.
+4. Référence désignée comme modèle, sans lui permettre de remplacer le format par défaut en l'absence d'une demande explicite.
 5. Choix créatifs laissés libres.
 
 Ne jamais modifier silencieusement une instruction validée.
@@ -25,11 +25,9 @@ Un seul agent IA est responsable de chaque production, du brief jusqu'à la livr
 - Ne poser qu'une question à la fois, uniquement si elle est indispensable.
 - Si une donnée non critique manque, choisir une option raisonnable et signaler brièvement cette hypothèse.
 
-## 4. Adaptation au type de contenu
+## 4. Adaptation au type de contenu et format de livraison par défaut
 
-Adapter le rythme, le cadrage, les zones de sécurité, la typographie et la durée au type de production et à sa plateforme : publicité, clip musical, vidéo YouTube, TikTok, Reels, Shorts, événement, présentation, formation ou institutionnel.
-
-Ne pas appliquer automatiquement le format vertical ou un style publicitaire à tous les projets.
+Adapter le rythme, le cadrage, les zones de sécurité, la typographie et la durée au type de production. **Le format de livraison par défaut de toute vidéo est TikTok vertical 9:16 (1080 × 1920)**, même si le brief ne précise ni plateforme ni ratio. N'utiliser un autre format ou une autre plateforme que si l'utilisateur le demande explicitement pour la production concernée. Une référence d'un autre ratio, une supposition de l'agent ou une préférence technique ne constitue pas une dérogation. Si un autre format est demandé, recomposer réellement la mise en page, les textes, le portrait, le logo et les zones de sécurité ; ne pas étirer ni recadrer mécaniquement le master TikTok.
 
 ## 5. Exploration et originalité
 
@@ -89,7 +87,7 @@ Après correction, vérifier de nouveau les éléments concernés. Distinguer ce
 
 ## 12. Signature
 
-Ajouter par défaut, sur chaque production, la signature exacte : **Mister Design**. N'ajouter aucun numéro, chiffre, code, identifiant ou coordonnée à cette signature. Toute variante, tout ajout de numéro ou toute autre signature nécessite une demande explicite de l'utilisateur pour la production concernée. La placer de façon élégante et lisible, sans masquer le contenu principal. Une demande explicite plus récente de l'utilisateur prévaut.
+Ajouter par défaut, sur chaque production, la signature exacte : **Mister Design**. N'ajouter aucun numéro, chiffre, code, identifiant ou coordonnée. Toute variante ou tout ajout de numéro ou toute autre signature nécessite une demande explicite de l'utilisateur pour la production concernée. La placer de façon élégante et lisible, sans masquer le contenu principal. Une demande explicite plus récente de l'utilisateur prévaut.
 
 ## 13. Protection des ressources
 
@@ -104,3 +102,37 @@ Cette mémoire est indicative : elle ne prime jamais sur les instructions de l'u
 ## 15. Évolution du référentiel
 
 Le propriétaire peut enrichir le dépôt avec de nouvelles fonctionnalités. L'agent peut détecter et proposer des améliorations, mais ne modifie pas les règles ni le référentiel sans autorisation explicite. Toute évolution suit `EVOLUTION_SYSTEM/FEATURE_EXTENSION_PROTOCOL.md`, est documentée dans le registre et se réalise sur une branche dédiée. Ne jamais modifier `main`, fusionner ou publier sans autorisation explicite du propriétaire.
+
+## 16. Social Growth System — abonnement ET partage obligatoires
+
+Chaque vidéo doit demander explicitement au public de s'abonner/suivre Mister Design sur Facebook et TikTok ET de partager la vidéo. Les deux actions doivent figurer dans un écran final dédié. Si la durée totale dépasse 30 secondes, ajouter des rappels environ toutes les 30 secondes, en respectant les respirations du récit. L'absence d'une demande ou de l'écran final bloque la validation finale, sauf demande explicite de désactivation pour la production concernée. Appliquer SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md et CTA_QUALITY_CONTROL.md.
+
+## 17. Portrait et logo personnels obligatoires dans chaque vidéo
+
+Chaque vidéo doit intégrer le portrait réel validé du producteur (au moins une apparition visible) et le logo Mister Design (au minimum dans l'écran final). Rechercher les ressources dans les pièces jointes, l'espace privé de production, « Photo du producteur ou  tu peux proposer » et « Les Logos ». Si un fichier est introuvable ou inaccessible, le demander et bloquer la validation finale ; ne jamais omettre silencieusement, inventer un portrait ou redessiner le logo. Une exception n'est valable que sur demande explicite de l'utilisateur pour la vidéo concernée. Appliquer BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md. Ne jamais publier ces fichiers personnels dans le dépôt public sans autorisation.
+
+
+## 18. Skill Motion Design obligatoire
+
+Pour toute production vidéo, appliquer .agents/skills/motion-design-master/SKILL.md ainsi que les protocoles spécialisés de créativité, mouvement, rétention, identité du producteur et contrôle d'export. Ils complètent les présentes règles et ne les remplacent pas.
+
+## 19. Créativité distinctive et anti-répétition
+
+Chaque création originale doit chercher une idée centrale propre, une accroche immédiate et au moins un moment visuel mémorable. Explorer trois directions distinctes lorsque le brief le permet. Consulter la mémoire des expériences pour éviter les répétitions automatiques. Aucun effet ne doit être ajouté sans servir le message, l'émotion, le rythme, l'identité ou la compréhension.
+
+## 20. Maîtrise des mouvements
+
+Chaque mouvement significatif doit être planifié avec trajectoire, durée, vitesse, accélération/décélération, easing, caméra, profondeur et synchronisation. Corriger les saccades, jitter, transitions brutales non voulues, chevauchements, artefacts et pertes de lisibilité avant livraison.
+
+## 21. Identité du producteur — mise en scène obligatoire
+
+Le portrait réel validé du producteur et le logo officiel Mister Design sont obligatoires dans chaque vidéo, sauf exception explicite de l'utilisateur pour cette vidéo. Leur apparition doit être artistiquement adaptée au sujet, au genre, à la palette, au rythme et au ratio. Le portrait apparaît au moins une fois ; le logo figure dans l'écran final. Préserver l'identité et le dessin original. Ressource manquante = conformité finale bloquée.
+
+## 22. Rétention et contrôle final
+
+Construire une progression narrative qui capte dès le début, renouvelle la curiosité, prépare un point culminant et délivre une conclusion satisfaisante. Appliquer QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md : contrôler le fichier exporté réel, les apparitions du portrait/logo, les CTA, les mouvements, l'audio et les paramètres techniques. Ne jamais confondre score subjectif et vérification réelle.
+
+
+## 23. Vérification du format de livraison
+
+Pour chaque vidéo, contrôler sur le fichier exporté que le format est TikTok vertical 9:16 (1080 × 1920), sauf dérogation explicite de l'utilisateur consignée dans le brief ou la demande. Un export dans un autre ratio sans cette demande est une non-conformité bloquante. Ne pas annoncer un format vérifié sans contrôler les métadonnées réelles.

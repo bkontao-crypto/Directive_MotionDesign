@@ -1,3 +1,33 @@
+## 2026-12-17 — Signature de production unifiée « Mister Design »
+
+- Standardisation de la signature par défaut sous la forme exacte **Mister Design**.
+- Suppression de l'ancien libellé compact « MisterDesign » dans les directives de signature concernées.
+- Interdiction d'ajouter un numéro, un code, un identifiant ou une coordonnée sans demande explicite pour la production concernée.
+- Harmonisation des points d'entrée, prompts, protocole central, règles permanentes, README et protocole de référence, en préservant les exigences plus récentes de `main`.
+- Ajout de la capacité F-025 au registre.
+- **Statut :** règle documentée sur `feature/master-motion-designer-evolution` ; vérification textuelle à effectuer, essais pratiques de production non couverts par cette correction documentaire.
+
+## 2026-12-17 — Format de livraison TikTok par défaut rendu impératif
+
+- Renforcement de la règle existante : chaque vidéo doit être livrée par défaut en vertical TikTok 9:16 (1080 × 1920), et non seulement lorsque le brief omet le format.
+- Un autre format ou une autre plateforme exige une demande explicite de l'utilisateur pour la production concernée.
+- Une référence horizontale/carrée, une supposition de l'agent ou une préférence technique ne constitue pas une dérogation.
+- Ajout de la vérification bloquante du ratio et de la résolution sur le fichier exporté réel ; recomposition et zones de sécurité obligatoires.
+- Harmonisation des points d'entrée, prompts, règles permanentes, procédure de production, ressources, contrôle qualité et modèles de brief.
+
+# 2026-12-17 — MASTER MOTION DESIGN SKILL v2
+
+- Création du skill opérationnel réutilisable .agents/skills/motion-design-master/SKILL.md.
+- Ajout du Creative Surprise Engine pour exiger une idée distinctive, un moment signature et limiter les répétitions automatiques.
+- Ajout du Motion Engine pour définir et contrôler les trajectoires, le timing, les courbes d'easing, les mouvements de caméra et la synchronisation.
+- Ajout de la Retention Architecture pour structurer accroche, progression, relances, point culminant et conclusion.
+- Ajout du protocole d'intégration cinématique du portrait réel et du logo Mister Design, avec mise en scène adaptée à chaque production.
+- Ajout de l'Export Verification Gate : les défauts critiques et l'absence d'identité ou de CTA bloquent la conformité finale.
+- Mise à jour des instructions AGENTS, prompts, règles permanentes, protocole central, ressources, README et registre.
+- Les portraits et logos personnels restent dans l'espace privé ; aucun fichier personnel n'est ajouté au dépôt public.
+- Signature conservée sans numéro.
+- **Statut :** documenté sur feature/master-motion-design-skill-v2 ; tests pratiques des productions et de compatibilité avec les agents externes encore à réaliser. Aucune fusion dans main.
+
 ## 2026-12-16 — MOTION REFERENCE INTELLIGENCE (MRI)
 
 - Ajout du prompt permanent et des protocoles MRI pour analyser les vidéos, extraits et images et produire des dossiers Markdown de reconstruction.
@@ -70,3 +100,14 @@ Ce journal décrit les changements apportés aux directives. Il ne remplace pas 
 - Standard créatif renforcé : accroche visuelle dès la première seconde, mouvements intentionnels, captivants et storyboard intégral, timecodé et sans omission.
 - Création des dossiers `Photo du producteur ou  tu peux proposer/` et `Les Logos/`, avec règles d'inventaire, de sélection des variantes et de protection des fichiers personnels.
 - Instructions permanentes et registre F-014 actualisés. Ces changements restent sur la branche de travail, non fusionnés dans `main`.
+
+## 2026-12-17 — Renforcement obligatoire des CTA et de l'identité Mister Design
+
+- Renforcement du Social Growth System : chaque vidéo doit demander explicitement de s'abonner/suivre Mister Design sur Facebook et TikTok ET de partager la vidéo.
+- Obligation d'un écran final dédié affichant les deux actions ; rappels intermédiaires environ toutes les 30 secondes pour les vidéos de plus de 30 secondes.
+- Ajout d'un contrôle bloquant sur le storyboard et sur le fichier vidéo exporté.
+- Création de BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md : portrait réel validé du producteur obligatoire dans chaque vidéo et logo Mister Design obligatoire dans l'écran final.
+- En cas de portrait ou logo inaccessible, l'agent doit demander le fichier et bloquer la validation finale au lieu de l'omettre ou de l'inventer.
+- Protection des ressources personnelles : aucun portrait ni logo privé n'est ajouté au dépôt public sans autorisation.
+- Mise à jour des points d'entrée, prompts, protocoles de production, README et contrôles qualité.
+- Statut : documenté sur la branche fix/mandatory-social-cta-and-producer-branding ; non fusionné dans main.
