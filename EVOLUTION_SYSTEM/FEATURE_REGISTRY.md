@@ -59,3 +59,15 @@ Ajouter ici uniquement les propositions réellement formulées. Ne pas inventer 
 |---|---|---|---|
 | F-016 | CTA obligatoire dans chaque vidéo : demande explicite d'abonnement/suivi sur Facebook et TikTok ET de partage, écran final dédié, rappels environ toutes les 30 secondes au-delà de 30 secondes, validation bloquante sur l'export | SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md, SOCIAL_GROWTH_SYSTEM/CTA_QUALITY_CONTROL.md | Documenté — tests pratiques à réaliser |
 | F-017 | Portrait réel validé du producteur obligatoire dans chaque vidéo et logo Mister Design obligatoire dans l'écran final ; recherche des ressources privées et blocage de conformité si un fichier manque | BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md | Documenté — tests pratiques à réaliser |
+
+
+## Capacités ajoutées — Master Motion Design Skill v2
+
+| ID | Capacité | Source | Statut |
+|---|---|---|---|
+| F-018 | Skill opérationnel réutilisable pour guider un agent unique du brief à la livraison | .agents/skills/motion-design-master/SKILL.md | Documenté — compatibilité à tester selon l'agent |
+| F-019 | Creative Surprise Engine : concept distinctif, moment signature et prévention des répétitions | CREATIVE_ENGINE/CREATIVE_SURPRISE_ENGINE.md | Documenté — tests pratiques à réaliser |
+| F-020 | Motion Engine : contrôle détaillé des trajectoires, easing, vitesse, caméra et synchronisation | MOTION_ENGINE/MOTION_CONTROL_AND_TIMING_PROTOCOL.md | Documenté — tests pratiques à réaliser |
+| F-021 | Retention Architecture : accroche, progression, relances, point culminant et récompense finale | STORYTELLING/RETENTION_ARCHITECTURE.md | Documenté — tests pratiques à réaliser |
+| F-022 | Intégration cinématique obligatoire et contextualisée du portrait et du logo du producteur | BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md | Documenté — tests pratiques à réaliser |
+| F-023 | Export Verification Gate : contrôle bloquant du fichier final, de l'identité, des CTA, du mouvement, du son et des paramètres techniques | QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md | Documenté — tests pratiques à réaliser |

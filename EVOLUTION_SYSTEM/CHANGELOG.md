@@ -1,3 +1,16 @@
+# 2026-12-17 — MASTER MOTION DESIGN SKILL v2
+
+- Création du skill opérationnel réutilisable .agents/skills/motion-design-master/SKILL.md.
+- Ajout du Creative Surprise Engine pour exiger une idée distinctive, un moment signature et limiter les répétitions automatiques.
+- Ajout du Motion Engine pour définir et contrôler les trajectoires, le timing, les courbes d'easing, les mouvements de caméra et la synchronisation.
+- Ajout de la Retention Architecture pour structurer accroche, progression, relances, point culminant et conclusion.
+- Ajout du protocole d'intégration cinématique du portrait réel et du logo Mister Design, avec mise en scène adaptée à chaque production.
+- Ajout de l'Export Verification Gate : les défauts critiques et l'absence d'identité ou de CTA bloquent la conformité finale.
+- Mise à jour des instructions AGENTS, prompts, règles permanentes, protocole central, ressources, README et registre.
+- Les portraits et logos personnels restent dans l'espace privé ; aucun fichier personnel n'est ajouté au dépôt public.
+- Signature conservée sans numéro.
+- **Statut :** documenté sur feature/master-motion-design-skill-v2 ; tests pratiques des productions et de compatibilité avec les agents externes encore à réaliser. Aucune fusion dans main.
+
 ## 2026-12-16 — MOTION REFERENCE INTELLIGENCE (MRI)
 
 - Ajout du prompt permanent et des protocoles MRI pour analyser les vidéos, extraits et images et produire des dossiers Markdown de reconstruction.

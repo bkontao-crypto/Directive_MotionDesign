@@ -106,3 +106,20 @@ Avant livraison, contrôler le fichier vidéo exporté et confirmer :
 - logo Mister Design visible et intact.
 
 Si un seul élément obligatoire manque, la vidéo reste non conforme et ne peut pas être annoncée comme livrée. Une exception n'est permise que sur instruction explicite de l'utilisateur pour la production concernée.
+
+
+## 11. Skill spécialisé et excellence créative
+
+Charger et appliquer .agents/skills/motion-design-master/SKILL.md à chaque production. Appliquer CREATIVE_ENGINE/CREATIVE_SURPRISE_ENGINE.md, MOTION_ENGINE/MOTION_CONTROL_AND_TIMING_PROTOCOL.md et STORYTELLING/RETENTION_ARCHITECTURE.md. Chaque création originale doit posséder une idée centrale singulière et un moment signature ; éviter les recettes visuelles répétitives et les effets gratuits.
+
+## 12. Identité du producteur mise en scène
+
+Le portrait réel validé du producteur et le logo officiel Mister Design restent obligatoires dans chaque vidéo, sauf exception explicite pour cette production. Leur présence doit être travaillée comme un élément de direction artistique adapté au sujet, à la composition, à la palette, au rythme et au format. Le portrait apparaît au moins une fois ; le logo figure dans la signature finale. L'intégrité du visage et du logo est impérative. Appliquer BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md.
+
+## 13. Rétention et contrôle du mouvement
+
+Planifier l'accroche, les relances, le point culminant et la récompense finale. Définir les paramètres des mouvements significatifs et vérifier la fluidité, les trajectoires, les accélérations, les transitions, la caméra et la synchronisation. Appliquer MOTION_ENGINE/MOTION_CONTROL_AND_TIMING_PROTOCOL.md et STORYTELLING/RETENTION_ARCHITECTURE.md.
+
+## 14. Porte de validation export
+
+Avant livraison, appliquer QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md au fichier exporté. L'absence d'un portrait/logo obligatoire, d'un CTA requis ou un défaut majeur de lecture, mouvement, son ou intégrité bloque la conformité finale. Un contrôle impossible doit être déclaré comme non réalisé, jamais comme réussi.

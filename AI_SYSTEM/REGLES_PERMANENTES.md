@@ -112,3 +112,24 @@ Chaque vidéo doit demander explicitement au public de s'abonner/suivre Mister D
 ## 17. Portrait et logo personnels obligatoires dans chaque vidéo
 
 Chaque vidéo doit intégrer le portrait réel validé du producteur (au moins une apparition visible) et le logo Mister Design (au minimum dans l'écran final). Rechercher les ressources dans les pièces jointes, l'espace privé de production, « Photo du producteur ou  tu peux proposer » et « Les Logos ». Si un fichier est introuvable ou inaccessible, le demander et bloquer la validation finale ; ne jamais omettre silencieusement, inventer un portrait ou redessiner le logo. Une exception n'est valable que sur demande explicite de l'utilisateur pour la vidéo concernée. Appliquer BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md. Ne jamais publier ces fichiers personnels dans le dépôt public sans autorisation.
+
+
+## 18. Skill Motion Design obligatoire
+
+Pour toute production vidéo, appliquer .agents/skills/motion-design-master/SKILL.md ainsi que les protocoles spécialisés de créativité, mouvement, rétention, identité du producteur et contrôle d'export. Ils complètent les présentes règles et ne les remplacent pas.
+
+## 19. Créativité distinctive et anti-répétition
+
+Chaque création originale doit chercher une idée centrale propre, une accroche immédiate et au moins un moment visuel mémorable. Explorer trois directions distinctes lorsque le brief le permet. Consulter la mémoire des expériences pour éviter les répétitions automatiques. Aucun effet ne doit être ajouté sans servir le message, l'émotion, le rythme, l'identité ou la compréhension.
+
+## 20. Maîtrise des mouvements
+
+Chaque mouvement significatif doit être planifié avec trajectoire, durée, vitesse, accélération/décélération, easing, caméra, profondeur et synchronisation. Corriger les saccades, jitter, transitions brutales non voulues, chevauchements, artefacts et pertes de lisibilité avant livraison.
+
+## 21. Identité du producteur — mise en scène obligatoire
+
+Le portrait réel validé du producteur et le logo officiel Mister Design sont obligatoires dans chaque vidéo, sauf exception explicite de l'utilisateur pour cette vidéo. Leur apparition doit être artistiquement adaptée au sujet, au genre, à la palette, au rythme et au ratio. Le portrait apparaît au moins une fois ; le logo figure dans l'écran final. Préserver l'identité et le dessin original. Ressource manquante = conformité finale bloquée.
+
+## 22. Rétention et contrôle final
+
+Construire une progression narrative qui capte dès le début, renouvelle la curiosité, prépare un point culminant et délivre une conclusion satisfaisante. Appliquer QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md : contrôler le fichier exporté réel, les apparitions du portrait/logo, les CTA, les mouvements, l'audio et les paramètres techniques. Ne jamais confondre score subjectif et vérification réelle.

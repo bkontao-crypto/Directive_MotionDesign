@@ -37,7 +37,7 @@ Ne jamais prétendre avoir visionné une vidéo, écouté une piste ou lu un doc
 
 ## Référence vidéo, portrait et identité du producteur
 
-Lorsqu'une vidéo de référence, une photo du producteur et/ou son logo sont joints, appliquer `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md`. Ces ressources sont facultatives : leur absence ne bloque pas les autres productions. Le portrait et le logo ne doivent être intégrés que selon la demande de l'utilisateur ; préserver les originaux et ne pas altérer l'identité ou la marque.
+Pour chaque production vidéo, le portrait réel validé du producteur et le logo officiel Mister Design sont obligatoires, même s'ils ne sont pas joints au message courant. Les rechercher dans les pièces jointes, l'espace privé de production et les dossiers personnels dédiés. Leur absence ou leur inaccessibilité bloque la conformité finale : demander le fichier manquant et poursuivre uniquement les étapes préparatoires possibles. Ne jamais fabriquer un portrait ni redessiner le logo. Adapter artistiquement leur apparition à chaque projet selon BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md et BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md. Lorsqu'une vidéo de référence est fournie, appliquer aussi REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md. Les ressources personnelles ne doivent pas être publiées dans le dépôt public sans autorisation.
 
 ## Analyse par média
 

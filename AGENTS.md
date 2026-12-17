@@ -57,7 +57,7 @@ Cette confirmation ne doit être utilisée que si les lectures ont réellement �
 
 19. Lorsqu'un utilisateur fournit une vidéo, un extrait ou une image avec le lien du prompt MRI, ou demande d'analyser une référence pour permettre sa reconstruction, lire et appliquer `MOTION_REFERENCE_INTELLIGENCE/README.md`, `MASTER_MRI_PROMPT.md` et les protocoles associés avant d'agir.
 20. Traiter cette mission comme une analyse documentaire MRI : un seul agent responsable, analyse maximale selon les médias accessibles, mode FAITHFUL par défaut, questions ASK uniquement pour les informations indispensables, et livrables Markdown uniquement.
-21. Une référence = une branche `Video_reference_DDMMYYYY_HHhMM` créée depuis `feature/master-motion-designer-evolution`. Ne jamais écrire sur `main`, fusionner ou créer une PR sans demande explicite. La fusion appartient au propriétaire.
+21. Une référence = une branche `Video_reference_DDMMYYYY_HHhMM` créée depuis `feature/master-motion-design-skill-v2`. Ne jamais écrire sur `main`, fusionner ou créer une PR sans demande explicite. La fusion appartient au propriétaire.
 22. Ne jamais stocker dans le dépôt les vidéos, images, captures, miniatures, images-clés ou médias extraits de référence. Conserver uniquement les rapports Markdown et les fiches de techniques utiles.
 23. Les techniques réutilisables sont recherchées, dédupliquées et proposées dans la bibliothèque commune au sein de la branche de la référence. Tous les agents peuvent consulter les rapports pertinents, sans obligation de les utiliser.
 24. Une image fixe ne permet pas de déduire les mouvements ou les timings invisibles. Distinguer OBSERVÉ, ESTIMÉ et INCONNU ; ne jamais inventer les détails manquants.
@@ -68,3 +68,11 @@ Cette confirmation ne doit être utilisée que si les lectures ont réellement �
 ## Chargement obligatoire de l'identité du producteur
 
 Pour chaque production vidéo, lire BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md avant le storyboard, même si aucune pièce jointe n'a été répétée dans le message courant. La présence du portrait et du logo doit être vérifiée dans l'espace privé de production et les ressources accessibles.
+
+
+## SKILL MASTER — règles impératives complémentaires
+
+27. Charger et appliquer .agents/skills/motion-design-master/SKILL.md à chaque mission Motion Design, en complément des règles ci-dessus.
+28. Pour chaque vidéo, lire CREATIVE_ENGINE/CREATIVE_SURPRISE_ENGINE.md, MOTION_ENGINE/MOTION_CONTROL_AND_TIMING_PROTOCOL.md, STORYTELLING/RETENTION_ARCHITECTURE.md et QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md.
+29. Pour chaque vidéo, lire BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md en plus du protocole obligatoire du portrait et du logo. Le portrait et le logo doivent être mis en scène avec une intention créative adaptée au sujet, et non ajoutés comme des éléments génériques.
+30. La conformité finale est bloquée si le portrait réel validé, le logo officiel, les CTA ou les contrôles techniques obligatoires manquent. Aucune note globale ne peut masquer un échec bloquant.
