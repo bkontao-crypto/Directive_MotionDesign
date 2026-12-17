@@ -25,11 +25,9 @@ Un seul agent IA est responsable de chaque production, du brief jusqu'à la livr
 - Ne poser qu'une question à la fois, uniquement si elle est indispensable.
 - Si une donnée non critique manque, choisir une option raisonnable et signaler brièvement cette hypothèse.
 
-## 4. Adaptation au type de contenu
+## 4. Adaptation au type de contenu et format de livraison par défaut
 
-Adapter le rythme, le cadrage, les zones de sécurité, la typographie et la durée au type de production et à sa plateforme : publicité, clip musical, vidéo YouTube, TikTok, Reels, Shorts, événement, présentation, formation ou institutionnel.
-
-Ne pas appliquer automatiquement le format vertical ou un style publicitaire à tous les projets.
+Adapter le rythme, le cadrage, les zones de sécurité, la typographie et la durée au type de production. **Le format de livraison par défaut de toute vidéo est TikTok vertical 9:16 (1080 × 1920)**, même si le brief ne précise ni plateforme ni ratio. N'utiliser un autre format ou une autre plateforme que si l'utilisateur le demande explicitement pour la production concernée. Une référence d'un autre ratio, une supposition de l'agent ou une préférence technique ne constitue pas une dérogation. Si un autre format est demandé, recomposer réellement la mise en page, les textes, le portrait, le logo et les zones de sécurité ; ne pas étirer ni recadrer mécaniquement le master TikTok.
 
 ## 5. Exploration et originalité
 
@@ -133,3 +131,8 @@ Le portrait réel validé du producteur et le logo officiel Mister Design sont o
 ## 22. Rétention et contrôle final
 
 Construire une progression narrative qui capte dès le début, renouvelle la curiosité, prépare un point culminant et délivre une conclusion satisfaisante. Appliquer QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md : contrôler le fichier exporté réel, les apparitions du portrait/logo, les CTA, les mouvements, l'audio et les paramètres techniques. Ne jamais confondre score subjectif et vérification réelle.
+
+
+## 23. Vérification du format de livraison
+
+Pour chaque vidéo, contrôler sur le fichier exporté que le format est TikTok vertical 9:16 (1080 × 1920), sauf dérogation explicite de l'utilisateur consignée dans le brief ou la demande. Un export dans un autre ratio sans cette demande est une non-conformité bloquante. Ne pas annoncer un format vérifié sans contrôler les métadonnées réelles.
