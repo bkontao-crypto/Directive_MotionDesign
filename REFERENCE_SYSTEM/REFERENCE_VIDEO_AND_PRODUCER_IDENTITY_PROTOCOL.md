@@ -97,3 +97,7 @@ En l'absence d'une consigne de format, préparer le master en vertical TikTok 9:
 ## Analyse de référence destinée à une reconstruction future
 
 Lorsque la finalité de la référence est de créer un guide réutilisable pour de futurs agents, appliquer `MOTION_REFERENCE_INTELLIGENCE/README.md` et ses protocoles. MRI produit un rapport Markdown durable, pas une vidéo finale. La référence originale et ses dérivés ne sont pas archivés dans le dépôt. Le degré de fidélité, les droits, les observations, les estimations et les inconnues doivent être documentés. La règle de branche par référence et l'absence de fusion automatique sont définies dans `MOTION_REFERENCE_INTELLIGENCE/BRANCH_WORKFLOW.md`.
+
+## 11. Règle obligatoire pour le portrait et le logo du propriétaire
+
+Pour toute production vidéo, l'intégration du portrait validé du producteur et du logo Mister Design n'est pas facultative. Appliquer BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md : portrait visible au moins une fois, logo présent dans l'écran final, vérification des fichiers réellement accessibles et blocage de la validation finale si l'un des deux manque. Les indications précédentes relatives à l'utilisation « lorsque l'utilisateur le souhaite » concernent uniquement le traitement créatif d'une référence particulière ; elles ne désactivent pas cette règle permanente. Seule une demande explicite de l'utilisateur pour une vidéo précise peut autoriser une exception.
