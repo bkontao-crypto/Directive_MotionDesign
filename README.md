@@ -94,7 +94,7 @@ Le dépôt centralise des directives, mais ne peut pas garantir leur chargement 
 
 ## Logos officiels et format vidéo par défaut
 
-Le protocole BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md impose une recherche prioritaire des logos officiels pour toute entité existante. Il est interdit d'inventer ou de générer un logo tiers présenté comme authentique. Si aucun logo officiel exploitable n'est trouvé, l'agent demande si l'utilisateur possède déjà le fichier ou autorise explicitement un visuel original non officiel ; aucune création n'est faite sans accord. Le format par défaut est TikTok vertical 9:16 (1080 × 1920), sauf instruction contraire. Les demandes explicites de format et les contraintes de plateforme priment.
+Le protocole BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md impose une recherche prioritaire des logos officiels pour toute entité existante. Il est interdit d'inventer ou de générer un logo tiers présenté comme authentique. Si aucun logo officiel exploitable n'est trouvé, l'agent demande si l'utilisateur possède déjà le fichier ou autorise explicitement un visuel original non officiel ; aucune création n'est faite sans accord. Le format de livraison par défaut de toute vidéo est impérativement TikTok vertical 9:16 (1080 × 1920). Un autre format ou une autre plateforme n'est utilisé que sur demande explicite de l'utilisateur pour cette production. Une référence d'un autre ratio ne change pas cette règle. Les zones de sécurité et les dimensions réelles de l'export sont contrôlées.
 
 ## Excellence créative et clarification interactive
 

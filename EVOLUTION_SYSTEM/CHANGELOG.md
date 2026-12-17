@@ -1,3 +1,11 @@
+## 2026-12-17 — Format de livraison TikTok par défaut rendu impératif
+
+- Renforcement de la règle existante : chaque vidéo doit être livrée par défaut en vertical TikTok 9:16 (1080 × 1920), et non seulement lorsque le brief omet le format.
+- Un autre format ou une autre plateforme exige une demande explicite de l'utilisateur pour la production concernée.
+- Une référence horizontale/carrée, une supposition de l'agent ou une préférence technique ne constitue pas une dérogation.
+- Ajout de la vérification bloquante du ratio et de la résolution sur le fichier exporté réel ; recomposition et zones de sécurité obligatoires.
+- Harmonisation des points d'entrée, prompts, règles permanentes, procédure de production, ressources, contrôle qualité et modèles de brief.
+
 # 2026-12-17 — MASTER MOTION DESIGN SKILL v2
 
 - Création du skill opérationnel réutilisable .agents/skills/motion-design-master/SKILL.md.

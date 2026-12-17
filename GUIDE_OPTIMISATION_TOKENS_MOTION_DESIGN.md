@@ -104,6 +104,8 @@ La durée d'une animation doit laisser le temps de percevoir et de lire l'inform
 
 ## 10. Formats et export
 
+**Format de livraison par défaut obligatoire : TikTok vertical 9:16 (1080 × 1920) pour toute vidéo.** Un autre format n'est choisi que si l'utilisateur le demande explicitement pour cette production. Une référence horizontale ou carrée ne constitue pas une dérogation. Vérifier les dimensions du fichier exporté et composer dans les zones de sécurité TikTok/mobile.
+
 Déterminer les paramètres à partir du brief et de la destination :
 
 - format horizontal, vertical ou carré ;

@@ -94,7 +94,8 @@ Chaque commande est un **raccourci créatif** : un nom court qui déclenche un s
 - Éviter les déformations, les duplications et les textes illisibles.
 - Assurer des mouvements **fluides, réalistes et cohérents**.
 - Utiliser un **éclairage professionnel** et une finition commerciale.
-- Adapter le format à la destination : **9:16** pour Reels et TikTok, **16:9** pour une publicité horizontale, **1:1** pour une publication carrée.
+- **Format de livraison par défaut : TikTok vertical 9:16 (1080 × 1920)** pour chaque vidéo. Un autre ratio ou une autre plateforme n'est utilisé que sur demande explicite de l'utilisateur pour cette production.
+- Si une autre destination est explicitement demandée, adapter le format : **9:16** pour Reels et TikTok, **16:9** pour une publicité horizontale, **1:1** pour une publication carrée.
 - Faire en sorte que chaque scène soit **exploitable dans une véritable campagne marketing**.
 
 ### Règle universelle de préservation du produit

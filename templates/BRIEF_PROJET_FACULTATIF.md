@@ -17,3 +17,5 @@
 - **Livrables souhaités :**
 - **Signature ou crédits :**
 - **Contraintes particulières :**
+
+- **Format de livraison :** TikTok vertical 9:16 (1080 × 1920) par défaut ; autre format uniquement si je le demande explicitement.
