@@ -123,3 +123,8 @@ Planifier l'accroche, les relances, le point culminant et la récompense finale.
 ## 14. Porte de validation export
 
 Avant livraison, appliquer QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md au fichier exporté. L'absence d'un portrait/logo obligatoire, d'un CTA requis ou un défaut majeur de lecture, mouvement, son ou intégrité bloque la conformité finale. Un contrôle impossible doit être déclaré comme non réalisé, jamais comme réussi.
+
+
+## Format de livraison par défaut — règle impérative
+
+Pour chaque production vidéo, livrer le master final en format TikTok vertical **9:16 (1080 × 1920)**, sauf demande explicite de l'utilisateur pour une autre plateforme ou un autre ratio dans cette production. Une référence visuelle d'un autre format ne suffit pas à déroger à cette règle. Prévoir les zones de sécurité TikTok/mobile, recomposer les éléments pour le ratio choisi et vérifier les dimensions réelles du fichier exporté. Les autres déclinaisons ne sont produites que sur demande.
