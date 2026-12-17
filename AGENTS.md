@@ -42,7 +42,7 @@ Cette confirmation ne doit être utilisée que si les lectures ont réellement �
 
 ## Logos officiels et format par défaut — règle impérative
 
-15. Lire et appliquer BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md pour toute production comportant des logos ou un choix de format. Ne jamais inventer le logo d'une entité existante : rechercher d'abord sa version officielle, puis demander si l'utilisateur possède déjà le fichier ou autorise explicitement un visuel original non officiel. Le format par défaut est TikTok vertical 9:16 (1080 × 1920), sauf instruction contraire.
+15. Lire et appliquer BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md pour chaque production vidéo. Ne jamais inventer le logo d'une entité existante : rechercher d'abord sa version officielle, puis demander si l'utilisateur possède déjà le fichier ou autorise explicitement un visuel original non officiel. **Format de livraison impératif par défaut : TikTok vertical 9:16 (1080 × 1920)**. N'utiliser un autre format que si l'utilisateur demande explicitement, pour la production concernée, une autre plateforme ou un autre ratio. Une référence d'un autre ratio, un exemple, une supposition de l'agent ou une préférence technique ne constitue pas une demande contraire.
 
 À chaque mission, vérifier la provenance de tout logo d'entité existante. Un refus de fournir un logo ne vaut jamais autorisation de l'inventer.
 
