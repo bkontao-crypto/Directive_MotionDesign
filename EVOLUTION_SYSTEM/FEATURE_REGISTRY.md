@@ -78,3 +78,10 @@ Ajouter ici uniquement les propositions réellement formulées. Ne pas inventer 
 | ID | Capacité | Source | Statut |
 |---|---|---|---|
 | F-024 | Livraison vidéo obligatoirement en TikTok vertical 9:16 (1080 × 1920) par défaut ; autre format uniquement sur demande explicite ; vérification bloquante sur l'export réel | `BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md`, `QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md` | Documenté — tests pratiques à réaliser |
+
+
+## Capacité ajoutée — signature de production unifiée
+
+| ID | Capacité | Source | Statut |
+|---|---|---|---|
+| F-025 | Signature de production standardisée sous la forme exacte « Mister Design », sans numéro ni coordonnée ajoutés sans demande explicite ; règle propagée dans les points d'entrée et protocoles | `AGENTS.md`, `AI_SYSTEM/REGLES_PERMANENTES.md`, `CORE_SYSTEM/MASTER_MOTION_DESIGNER_PROTOCOL.md`, prompts et protocoles de référence | Documenté — cohérence textuelle vérifiée ; essais de production à poursuivre |

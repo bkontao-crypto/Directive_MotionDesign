@@ -67,6 +67,8 @@ Pour une vidéo courte, privilégier une progression narrative : indice visuel d
 
 ## 7. Signature du producteur
 
+La signature de production par défaut est exactement **Mister Design**. Ne jamais ajouter de numéro, chiffre, code, identifiant ou coordonnée. Toute variante ou tout ajout de numéro nécessite une demande explicite de l'utilisateur pour la production concernée. Une signature de projet explicitement demandée par l'utilisateur peut remplacer cette signature pour la production concernée. Respecter exactement la casse et l'orthographe validées.
+
 La signature affichée doit suivre le nom et la fonction explicitement fournis ou validés par l'utilisateur. Une signature de projet peut remplacer la signature par défaut du référentiel pour cette production, sans modifier la règle générale du dépôt.
 
 Ne pas ajouter de nom civil, coordonnées, titre professionnel, marque ou revendication de partenariat qui n'a pas été fourni ou validé. Respecter exactement la casse et l'orthographe demandées.

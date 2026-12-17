@@ -1,3 +1,12 @@
+## 2026-12-17 — Signature de production unifiée « Mister Design »
+
+- Standardisation de la signature par défaut sous la forme exacte **Mister Design**.
+- Suppression de l'ancien libellé compact « MisterDesign » dans les directives de signature concernées.
+- Interdiction d'ajouter un numéro, un code, un identifiant ou une coordonnée sans demande explicite pour la production concernée.
+- Harmonisation des points d'entrée, prompts, protocole central, règles permanentes, README et protocole de référence, en préservant les exigences plus récentes de `main`.
+- Ajout de la capacité F-025 au registre.
+- **Statut :** règle documentée sur `feature/master-motion-designer-evolution` ; vérification textuelle à effectuer, essais pratiques de production non couverts par cette correction documentaire.
+
 ## 2026-12-17 — Format de livraison TikTok par défaut rendu impératif
 
 - Renforcement de la règle existante : chaque vidéo doit être livrée par défaut en vertical TikTok 9:16 (1080 × 1920), et non seulement lorsque le brief omet le format.
