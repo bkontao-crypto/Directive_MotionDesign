@@ -39,9 +39,9 @@ Voir [`RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md`](RESOURCE_SYSTEM/R
 
 ### Référence vidéo et signature du producteur
 
-L'utilisateur peut aussi fournir une vidéo de référence, son portrait et son logo. L'agent analyse le rythme et les apparitions du producteur, puis peut intégrer son image progressivement et terminer par une signature de marque validée. Le protocole protège l'identité du portrait, l'intégrité du logo et distingue l'inspiration d'une reproduction. Les formats verticaux 9:16, horizontaux 16:9, carrés et autres ratios sont planifiés selon la diffusion ; les déclinaisons multiples nécessitent une recomposition dédiée.
+Pour chaque vidéo, le portrait réel validé du producteur et le logo Mister Design sont obligatoires. Le portrait doit apparaître de manière visible et soignée au moins une fois ; le logo doit figurer dans l'écran final. Leur mise en scène est conçue spécialement pour le sujet, le style, le rythme et le format de chaque production. Les fichiers personnels restent privés et ne sont pas publiés dans ce dépôt sans autorisation. Une ressource inaccessible bloque la validation finale. Les vidéos de référence servent à analyser les mouvements, le rythme et les principes d'apparition, sans copier les éléments protégés de tiers.
 
-## Documents principaux
+## Skill opérationnel et contrôle d'excellence\n\n- [Skill Master Motion Design](skills/motion-design-master/SKILL.md) — point d'entrée opérationnel à charger pour chaque production.\n- [Creative Surprise Engine](CREATIVE_ENGINE/CREATIVE_SURPRISE_ENGINE.md) — originalité, moment signature et anti-répétition.\n- [Motion Engine](MOTION_ENGINE/MOTION_CONTROL_AND_TIMING_PROTOCOL.md) — mouvements, trajectoires, easing et synchronisation.\n- [Retention Architecture](STORYTELLING/RETENTION_ARCHITECTURE.md) — accroche, progression, point culminant et conclusion.\n- [Intégration cinématique du producteur](BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md) — portrait et logo mis en scène selon chaque projet.\n- [Export Verification Gate](QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md) — contrôle bloquant du fichier final.\n\n## Documents principaux
 
 - [`AGENTS.md`](AGENTS.md) — point d'entrée obligatoire.
 - [`MASTER_MOTION_DESIGNER_PROMPT.md`](MASTER_MOTION_DESIGNER_PROMPT.md) — prompt général permanent à stocker dans le dépôt.
