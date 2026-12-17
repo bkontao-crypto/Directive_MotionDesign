@@ -52,3 +52,10 @@ Ajouter ici uniquement les propositions réellement formulées. Ne pas inventer 
 | ID | Capacité | Source | Statut |
 |---|---|---|---|
 | F-015 | MOTION REFERENCE INTELLIGENCE : analyse détaillée de vidéos/images de référence, rapports Markdown de reconstruction, une branche par référence, propositions de techniques réutilisables et bibliothèque consultable par tous les agents | `MOTION_REFERENCE_INTELLIGENCE/`, `MODEL_LIBRARY/` | Documenté — tests pratiques à réaliser |
+
+## Capacités ajoutées — correction CTA et identité du producteur
+
+| ID | Capacité | Source | Statut |
+|---|---|---|---|
+| F-016 | CTA obligatoire dans chaque vidéo : demande explicite d'abonnement/suivi sur Facebook et TikTok ET de partage, écran final dédié, rappels environ toutes les 30 secondes au-delà de 30 secondes, validation bloquante sur l'export | SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md, SOCIAL_GROWTH_SYSTEM/CTA_QUALITY_CONTROL.md | Documenté — tests pratiques à réaliser |
+| F-017 | Portrait réel validé du producteur obligatoire dans chaque vidéo et logo Mister Design obligatoire dans l'écran final ; recherche des ressources privées et blocage de conformité si un fichier manque | BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md | Documenté — tests pratiques à réaliser |
