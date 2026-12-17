@@ -8,7 +8,8 @@
 - **Public cible :**
 - **Plateforme :**
 - **Durée cible :**
-- **Format / ratio / résolution :**
+- **Format / ratio / résolution :** TikTok vertical 9:16 (1080 × 1920) par défaut ; autre format uniquement sur demande explicite.
+
 - **Langue(s) :**
 - **Date ou contrainte de livraison :**
 
