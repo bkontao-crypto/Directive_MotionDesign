@@ -86,7 +86,7 @@ Le dépôt peut être enrichi par son propriétaire avec de nouvelles fonctionna
 
 ## Signature de production
 
-La signature par défaut existante est **MisterDesign 70 76 84 94**. Elle est conservée sans modification par cette évolution ; toute adaptation doit suivre les règles permanentes et les instructions de l'utilisateur.
+La signature de production par défaut est exactement **Mister Design**. Aucun numéro, chiffre, code, identifiant ou coordonnée ne doit y être ajouté. Toute variante ou tout ajout de numéro nécessite une demande explicite de l'utilisateur pour la production concernée.
 
 ## Limites techniques
 
