@@ -142,7 +142,7 @@ Aucune vidéo ne doit être déclarée conforme et livrée si ces contrôles obl
 
 ## Skill de production et protocoles spécialisés obligatoires
 
-Charger skills/motion-design-master/SKILL.md comme point d'entrée opérationnel. Pour chaque vidéo, appliquer :
+Charger .agents/skills/motion-design-master/SKILL.md comme point d'entrée opérationnel. Pour chaque vidéo, appliquer :
 - CREATIVE_ENGINE/CREATIVE_SURPRISE_ENGINE.md pour l'originalité et le moment signature ;
 - MOTION_ENGINE/MOTION_CONTROL_AND_TIMING_PROTOCOL.md pour le contrôle précis des mouvements ;
 - STORYTELLING/RETENTION_ARCHITECTURE.md pour la progression narrative et la rétention ;
