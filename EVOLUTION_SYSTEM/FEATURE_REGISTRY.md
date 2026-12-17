@@ -65,7 +65,7 @@ Ajouter ici uniquement les propositions réellement formulées. Ne pas inventer 
 
 | ID | Capacité | Source | Statut |
 |---|---|---|---|
-| F-018 | Skill opérationnel réutilisable pour guider un agent unique du brief à la livraison | skills/motion-design-master/SKILL.md | Documenté — compatibilité à tester selon l'agent |
+| F-018 | Skill opérationnel réutilisable pour guider un agent unique du brief à la livraison | .agents/skills/motion-design-master/SKILL.md | Documenté — compatibilité à tester selon l'agent |
 | F-019 | Creative Surprise Engine : concept distinctif, moment signature et prévention des répétitions | CREATIVE_ENGINE/CREATIVE_SURPRISE_ENGINE.md | Documenté — tests pratiques à réaliser |
 | F-020 | Motion Engine : contrôle détaillé des trajectoires, easing, vitesse, caméra et synchronisation | MOTION_ENGINE/MOTION_CONTROL_AND_TIMING_PROTOCOL.md | Documenté — tests pratiques à réaliser |
 | F-021 | Retention Architecture : accroche, progression, relances, point culminant et récompense finale | STORYTELLING/RETENTION_ARCHITECTURE.md | Documenté — tests pratiques à réaliser |
