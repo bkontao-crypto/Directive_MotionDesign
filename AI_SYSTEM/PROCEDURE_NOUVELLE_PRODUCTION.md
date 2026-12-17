@@ -25,7 +25,8 @@ Ne poser une question que si l'absence d'une réponse bloque réellement la prod
 - Évaluer pertinence, originalité, narration, émotion, lisibilité et faisabilité.
 - Établir le concept retenu, un découpage ou storyboard succinct.
 - Repérer les points de synchronisation.
-- Définir les paramètres d'export adaptés à la destination.
+- Définir les paramètres d'export : par défaut, master TikTok vertical 9:16 (1080 × 1920) pour toute vidéo ; ne choisir un autre format que sur demande explicite de l'utilisateur pour cette production.
+- Composer avec les zones de sécurité TikTok/mobile et prévoir une recomposition si un autre ratio est explicitement demandé.
 
 ## Étape 4 — Produire
 
