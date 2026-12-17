@@ -9,7 +9,7 @@ Ce document rassemble, nettoie et classe six séries de commandes en un seul gui
 
 **Utilisable avec n'importe quel générateur d'images ou de vidéos IA :** copiez une commande, combinez-en plusieurs, ajoutez la photo de votre produit.
 
-**MisterDesign — 70 76 84 94**  
+**MisterDesign**  
 *Édition de novembre 2026*
 
 ---
@@ -414,7 +414,7 @@ Faire parler, présenter ou utiliser le produit par un personnage. Le format roi
 
 ---
 
-*Bibliothèque de commandes publicitaires IA — MisterDesign · 70 76 84 94*  
+*Bibliothèque de commandes publicitaires IA — MisterDesign · *  
 *Page 3 / 52 (extrait converti — pages 1 à 13)*
 ---
 
@@ -809,7 +809,7 @@ Faire parler, présenter ou utiliser le produit par un personnage. Le format roi
 
 ---
 
-*Extension de la bibliothèque — MisterDesign · 70 76 84 94 · Édition novembre 2026*
+*Extension de la bibliothèque — MisterDesign ·  · Édition novembre 2026*
 *124 commandes additionnelles · numérotation 090 → 315 (les combos 306-315 sont des exemples prêts à l'emploi)*
 ---
 
@@ -999,5 +999,5 @@ Faire parler, présenter ou utiliser le produit par un personnage. Le format roi
 
 ---
 
-*Extension 2 de la bibliothèque — MisterDesign · 70 76 84 94 · Édition novembre 2026*
+*Extension 2 de la bibliothèque — MisterDesign ·  · Édition novembre 2026*
 *96 commandes additionnelles · numérotation 316 → 411*
