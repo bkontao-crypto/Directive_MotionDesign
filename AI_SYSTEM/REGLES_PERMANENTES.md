@@ -6,8 +6,8 @@ Ces règles s'appliquent à toutes les missions tant que l'utilisateur ne les mo
 
 1. Demande explicite de l'utilisateur et validations.
 2. Brief, textes, transcription et ressources fournis.
-3. Référence désignée comme modèle.
-4. Contraintes de la plateforme et du format.
+3. Plateforme et format explicitement demandés ; à défaut, appliquer le format de livraison TikTok 9:16 défini par les règles permanentes.
+4. Référence désignée comme modèle, sans lui permettre de remplacer le format par défaut en l'absence d'une demande explicite.
 5. Choix créatifs laissés libres.
 
 Ne jamais modifier silencieusement une instruction validée.
