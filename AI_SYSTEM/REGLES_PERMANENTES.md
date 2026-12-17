@@ -89,7 +89,7 @@ Après correction, vérifier de nouveau les éléments concernés. Distinguer ce
 
 ## 12. Signature
 
-Ajouter par défaut, sur chaque production, la signature de producteur exacte : **MisterDesign 70 76 84 94**. La placer de façon élégante et lisible, sans masquer le contenu principal. Ne pas l'ajouter uniquement si l'utilisateur demande de la retirer ou si le brief prévoit une autre signature.
+Ajouter par défaut, sur chaque production, la signature de producteur exacte : **MisterDesign**. La placer de façon élégante et lisible, sans masquer le contenu principal. Ne pas l'ajouter uniquement si l'utilisateur demande de la retirer ou si le brief prévoit une autre signature.
 
 ## 13. Protection des ressources
 

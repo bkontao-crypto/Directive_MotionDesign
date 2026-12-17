@@ -43,7 +43,7 @@ Les directives du dépôt sont des consignes de travail, pas un mécanisme techn
 
 ## Signature de production
 
-La signature `MisterDesign 70 76 84 94` reste la signature par défaut prévue par les règles permanentes. Ne la modifie pas silencieusement ; applique toute instruction explicite de l'utilisateur ou disposition différente du brief.
+La signature `MisterDesign` reste la signature par défaut prévue par les règles permanentes. Ne la modifie pas silencieusement ; applique toute instruction explicite de l'utilisateur ou disposition différente du brief.
 
 ## Confirmation de lancement
 

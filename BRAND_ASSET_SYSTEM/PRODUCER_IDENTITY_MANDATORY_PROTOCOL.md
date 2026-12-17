@@ -33,7 +33,7 @@ Les noms de dossiers sont des emplacements de référence, pas la preuve que les
 - Lorsque le cadrage le permet, prévoir aussi une présence discrète en ouverture ou en filigrane non intrusif.
 - Préserver exactement le dessin, l'orthographe, les proportions et les couleurs. Ne pas redessiner, réinterpréter, déformer, recolorer ou remplacer le logo.
 - Ne pas générer le logo avec un générateur d'image ; réaliser son placement et son animation dans le logiciel de composition.
-- Conserver la signature textuelle validée MisterDesign 70 76 84 94 selon les règles permanentes, sauf instruction explicite différente du propriétaire.
+- Conserver la signature textuelle validée MisterDesign selon les règles permanentes, sauf instruction explicite différente du propriétaire.
 
 ## 5. Ressource introuvable ou inaccessible : arrêt de conformité
 
