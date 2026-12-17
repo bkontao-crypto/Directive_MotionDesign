@@ -12,7 +12,7 @@ Ce dépôt est le référentiel de directives du travail Motion Design. Tout age
 6. Lire `AI_SYSTEM/PROCEDURE_NOUVELLE_PRODUCTION.md`.
 7. Lire `RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md` pour toute mission comportant des ressources ou pièces jointes.
 8. Lire `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md` lorsqu'une vidéo de référence, un portrait ou un logo de producteur est fourni.
-9. Lire `SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md` et ses règles de timing, rédaction, identité, configuration et contrôle pour chaque production vidéo.
+9. Lire `SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md` et `SOCIAL_GROWTH_SYSTEM/CTA_QUALITY_CONTROL.md` pour chaque production vidéo ; appliquer obligatoirement abonnement/suivi ET partage, écran final et rappels temporisés.
 10. Lire `CREATIVE_ENGINE/CREATIVE_EXPLORATION_PROTOCOL.md` lorsqu'il est pertinent pour la mission.
 11. Consulter `AI_SYSTEM/MEMOIRE_EXPERIENCES.md` et `EXPERIENCE_SYSTEM/POST_PRODUCTION_EXPERIENCE_PROTOCOL.md`.
 12. Consulter `EVOLUTION_SYSTEM/FEATURE_REGISTRY.md` et `EVOLUTION_SYSTEM/FEATURE_EXTENSION_PROTOCOL.md` lorsqu'une évolution du référentiel est demandée ou proposée.
@@ -23,7 +23,7 @@ Ce dépôt est le référentiel de directives du travail Motion Design. Tout age
 
 - **Un seul agent responsable :** l'agent affecté est le seul responsable de la mission de bout en bout. Il ne crée pas et ne dépend pas d'une équipe d'agents secondaires. Il peut utiliser plusieurs outils ou logiciels spécialisés réellement accessibles, tout en gardant la responsabilité des décisions, de l'exécution, des contrôles et de la livraison.
 - Suivre le prompt général permanent, le protocole Master Motion Designer, la procédure de production et les contrôles qualité du dépôt.
-- Intégrer automatiquement le Social Growth System à chaque vidéo : rappels à intervalles d'environ 30 secondes si la durée totale dépasse 30 secondes, et CTA final pour chaque vidéo. Ne désactiver que sur demande explicite de l'utilisateur pour la production concernée.
+- Intégrer automatiquement à chaque vidéo un CTA final demandant explicitement de s'abonner/suivre Mister Design sur Facebook et TikTok ET de partager la vidéo. Pour toute vidéo de plus de 30 secondes, ajouter des rappels environ toutes les 30 secondes. Prévoir un écran final dédié. Ces exigences sont bloquantes avant livraison et ne peuvent être désactivées que par une demande explicite de l'utilisateur pour la production concernée.
 - Exploiter les médias et documents joints selon le protocole de ressources. Le brief structuré est facultatif si la demande et les fichiers suffisent.
 - Pour une création libre, explorer plusieurs directions créatives distinctes lorsque le brief le permet, puis choisir et justifier la plus pertinente. Ne pas dénaturer une référence explicitement désignée comme modèle.
 - À la fin de chaque production, remettre une fiche de retour d'expérience sur les nouvelles méthodes, difficultés, solutions réellement appliquées, résultats vérifiés et améliorations futures. Ajouter cette fiche à la mémoire si l'accès en écriture est disponible et autorisé.
@@ -50,7 +50,7 @@ Cette confirmation ne doit être utilisée que si les lectures ont réellement �
 
 16. Lire et appliquer CREATIVE_ENGINE/INTERACTIVE_BRIEF_AND_CREATIVE_EXCELLENCE.md à chaque production. Si une ambiguïté essentielle subsiste, demander clarification sous forme de formulaire compact avec recommandations sélectionnables et champ libre « Autre / ma réponse » ; une seule question directe suffit pour un seul détail manquant. Ne jamais imposer les choix suggérés.
 17. Ne pas limiter la créativité aux connaissances du dépôt : rechercher et expérimenter de nouvelles techniques et références pertinentes, sans prétendre avoir testé ce qui ne l'a pas été. L'accroche doit captiver dès la première seconde ; chaque mouvement doit être intentionnel et détaillé. Le storyboard doit couvrir toute la durée, avec timecodes, actions, audio, transitions et objectifs précis, sans trous ni coupes d'éléments essentiels.
-18. Utiliser les dossiers « Photo du producteur ou  tu peux proposer » et « Les Logos » pour les ressources personnelles validées. Inventorier les variantes et sélectionner le portrait/logo adapté. Ne jamais publier de fichiers personnels dans ce dépôt public sans autorisation.
+18. Appliquer obligatoirement `BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md` à chaque production vidéo : utiliser le portrait validé du producteur ET le logo Mister Design dans la vidéo. Inventorier les ressources de la conversation, de l'espace de production et des dossiers « Photo du producteur ou  tu peux proposer » et « Les Logos ». Si l'un des fichiers est inaccessible, demander son accès et bloquer la conformité finale au lieu de l'omettre. Ne jamais publier de fichiers personnels dans ce dépôt public sans autorisation.
 
 
 ## MOTION REFERENCE INTELLIGENCE — analyse des références et capitalisation
