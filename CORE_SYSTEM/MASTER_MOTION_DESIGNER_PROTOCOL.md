@@ -90,3 +90,19 @@ Si l'accès en écriture à la mémoire partagée est absent, fournis la fiche c
 ## 8. Logos officiels et format par défaut
 
 Appliquer BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md à chaque production. Pour toute entité existante, rechercher et vérifier le logo officiel avant intégration. Ne jamais inventer un logo tiers ni présenter une création générée comme authentique. Si aucun logo officiel exploitable n'est trouvé, demander si l'utilisateur dispose déjà du fichier ou autorise explicitement un visuel original non officiel ; attendre son accord. Le format par défaut est TikTok vertical 9:16, 1080 × 1920, sauf demande contraire. Recomposer les déclinaisons multi-plateformes.
+
+## 9. Identité personnelle du producteur obligatoire
+
+Pour chaque vidéo, utiliser obligatoirement le portrait réel validé du producteur et le logo personnel Mister Design. Le portrait doit apparaître visiblement au moins une fois dans le montage ; le logo doit figurer dans l'écran final/signature. Rechercher les ressources dans les pièces jointes, l'espace de production privé, « Photo du producteur ou  tu peux proposer » et « Les Logos ». Si une ressource manque ou est inaccessible, demander le fichier et bloquer la validation finale. Ne jamais inventer le portrait ni redessiner le logo. Appliquer BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md. Les fichiers personnels ne doivent pas être copiés dans le dépôt public sans autorisation.
+
+## 10. Validation bloquante des CTA et de l'identité
+
+Avant livraison, contrôler le fichier vidéo exporté et confirmer :
+- abonnement/suivi demandé explicitement ;
+- partage demandé explicitement ;
+- les deux demandes présentes dans l'écran final ;
+- rappels environ toutes les 30 secondes si la vidéo dépasse 30 secondes ;
+- portrait du producteur visible ;
+- logo Mister Design visible et intact.
+
+Si un seul élément obligatoire manque, la vidéo reste non conforme et ne peut pas être annoncée comme livrée. Une exception n'est permise que sur instruction explicite de l'utilisateur pour la production concernée.
