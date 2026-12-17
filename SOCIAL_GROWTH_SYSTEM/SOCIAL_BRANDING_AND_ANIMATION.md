@@ -47,4 +47,4 @@ Ne jamais recréer ou générer les logos Facebook, TikTok ou d'une autre entit�
 
 ## Format social par défaut
 
-Le master par défaut est vertical 9:16, 1080 × 1920, adapté à TikTok. Si le propriétaire demande une autre plateforme ou un autre ratio, respecter sa demande et recomposer les éléments sociaux pour chaque format.
+Le master de livraison par défaut de toute vidéo est **TikTok vertical 9:16, 1080 × 1920**. Ce n'est pas seulement un choix de mise en page des CTA : il s'impose au fichier vidéo final. N'utiliser une autre plateforme ou un autre ratio que sur demande explicite du propriétaire pour cette production. Dans ce cas, recomposer les éléments sociaux et les zones de sécurité pour le format demandé. Ne pas créer d'autres déclinaisons sans demande.

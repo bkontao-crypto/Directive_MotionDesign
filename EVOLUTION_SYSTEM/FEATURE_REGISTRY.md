@@ -71,3 +71,10 @@ Ajouter ici uniquement les propositions réellement formulées. Ne pas inventer 
 | F-021 | Retention Architecture : accroche, progression, relances, point culminant et récompense finale | STORYTELLING/RETENTION_ARCHITECTURE.md | Documenté — tests pratiques à réaliser |
 | F-022 | Intégration cinématique obligatoire et contextualisée du portrait et du logo du producteur | BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md | Documenté — tests pratiques à réaliser |
 | F-023 | Export Verification Gate : contrôle bloquant du fichier final, de l'identité, des CTA, du mouvement, du son et des paramètres techniques | QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md | Documenté — tests pratiques à réaliser |
+
+
+## Capacité ajoutée — format de livraison par défaut renforcé
+
+| ID | Capacité | Source | Statut |
+|---|---|---|---|
+| F-024 | Livraison vidéo obligatoirement en TikTok vertical 9:16 (1080 × 1920) par défaut ; autre format uniquement sur demande explicite ; vérification bloquante sur l'export réel | `BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md`, `QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md` | Documenté — tests pratiques à réaliser |

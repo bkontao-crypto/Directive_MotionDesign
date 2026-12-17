@@ -28,3 +28,8 @@
 - Mesurer la voix (durée, pauses) avant de caler les scènes.
 - Afficher un numéro, un nom ou un chiffre **au moment où la voix commence à le dire**, jamais avant.
 - Sans fichier de voix, ne pas annoncer de synchronisation.
+
+
+## 6. Format de livraison par défaut
+
+Pour toute production du dépôt Directive_MotionDesign, contrôler par défaut le master TikTok vertical 9:16 (1080 × 1920). Un autre format n'est conforme que si l'utilisateur l'a explicitement demandé pour cette production. Vérifier le ratio et les dimensions du fichier exporté avec les métadonnées réelles ; un écart non autorisé bloque la livraison.

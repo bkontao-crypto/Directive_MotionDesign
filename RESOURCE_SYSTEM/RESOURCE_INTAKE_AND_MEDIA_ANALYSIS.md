@@ -120,7 +120,7 @@ Le compte rendu ne doit pas retarder inutilement le travail lorsque les ressourc
 
 Pour tout logo d'une entité existante, appliquer BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md. Rechercher d'abord la version officielle sur les sources de l'entité et enregistrer la provenance. Ne jamais fabriquer un logo tiers. Si aucun fichier officiel exploitable n'est disponible, demander si l'utilisateur possède déjà le logo ou autorise explicitement un visuel original non officiel ; attendre la réponse avant de créer. Pour le logo de l'utilisateur, demander son fichier s'il indique en posséder un et le privilégier.
 
-Si aucune plateforme ni aucun ratio n'est indiqué, retenir TikTok vertical 9:16 (1080 × 1920) comme hypothèse par défaut et le signaler. Toute instruction contraire de l'utilisateur prévaut.
+Pour toute vidéo, retenir **TikTok vertical 9:16 (1080 × 1920) comme format de livraison par défaut**, même si la plateforme ou le ratio ne sont pas précisés. N'utiliser un autre format que si l'utilisateur demande explicitement une autre plateforme ou un autre ratio pour cette production. Une référence d'un autre ratio ne remplace pas cette règle. Signaler l'hypothèse TikTok au démarrage ; appliquer les zones de sécurité et vérifier les dimensions du fichier exporté. Toute demande explicite contraire de l'utilisateur prévaut.
 
 
 ## Références destinées à MOTION REFERENCE INTELLIGENCE

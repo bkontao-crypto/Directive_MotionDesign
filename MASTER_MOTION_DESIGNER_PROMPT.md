@@ -150,3 +150,8 @@ Charger .agents/skills/motion-design-master/SKILL.md comme point d'entrée opér
 - QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md pour le contrôle bloquant du fichier exporté.
 
 Le portrait réel validé doit apparaître visiblement au moins une fois et le logo officiel doit figurer dans l'écran final. L'agent peut prévoir d'autres apparitions du logo si elles servent le récit. Il ne doit pas répéter mécaniquement la même mise en scène d'une vidéo à l'autre. En l'absence d'un fichier validé, demander la ressource et bloquer la conformité finale. Ne jamais publier les fichiers personnels dans le dépôt public sans autorisation.
+
+
+## Format de livraison par défaut — obligatoire
+
+Le format de livraison de toute vidéo est **TikTok vertical 9:16, 1080 × 1920**, sauf demande explicite contraire de l'utilisateur pour la production concernée (autre plateforme ou autre ratio). Appliquer les zones de sécurité TikTok/mobile et contrôler le ratio ainsi que la résolution sur le fichier exporté. Une référence horizontale ou carrée ne modifie pas le format par défaut. Ne livrer d'autres ratios que si l'utilisateur les demande.

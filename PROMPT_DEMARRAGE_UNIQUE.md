@@ -53,7 +53,7 @@ Après avoir réellement chargé les documents accessibles, réponds :
 
 ## Logos et format par défaut
 
-Avant de concevoir ou d'intégrer un logo d'une entité existante, applique BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md : recherche officielle prioritaire, aucune invention ou imitation de logo tiers, demande d'autorisation explicite si aucun logo officiel exploitable n'est disponible. Le format par défaut est TikTok vertical 9:16 (1080 × 1920), sauf avis contraire de l'utilisateur.
+Avant de concevoir ou d'intégrer un logo d'une entité existante, applique BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md : recherche officielle prioritaire, aucune invention ou imitation de logo tiers, demande d'autorisation explicite si aucun logo officiel exploitable n'est disponible. Le format de livraison par défaut de chaque vidéo est obligatoirement TikTok vertical 9:16 (1080 × 1920). Un autre format ou une autre plateforme ne peut être utilisé que sur demande explicite de l'utilisateur pour cette production. Une référence d'un autre ratio ne suffit pas à déroger à cette règle. Vérifier le ratio et la résolution sur l'export réel.
 
 
 ## Mission spécialisée — MOTION REFERENCE INTELLIGENCE

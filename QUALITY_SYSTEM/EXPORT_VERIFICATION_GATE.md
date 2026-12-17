@@ -11,7 +11,7 @@ Un storyboard complet ou un projet de montage ne prouve pas que le fichier expor
 5. **Logo Mister Design :** fichier officiel validé, présence finale, proportions/couleurs/orthographe intactes, lisibilité et timecode confirmé.
 6. **CTA social :** abonnement/suivi sur Facebook et TikTok ET partage, écran final dédié, rappels requis au-delà de 30 secondes, sauf dérogation explicite.
 7. **Audio :** intelligibilité, niveaux, coupures, fondus, synchronisation, droits et fin audio.
-8. **Technique :** ratio, résolution, fréquence d'images, durée, codec, lecture, absence de frames noires ou d'artefacts.
+8. **Technique :** ratio, résolution, fréquence d'images, durée, codec, lecture, absence de frames noires ou d'artefacts. Pour toute vidéo, vérifier par défaut le master TikTok vertical 9:16 (1080 × 1920) ; un autre format n'est conforme que si l'utilisateur l'a explicitement demandé pour cette production.
 9. **Déclinaisons :** recomposition réelle des ratios, zones de sécurité, textes, portrait et logo.
 10. **Livrables :** fichiers accessibles, noms clairs, versions finales identifiées et rapport exact.
 
@@ -47,3 +47,8 @@ Noter chaque domaine de 1 à 5 : idée/originalité, narration/rétention, direc
 - Auto-évaluation par domaine :
 - Contrôles non réalisables / réserves :
 - Nouvelle expérience documentée :
+
+
+## Contrôle bloquant du format par défaut
+
+En l'absence d'une demande explicite contraire de l'utilisateur, le fichier final livré doit être TikTok vertical 9:16, 1080 × 1920. Un autre ratio ou une autre résolution sans dérogation explicite constitue un échec bloquant. Vérifier les métadonnées du fichier exporté, pas uniquement les paramètres du projet ou du storyboard.

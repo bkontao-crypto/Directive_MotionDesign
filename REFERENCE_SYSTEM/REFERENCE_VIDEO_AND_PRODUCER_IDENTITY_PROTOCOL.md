@@ -91,7 +91,7 @@ Avant d'intégrer un logo visible dans la vidéo de référence ou demandé dans
 
 ## 10. Format par défaut
 
-En l'absence d'une consigne de format, préparer le master en vertical TikTok 9:16, 1080 × 1920. Une référence de format différent ne remplace pas automatiquement cette valeur par défaut : suivre le brief explicite, ou demander confirmation si le ratio est déterminant pour la fidélité de la référence.
+Le master final de toute vidéo doit être livré en vertical TikTok 9:16, 1080 × 1920 par défaut, même si la référence est horizontale, carrée ou portrait. Un autre format ne peut être utilisé que si l'utilisateur le demande explicitement pour cette production. Si la fidélité à une référence nécessite réellement un autre ratio, expliquer le compromis et demander une consigne explicite ; ne pas changer le format de sa propre initiative. Les autres déclinaisons ne sont créées que sur demande.
 
 
 ## Analyse de référence destinée à une reconstruction future
