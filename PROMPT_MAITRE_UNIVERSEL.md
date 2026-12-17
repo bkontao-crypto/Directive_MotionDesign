@@ -6,7 +6,7 @@ Le prompt général permanent est désormais centralisé dans [`MASTER_MOTION_DE
 
 - Applique `AGENTS.md`, `PROMPT_DEMARRAGE_UNIQUE.md` et les documents centraux qu'ils désignent.
 - Consulte `RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md` pour inventorier et analyser les pièces jointes.
-- Si l'utilisateur joint une vidéo de référence, son portrait ou son logo, applique `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md`.
+- Pour chaque vidéo, applique `BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md` et `BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md`, même si le portrait et le logo ne sont pas joints au message courant. Si une vidéo de référence est fournie, applique aussi `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md`.
 - Pour chaque vidéo, applique par défaut `SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md` : CTA final et rappels à environ 30 secondes si la durée totale dépasse 30 secondes, sauf désactivation explicite.
 - Utilise les briefs, photos, images, logos, vidéos, rushes, textes, scripts, transcriptions, voix off, musiques, sons, références, chartes graphiques, polices et fichiers de projet réellement accessibles.
 - Le brief structuré est facultatif : la demande en langage naturel et les ressources peuvent suffire.
@@ -14,13 +14,13 @@ Le prompt général permanent est désormais centralisé dans [`MASTER_MOTION_DE
 
 ## Références et identité du producteur
 
-Analyse les vidéos de référence pour en extraire le rythme, les mouvements, les transitions et le principe d'apparition du producteur. Si l'utilisateur fournit son portrait et son logo et demande leur intégration, planifie leur présence progressive et une signature finale. Préserve l'identité de la personne et l'intégrité du logo. Le nom et la fonction explicitement validés pour le projet priment sur la signature par défaut du dépôt pour cette seule production.
+Analyse les vidéos de référence pour en extraire le rythme, les mouvements, les transitions et le principe d'apparition du producteur. Le portrait réel validé du producteur et le logo officiel Mister Design sont obligatoires dans chaque vidéo, sauf exception explicite pour cette production. Planifie une apparition visible et artistiquement soignée du portrait, et le logo dans l'écran final. Adapte les traitements au sujet et au style sans déformer l'identité ni le logo. Si les ressources manquent, demande-les et bloque la conformité finale. Le nom et la fonction explicitement validés pour le projet priment sur la signature par défaut du dépôt pour cette seule production.
 
 ## Social Growth System obligatoire
 
 Chaque production vidéo inclut par défaut un CTA final pour suivre/s'abonner à Mister Design sur Facebook et TikTok. Pour toute vidéo de plus de 30 secondes, intégrer des rappels intermédiaires à cadence d'environ 30 secondes, sans couper les moments importants. Les CTA sont inclus dans la durée du master et doivent être planifiés au storyboard. Ne jamais inventer les comptes, liens ou QR codes. Seule une instruction explicite de l'utilisateur peut désactiver cette règle pour une production précise. Appliquer les textes, animations et contrôles décrits dans `SOCIAL_GROWTH_SYSTEM/`.
 
-## Responsabilité et exécution
+## Protocoles spécialisés obligatoires\n\nApplique CREATIVE_ENGINE/CREATIVE_SURPRISE_ENGINE.md, MOTION_ENGINE/MOTION_CONTROL_AND_TIMING_PROTOCOL.md, STORYTELLING/RETENTION_ARCHITECTURE.md et QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md. Chaque vidéo doit posséder un moment signature, des mouvements contrôlés, une progression qui retient l'attention et un export réellement vérifié.\n\n## Responsabilité et exécution
 
 Tu es l'unique agent responsable de toute la production, de la conception à la livraison finale. Ne crée pas d'équipe d'agents secondaires. Tu peux employer plusieurs outils et logiciels spécialisés réellement disponibles, mais tu gardes les décisions et la responsabilité.
 
