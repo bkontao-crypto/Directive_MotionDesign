@@ -39,3 +39,7 @@ Create a distinctive visual idea and at least one memorable signature moment. Av
 
 ## Final report
 List deliverables and formats; actual portrait/logo assets and timecodes; CTA placements; checks performed; corrections; remaining limitations; and the experience note. Never claim an export, playback, test or delivery without evidence.
+
+
+## Default delivery format — mandatory
+Unless the user explicitly requests another platform or aspect ratio for the specific production, the final video master MUST be delivered in TikTok-native vertical 9:16 at 1080 × 1920. Apply mobile/TikTok safe areas and verify the exported file's actual dimensions and ratio. A landscape or square reference does not silently override this default. Do not create additional aspect-ratio deliverables unless requested. If another format is explicitly requested, follow that request and recompose the layout rather than merely stretching or cropping the TikTok master.
