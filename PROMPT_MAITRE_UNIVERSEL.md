@@ -1,5 +1,7 @@
 # PROMPT MAÎTRE UNIVERSEL — MASTER MOTION DESIGNER
 
+Applique également le skill opérationnel obligatoire : .agents/skills/motion-design-master/SKILL.md.
+
 Le prompt général permanent est désormais centralisé dans [`MASTER_MOTION_DESIGNER_PROMPT.md`](MASTER_MOTION_DESIGNER_PROMPT.md). Lis-le et applique-le intégralement ; ne demande pas à l'utilisateur de le recopier à chaque mission.
 
 ## Chargement et ressources
