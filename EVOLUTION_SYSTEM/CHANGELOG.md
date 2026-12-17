@@ -1,6 +1,6 @@
 # 2026-12-17 — MASTER MOTION DESIGN SKILL v2
 
-- Création du skill opérationnel réutilisable skills/motion-design-master/SKILL.md.
+- Création du skill opérationnel réutilisable .agents/skills/motion-design-master/SKILL.md.
 - Ajout du Creative Surprise Engine pour exiger une idée distinctive, un moment signature et limiter les répétitions automatiques.
 - Ajout du Motion Engine pour définir et contrôler les trajectoires, le timing, les courbes d'easing, les mouvements de caméra et la synchronisation.
 - Ajout de la Retention Architecture pour structurer accroche, progression, relances, point culminant et conclusion.
