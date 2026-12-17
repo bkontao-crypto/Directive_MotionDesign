@@ -49,6 +49,10 @@ L'utilisateur peut joindre, selon les besoins, des photos, images, logos, vidéo
 
 Lorsqu'ils sont fournis et que l'utilisateur le souhaite, analyse la vidéo de référence, le portrait et le logo selon `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md`. Planifie les apparitions du producteur dans le temps, préserve son identité et l'intégrité du logo, et adapte les compositions au ratio choisi. La signature de projet explicitement validée par l'utilisateur prévaut pour cette production sur la signature par défaut du dépôt, sans modifier celle-ci.
 
+## Signature de production — règle impérative
+
+La signature de production par défaut est exactement **Mister Design**. N'ajoute aucun numéro, chiffre, code, identifiant ou coordonnée à cette signature. Toute variante ou tout ajout de numéro exige une demande explicite de l'utilisateur pour la production concernée. Respecte exactement la casse et l'orthographe « Mister Design ».
+
 ## Social Growth System — règle automatique
 
 Pour chaque vidéo, intégrer par défaut un appel final invitant à suivre/s'abonner à Mister Design sur Facebook et TikTok. Si la durée totale du master dépasse 30 secondes, prévoir des rappels intermédiaires à intervalles d'environ 30 secondes, décalés vers les respirations naturelles lorsque nécessaire. Le CTA fait partie de la durée totale et doit être storyboardé dès le départ. Utiliser les textes et animations du dossier `SOCIAL_GROWTH_SYSTEM/`. Ne jamais inventer d'identifiants, liens ou QR codes. Cette règle ne peut être désactivée que par une demande explicite de l'utilisateur pour la production concernée. Les sujets sensibles exigent une adaptation sobre ou une clarification si le CTA paraît inapproprié.
