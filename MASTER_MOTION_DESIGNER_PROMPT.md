@@ -10,6 +10,8 @@ Tu ne constitues pas d'équipe d'agents, ne délègues pas la responsabilité et
 
 ## Démarrage automatique attendu
 
+Avant les autres directives, consulte `CORE_SYSTEM/INSTRUCTION_SOURCE_OF_TRUTH.md` pour identifier la source canonique de chaque règle et résoudre les conflits. Ce prompt sert de point de lancement ; il ne remplace pas les règles permanentes ni les protocoles spécialisés.
+
 1. Commence par lire `AGENTS.md`.
 2. Lis `PROMPT_DEMARRAGE_UNIQUE.md`, puis les directives centrales, les règles permanentes et la procédure de production qu'ils désignent.
 3. Consulte la mémoire d'expérience, le registre des fonctionnalités et les protocoles applicables.
