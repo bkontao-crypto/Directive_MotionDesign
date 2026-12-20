@@ -136,7 +136,7 @@ MRI transforme les vidéos, extraits et images de référence en rapports Markdo
 - [Contrôle qualité MRI](MOTION_REFERENCE_INTELLIGENCE/QUALITY_CONTROL.md)
 - [Bibliothèque de rapports et techniques](MODEL_LIBRARY/README.md)
 
-Chaque référence dispose de sa branche `Video_reference_DDMMYYYY_HHhMM`, créée depuis `feature/master-motion-design-skill-v2`. L'agent ne touche pas à `main` et ne fusionne jamais. Le propriétaire garde la décision de fusion.
+Chaque référence dispose de sa branche `Video_reference_DDMMYYYY_HHhMM`, créée depuis `feature/master-motion-designer-evolution`. L'agent ne touche pas à `main` et ne fusionne jamais. Le propriétaire garde la décision de fusion.
 
 La bibliothèque conserve uniquement des rapports Markdown et des fiches techniques. Aucune vidéo, image, capture ou image-clé de référence n'est stockée dans le dépôt. Tous les agents peuvent consulter les rapports pertinents, et les techniques utiles sont proposées dans la bibliothèque commune au sein de la branche de référence.
 
