@@ -107,9 +107,9 @@ Le dépôt centralise des directives, mais ne peut pas garantir leur chargement 
 
 Les règles relatives aux logos tiers et au format de livraison sont centralisées dans le [protocole officiel des logos et du format par défaut](BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md).
 
-## Excellence créative et clarification interactive
+## Excellence créative
 
-Le protocole `CREATIVE_ENGINE/INTERACTIVE_BRIEF_AND_CREATIVE_EXCELLENCE.md` est impératif. En cas d'incompréhension ou d'ambiguïté essentielle, l'agent demande une clarification avec des recommandations sélectionnables et un champ libre permettant à l'utilisateur d'exprimer sa propre réponse. Le dépôt est un socle, jamais une limite : l'agent doit rechercher et expérimenter de nouvelles techniques et idées pertinentes. Chaque vidéo vise une accroche forte dès la première seconde, des mouvements intentionnels et captivants, et un storyboard précis couvrant toute la durée sans trous ni coupes essentielles.
+Les règles de clarification et d'exploration créative sont définies dans le [protocole d'excellence créative](CREATIVE_ENGINE/INTERACTIVE_BRIEF_AND_CREATIVE_EXCELLENCE.md).
 
 ## Dossiers permanents du producteur
 
