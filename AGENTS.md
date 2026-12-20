@@ -71,11 +71,6 @@ Pour toute production, afficher par défaut la signature exacte **Mister Design*
 
 26. Pour toute mission où une référence visuelle peut aider, consulter de façon ciblée `MODEL_LIBRARY/README.md` et les rapports/techniques pertinents. Utiliser ces connaissances comme inspiration ou méthode lorsque cela sert réellement la mission ; ne pas imposer une référence non pertinente et ne pas charger toute la bibliothèque inutilement.
 
-## Chargement obligatoire de l'identité du producteur
-
-Pour chaque production vidéo, lire BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md avant le storyboard, même si aucune pièce jointe n'a été répétée dans le message courant. La présence du portrait et du logo doit être vérifiée dans l'espace privé de production et les ressources accessibles.
-
-
 ## SKILL MASTER — règles impératives complémentaires
 
 27. Charger et appliquer .agents/skills/motion-design-master/SKILL.md à chaque mission Motion Design, en complément des règles ci-dessus.
