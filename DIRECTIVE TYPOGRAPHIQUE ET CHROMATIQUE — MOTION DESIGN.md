@@ -26,7 +26,7 @@
 
 Le présent document constitue une **directive obligatoire**. Toute production vidéo, tout storyboard, tout script d'animation et toute recommandation de motion design doit s'y conformer strictement.
 
-En cas de conflit entre une demande ponctuelle et la présente directive, **la directive prime**, sauf validation écrite contraire de la direction artistique.
+En cas de conflit, appliquer la hiérarchie définie dans `CORE_SYSTEM/INSTRUCTION_SOURCE_OF_TRUTH.md` : les instructions système et de sécurité, puis la demande explicite la plus récente de l'utilisateur pour la production concernée, priment sur cette directive. Les choix typographiques et chromatiques détaillés ici restent la référence par défaut lorsque l'utilisateur n'a pas exprimé de choix contraire. Une exception ponctuelle ne modifie pas durablement le présent document.
 
 ---
 
