@@ -105,6 +105,7 @@ class SkillIntegrityTests(unittest.TestCase):
         expected = "feature/master-motion-designer-evolution"
         for relative_path in (
             "AGENTS.md",
+            "README.md",
             "MOTION_REFERENCE_INTELLIGENCE/README.md",
             "MOTION_REFERENCE_INTELLIGENCE/BRANCH_WORKFLOW.md",
             "MOTION_REFERENCE_INTELLIGENCE/MASTER_MRI_PROMPT.md",
@@ -113,13 +114,9 @@ class SkillIntegrityTests(unittest.TestCase):
             with self.subTest(path=relative_path):
                 content = read_repo_file(relative_path)
                 self.assertIn(expected, content)
-                self.assertNotIn(
-                    "créées depuis :\n\n`feature/master-motion-design-skill-v2`",
+                self.assertNotRegex(
                     content,
-                )
-                self.assertNotIn(
-                    "Crée la branche depuis `feature/master-motion-design-skill-v2`,",
-                    content,
+                    r"(?im)(?:créée|créer|crée|base de travail)[^\n]{0,120}feature/master-motion-design-skill-v2",
                 )
 
     def test_hierarchy_declares_readme_as_navigation_only(self):
