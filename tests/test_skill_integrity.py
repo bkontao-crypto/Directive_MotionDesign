@@ -94,6 +94,22 @@ class SkillIntegrityTests(unittest.TestCase):
             with self.subTest(path=relative_path):
                 self.assertNotIn(r"\n", read_repo_file(relative_path))
 
+    def test_mri_uses_one_canonical_base_branch(self):
+        expected = "feature/master-motion-designer-evolution"
+        obsolete = "feature/master-motion-design-skill-v2"
+        for relative_path in (
+            "AGENTS.md",
+            "MOTION_REFERENCE_INTELLIGENCE/README.md",
+            "MOTION_REFERENCE_INTELLIGENCE/BRANCH_WORKFLOW.md",
+            "MOTION_REFERENCE_INTELLIGENCE/MASTER_MRI_PROMPT.md",
+            "MOTION_REFERENCE_INTELLIGENCE/QUALITY_CONTROL.md",
+        ):
+            with self.subTest(path=relative_path):
+                content = read_repo_file(relative_path)
+                self.assertIn(expected, content)
+                if relative_path != "MOTION_REFERENCE_INTELLIGENCE/README.md":
+                    self.assertNotIn(obsolete, content)
+
     def test_hierarchy_declares_readme_as_navigation_only(self):
         hierarchy = read_repo_file("CORE_SYSTEM/INSTRUCTION_SOURCE_OF_TRUTH.md")
         self.assertIn("10. README.md", hierarchy)
