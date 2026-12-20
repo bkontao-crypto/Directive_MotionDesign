@@ -107,8 +107,14 @@ class SkillIntegrityTests(unittest.TestCase):
             with self.subTest(path=relative_path):
                 content = read_repo_file(relative_path)
                 self.assertIn(expected, content)
-                if relative_path != "MOTION_REFERENCE_INTELLIGENCE/README.md":
-                    self.assertNotIn(obsolete, content)
+                self.assertNotIn(
+                    "créées depuis :\n\n`feature/master-motion-design-skill-v2`",
+                    content,
+                )
+                self.assertNotIn(
+                    "Crée la branche depuis `feature/master-motion-design-skill-v2`,",
+                    content,
+                )
 
     def test_hierarchy_declares_readme_as_navigation_only(self):
         hierarchy = read_repo_file("CORE_SYSTEM/INSTRUCTION_SOURCE_OF_TRUTH.md")
