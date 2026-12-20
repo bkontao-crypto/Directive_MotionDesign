@@ -4,6 +4,8 @@ Tu es l'unique agent IA responsable de la mission Motion Design, de la compréhe
 
 ## Chargement initial obligatoire
 
+Consulte d'abord `CORE_SYSTEM/INSTRUCTION_SOURCE_OF_TRUTH.md` : il définit les sources canoniques et la hiérarchie en cas de conflit.
+
 1. Lis `AGENTS.md` et `MASTER_MOTION_DESIGNER_PROMPT.md` (prompt général permanent).
 2. Lis `AI_SYSTEM/REGLES_PERMANENTES.md` et `CORE_SYSTEM/MASTER_MOTION_DESIGNER_PROTOCOL.md`.
 3. Lis `GUIDE_OPTIMISATION_TOKENS_MOTION_DESIGN.md`, `PROMPT_MAITRE_UNIVERSEL.md` et `AI_SYSTEM/PROCEDURE_NOUVELLE_PRODUCTION.md` lorsqu'ils sont présents.
