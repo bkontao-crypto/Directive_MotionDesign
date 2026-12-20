@@ -81,3 +81,14 @@ Les modifications ont été effectuées uniquement sur `feature/misterdesign-ult
 ## Conclusion
 
 La contradiction entre les trois documents opérationnels est corrigée. Le workflow MRI possède maintenant une base canonique unique, plus récente, et un contrôle automatisable de cohérence. La validation d'exécution et les essais MRI sur média réel restent à réaliser.
+
+
+## État Git après les derniers commits de la Phase 1D
+
+Comparaison effectuée avec `main` après les écritures :
+- Branche de travail : `ee27ce45453a613869e33f106df5110b10f5c185`.
+- `main` : `26a28102f2a63888aa0baf9b1a43869df1165e8c`.
+- État : `diverged`, avec 11 commits en avance et 1 commit en retard.
+- Le commit de `main` manquant est la fusion de la PR #13, antérieure aux ajouts Phase 1C/1D.
+
+La branche n'a pas été rebasée, fusionnée ou synchronisée. La résolution de cette divergence reste une opération distincte à décider avant une future PR.
