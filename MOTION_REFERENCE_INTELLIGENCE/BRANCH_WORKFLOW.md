@@ -2,11 +2,13 @@
 
 ## 1. Branche de base
 
-Toutes les branches d'analyse MRI sont créées depuis :
+Toutes les branches d'analyse MRI sont créées depuis l'unique branche de base canonique :
 
-`feature/master-motion-design-skill-v2`
+`feature/master-motion-designer-evolution`
 
-Cette branche contient les protocoles MRI et la bibliothèque de connaissances de référence. Ne pas utiliser `main` comme branche de travail directe.
+Cette branche est la branche d'évolution de référence du dépôt. Au moment de la consolidation, elle était présente et 44 commits en avance sur l'ancienne branche `feature/master-motion-design-skill-v2`, sans retard ; les documents MRI fondamentaux contrôlés étaient identiques sur les deux branches. La branche historique `feature/master-motion-design-skill-v2` est donc conservée comme repère historique, mais ne doit plus servir de base pour de nouvelles références.
+
+Avant toute création de branche, vérifier à nouveau que la branche canonique existe, est accessible et contient les versions attendues de `AGENTS.md`, `MOTION_REFERENCE_INTELLIGENCE/` et `MODEL_LIBRARY/`. Ne jamais basculer automatiquement vers `main` ou une autre branche si ce contrôle échoue.
 
 Si la branche de base est absente, inaccessible ou ne contient pas la version requise de MRI, arrêter les écritures et demander une décision au propriétaire.
 
