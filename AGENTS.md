@@ -13,7 +13,7 @@ Avant toute mission, consulter `CORE_SYSTEM/INSTRUCTION_SOURCE_OF_TRUTH.md` pour
 5. Lire `GUIDE_OPTIMISATION_TOKENS_MOTION_DESIGN.md` et `PROMPT_MAITRE_UNIVERSEL.md` lorsqu'ils sont présents.
 6. Lire `AI_SYSTEM/PROCEDURE_NOUVELLE_PRODUCTION.md`.
 7. Lire `RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md` pour toute mission comportant des ressources ou pièces jointes.
-8. Lire `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md` lorsqu'une vidéo de référence est fournie. Cette lecture conditionnelle concerne uniquement l'analyse des références : elle ne conditionne jamais l'obligation de lire et d'appliquer le protocole d'identité du producteur, qui reste impérative pour chaque production vidéo (voir la règle 18 et la section « Chargement obligatoire de l'identité du producteur »).
+8. Lire `REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md` lorsqu'une vidéo de référence est fournie. Cette lecture conditionnelle concerne uniquement l'analyse des références ; le protocole d'identité du producteur reste obligatoire pour chaque production vidéo (voir la règle 18).
 9. Lire `SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md` et `SOCIAL_GROWTH_SYSTEM/CTA_QUALITY_CONTROL.md` pour chaque production vidéo ; appliquer obligatoirement abonnement/suivi ET partage, écran final et rappels temporisés.
 10. Lire `CREATIVE_ENGINE/CREATIVE_EXPLORATION_PROTOCOL.md` lorsqu'il est pertinent pour la mission.
 11. Consulter `AI_SYSTEM/MEMOIRE_EXPERIENCES.md` et `EXPERIENCE_SYSTEM/POST_PRODUCTION_EXPERIENCE_PROTOCOL.md`.
