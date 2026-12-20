@@ -37,9 +37,9 @@ Voir [`SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md`](SOCIAL_GROWTH_SYSTEM
 
 Voir [`RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md`](RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md), le [protocole vidéo de référence et identité du producteur](REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md) et le [modèle facultatif d'inventaire](templates/INVENTAIRE_RESSOURCES.md).
 
-### Référence vidéo et signature du producteur
+### Référence vidéo et identité du producteur
 
-Pour chaque vidéo, le portrait réel validé du producteur et le logo Mister Design sont obligatoires. Le portrait doit apparaître de manière visible et soignée au moins une fois ; le logo doit figurer dans l'écran final. Leur mise en scène est conçue spécialement pour le sujet, le style, le rythme et le format de chaque production. Les fichiers personnels restent privés et ne sont pas publiés dans ce dépôt sans autorisation. Une ressource inaccessible bloque la validation finale. Les vidéos de référence servent à analyser les mouvements, le rythme et les principes d'apparition, sans copier les éléments protégés de tiers.
+Les règles de présence du portrait et du logo sont définies dans le [protocole canonique d'identité du producteur](BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md). L'analyse des références et leur traduction créative sont décrites dans le [protocole vidéo de référence](REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md).
 
 ## Skill opérationnel et contrôle d'excellence
 
