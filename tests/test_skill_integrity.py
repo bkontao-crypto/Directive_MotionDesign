@@ -42,11 +42,11 @@ class SkillIntegrityTests(unittest.TestCase):
 
     def test_skill_frontmatter_has_required_metadata(self):
         skill = read_repo_file(".agents/skills/motion-design-master/SKILL.md")
-        match = re.match(r"^---\\s*\\n(.*?)\\n---\\s*\\n", skill, re.S)
+        match = re.match(r"^---\s*\n(.*?)\n---\s*\n", skill, re.S)
         self.assertIsNotNone(match, "YAML frontmatter missing or malformed")
         metadata = match.group(1)
-        self.assertRegex(metadata, r"(?m)^name:\\s*motion-design-master\\s*$")
-        self.assertRegex(metadata, r"(?m)^description:\\s*.+$")
+        self.assertRegex(metadata, r"(?m)^name:\s*motion-design-master\s*$")
+        self.assertRegex(metadata, r"(?m)^description:\s*.+$")
 
     def test_skill_contains_operational_sections(self):
         skill = read_repo_file(".agents/skills/motion-design-master/SKILL.md")
@@ -81,7 +81,7 @@ class SkillIntegrityTests(unittest.TestCase):
         for relative_path in ENTRYPOINTS:
             source = ROOT / relative_path
             content = source.read_text(encoding="utf-8")
-            for target in re.findall(r"!?\\[[^\\]]*\\]\\(([^)]+)\\)", content):
+            for target in re.findall(r"\]\(([^)]+)\)", content):
                 target = target.strip().split("#", 1)[0].split("?", 1)[0]
                 if not target or target.startswith(("https://", "http://", "mailto:", "tel:")):
                     continue
@@ -92,7 +92,7 @@ class SkillIntegrityTests(unittest.TestCase):
     def test_startup_documents_do_not_contain_literal_backslash_n(self):
         for relative_path in ("README.md", "PROMPT_DEMARRAGE_UNIQUE.md"):
             with self.subTest(path=relative_path):
-                self.assertNotIn(r"\\n", read_repo_file(relative_path))
+                self.assertNotIn(r"\n", read_repo_file(relative_path))
 
     def test_hierarchy_declares_readme_as_navigation_only(self):
         hierarchy = read_repo_file("CORE_SYSTEM/INSTRUCTION_SOURCE_OF_TRUTH.md")
