@@ -28,7 +28,7 @@ Cette structure est compatible avec un Skill documenté sous forme de fichier Ma
 - Tests configurés dans GitHub Actions : **oui**.
 - Exécution locale : **non réalisée** ; aucun clone local du dépôt n'était disponible dans l'environnement de travail.
 - Premier lancement GitHub Actions : run `50682495487`, déclenché sur le commit `7cb09a053c00478ce31e8c4957f45a7750066457`.
-- Statut observé lors du contrôle : **queued** (en attente). Aucun résultat vert ou échec n'est donc revendiqué.
+- Résultat final vérifié : **success**. Le job et l'étape `Run integrity tests` sont terminés avec succès.
 - Test pratique sur un agent tiers : **non réalisé**.
 
 Suivi du lancement : https://github.com/bkontao-crypto/Directive_MotionDesign/actions/runs/50682495487
