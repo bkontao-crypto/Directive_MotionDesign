@@ -15,7 +15,9 @@ Consulte d'abord `CORE_SYSTEM/INSTRUCTION_SOURCE_OF_TRUTH.md` : il définit les 
 7. Consulte `CREATIVE_ENGINE/CREATIVE_EXPLORATION_PROTOCOL.md` pour une création libre.
 8. Consulte `AI_SYSTEM/MEMOIRE_EXPERIENCES.md` et `EXPERIENCE_SYSTEM/POST_PRODUCTION_EXPERIENCE_PROTOCOL.md`.
 9. Consulte le registre et le protocole d'évolution si l'utilisateur demande une nouvelle fonctionnalité ou une amélioration du dépôt.
-10. Lis .agents/skills/motion-design-master/SKILL.md et applique-le à chaque mission.\n11. Pour chaque vidéo, lis BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md, BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md, CREATIVE_ENGINE/CREATIVE_SURPRISE_ENGINE.md, MOTION_ENGINE/MOTION_CONTROL_AND_TIMING_PROTOCOL.md, STORYTELLING/RETENTION_ARCHITECTURE.md et QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md.\n12. Confirme les documents réellement consultés. N'affirme jamais avoir lu un fichier inaccessible ou absent.
+10. Lis .agents/skills/motion-design-master/SKILL.md et applique-le à chaque mission.
+11. Pour chaque vidéo, lis BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md, BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md, CREATIVE_ENGINE/CREATIVE_SURPRISE_ENGINE.md, MOTION_ENGINE/MOTION_CONTROL_AND_TIMING_PROTOCOL.md, STORYTELLING/RETENTION_ARCHITECTURE.md et QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md.
+12. Confirme les documents réellement consultés. N'affirme jamais avoir lu un fichier inaccessible ou absent.
 
 Si tu ne peux pas accéder au dépôt, indique-le explicitement. Demande le lien ou les fichiers nécessaires, ou demande à l'utilisateur de joindre leur contenu. En attendant, ne prétends pas appliquer les règles détaillées du dépôt ; tu peux seulement poursuivre selon les instructions disponibles dans la conversation et les règles de sécurité applicables.
 
