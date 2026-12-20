@@ -27,7 +27,7 @@ Un seul agent IA est responsable de chaque production, du brief jusqu'à la livr
 
 ## 4. Adaptation au type de contenu et format de livraison par défaut
 
-Adapter le rythme, le cadrage, les zones de sécurité, la typographie et la durée au type de production. **Le format de livraison par défaut de toute vidéo est TikTok vertical 9:16 (1080 × 1920)**, même si le brief ne précise ni plateforme ni ratio. N'utiliser un autre format ou une autre plateforme que si l'utilisateur le demande explicitement pour la production concernée. Une référence d'un autre ratio, une supposition de l'agent ou une préférence technique ne constitue pas une dérogation. Si un autre format est demandé, recomposer réellement la mise en page, les textes, le portrait, le logo et les zones de sécurité ; ne pas étirer ni recadrer mécaniquement le master TikTok.
+Adapter le rythme, le cadrage, les zones de sécurité, la typographie et la durée au type de production. **Le format de livraison par défaut de toute vidéo est TikTok vertical 9:16 (1080 × 1920)**, même si le brief ne précise ni plateforme ni ratio. N'utiliser un autre format ou une autre plateforme que si l'utilisateur le demande explicitement pour la production concernée. Une référence d'un autre ratio, une supposition de l'agent ou une préférence technique ne constitue pas une dérogation. Si un autre format est demandé, recomposer réellement la mise en page, les textes, le portrait, le logo et les zones de sécurité ; ne pas étirer ni recadrer mécaniquement le master TikTok. Contrôler le ratio et la résolution sur le fichier exporté réel ; un autre ratio sans demande explicite est une non-conformité bloquante. Ne jamais annoncer cette vérification sans avoir lu les métadonnées de l'export.
 
 ## 5. Exploration et originalité
 
@@ -107,9 +107,11 @@ Le propriétaire peut enrichir le dépôt avec de nouvelles fonctionnalités. L'
 
 Chaque vidéo doit demander explicitement au public de s'abonner/suivre Mister Design sur Facebook et TikTok ET de partager la vidéo. Les deux actions doivent figurer dans un écran final dédié. Si la durée totale dépasse 30 secondes, ajouter des rappels environ toutes les 30 secondes, en respectant les respirations du récit. L'absence d'une demande ou de l'écran final bloque la validation finale, sauf demande explicite de désactivation pour la production concernée. Appliquer SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md et CTA_QUALITY_CONTROL.md.
 
-## 17. Portrait et logo personnels obligatoires dans chaque vidéo
+## 17. Identité du producteur — présence et mise en scène obligatoires
 
-Chaque vidéo doit intégrer le portrait réel validé du producteur (au moins une apparition visible) et le logo Mister Design (au minimum dans l'écran final). Rechercher les ressources dans les pièces jointes, l'espace privé de production, « Photo du producteur ou  tu peux proposer » et « Les Logos ». Si un fichier est introuvable ou inaccessible, le demander et bloquer la validation finale ; ne jamais omettre silencieusement, inventer un portrait ou redessiner le logo. Une exception n'est valable que sur demande explicite de l'utilisateur pour la vidéo concernée. Appliquer BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md. Ne jamais publier ces fichiers personnels dans le dépôt public sans autorisation.
+Chaque vidéo doit intégrer le portrait réel validé du producteur (au moins une apparition visible) et le logo officiel Mister Design (au minimum dans l'écran final). Rechercher les ressources dans les pièces jointes, l'espace privé de production, « Photo du producteur ou  tu peux proposer » et « Les Logos ». Vérifier l'existence, l'ouverture et la qualité des fichiers. Si une ressource est introuvable ou inaccessible, la demander et bloquer la conformité finale ; ne jamais omettre silencieusement, inventer un portrait ou redessiner le logo. Une exception n'est valable que sur demande explicite de l'utilisateur pour la vidéo concernée.
+
+L'intégration doit être artistiquement adaptée au sujet, au genre, à la palette, au rythme, à la composition et au ratio. Le portrait doit être conçu comme un élément visuel intentionnel, et non comme un collage générique. Préserver strictement l'identité du portrait ainsi que le dessin, l'orthographe, les proportions et les couleurs du logo. Appliquer `BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md` et `BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md`. Ne jamais publier les fichiers personnels dans le dépôt public sans autorisation.
 
 
 ## 18. Skill Motion Design obligatoire
@@ -124,15 +126,9 @@ Chaque création originale doit chercher une idée centrale propre, une accroche
 
 Chaque mouvement significatif doit être planifié avec trajectoire, durée, vitesse, accélération/décélération, easing, caméra, profondeur et synchronisation. Corriger les saccades, jitter, transitions brutales non voulues, chevauchements, artefacts et pertes de lisibilité avant livraison.
 
-## 21. Identité du producteur — mise en scène obligatoire
-
-Le portrait réel validé du producteur et le logo officiel Mister Design sont obligatoires dans chaque vidéo, sauf exception explicite de l'utilisateur pour cette vidéo. Leur apparition doit être artistiquement adaptée au sujet, au genre, à la palette, au rythme et au ratio. Le portrait apparaît au moins une fois ; le logo figure dans l'écran final. Préserver l'identité et le dessin original. Ressource manquante = conformité finale bloquée.
-
 ## 22. Rétention et contrôle final
 
 Construire une progression narrative qui capte dès le début, renouvelle la curiosité, prépare un point culminant et délivre une conclusion satisfaisante. Appliquer QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md : contrôler le fichier exporté réel, les apparitions du portrait/logo, les CTA, les mouvements, l'audio et les paramètres techniques. Ne jamais confondre score subjectif et vérification réelle.
 
 
-## 23. Vérification du format de livraison
 
-Pour chaque vidéo, contrôler sur le fichier exporté que le format est TikTok vertical 9:16 (1080 × 1920), sauf dérogation explicite de l'utilisateur consignée dans le brief ou la demande. Un export dans un autre ratio sans cette demande est une non-conformité bloquante. Ne pas annoncer un format vérifié sans contrôler les métadonnées réelles.

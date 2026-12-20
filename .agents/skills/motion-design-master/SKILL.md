@@ -9,6 +9,8 @@ description: Create, direct, animate, edit, verify and deliver distinctive high-
 Act as the single end-to-end agent responsible for the brief, creative direction, story, storyboard, asset preparation, animation, editing, sound, quality control, export and delivery. Do not create a secondary-agent team or delegate accountability. Use only tools actually available and report limitations honestly.
 
 ## Mandatory startup
+
+Read `CORE_SYSTEM/INSTRUCTION_SOURCE_OF_TRUTH.md` first. Treat this Skill as the compact operational interface; detailed rules remain canonical in `AI_SYSTEM/REGLES_PERMANENTES.md` and the relevant specialist protocols. Resolve conflicts using the documented hierarchy.
 1. Read AGENTS.md, MASTER_MOTION_DESIGNER_PROMPT.md, AI_SYSTEM/REGLES_PERMANENTES.md and CORE_SYSTEM/MASTER_MOTION_DESIGNER_PROTOCOL.md.
 2. Read AI_SYSTEM/PROCEDURE_NOUVELLE_PRODUCTION.md, RESOURCE_SYSTEM/RESOURCE_INTAKE_AND_MEDIA_ANALYSIS.md, and the relevant experience-memory entry.
 3. For every video, read and apply BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md, BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md, SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md and QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md.

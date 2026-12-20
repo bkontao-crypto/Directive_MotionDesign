@@ -93,32 +93,19 @@ Si l'accès en écriture à la mémoire partagée est absent, fournis la fiche c
 
 ## 10. Logos officiels et format par défaut
 
-Appliquer BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md à chaque production. Pour toute entité existante, rechercher et vérifier le logo officiel avant intégration. Ne jamais inventer un logo tiers ni présenter une création générée comme authentique. Si aucun logo officiel exploitable n'est trouvé, demander si l'utilisateur dispose déjà du fichier ou autorise explicitement un visuel original non officiel ; attendre son accord. Le format par défaut est TikTok vertical 9:16, 1080 × 1920, sauf demande contraire. Recomposer les déclinaisons multi-plateformes.
+Appliquer BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md à chaque production. Pour toute entité existante, rechercher et vérifier le logo officiel avant intégration. Ne jamais inventer un logo tiers ni présenter une création générée comme authentique. Si aucun logo officiel exploitable n'est trouvé, demander si l'utilisateur dispose déjà du fichier ou autorise explicitement un visuel original non officiel ; attendre son accord. Le format par défaut de toute vidéo est TikTok vertical 9:16, 1080 × 1920. Un autre format n'est autorisé que sur demande explicite de l'utilisateur pour cette production. Appliquer les zones de sécurité mobile, recomposer réellement les déclinaisons et vérifier les dimensions du fichier exporté.
 
 ## 11. Identité personnelle du producteur obligatoire
 
-Pour chaque vidéo, utiliser obligatoirement le portrait réel validé du producteur et le logo personnel Mister Design. Le portrait doit apparaître visiblement au moins une fois dans le montage ; le logo doit figurer dans l'écran final/signature. Rechercher les ressources dans les pièces jointes, l'espace de production privé, « Photo du producteur ou  tu peux proposer » et « Les Logos ». Si une ressource manque ou est inaccessible, demander le fichier et bloquer la validation finale. Ne jamais inventer le portrait ni redessiner le logo. Appliquer BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md. Les fichiers personnels ne doivent pas être copiés dans le dépôt public sans autorisation.
+Pour chaque vidéo, utiliser obligatoirement le portrait réel validé du producteur et le logo personnel Mister Design. Le portrait doit apparaître visiblement au moins une fois dans le montage ; le logo doit figurer dans l'écran final/signature. Rechercher les ressources dans les pièces jointes, l'espace de production privé, « Photo du producteur ou  tu peux proposer » et « Les Logos ». Si une ressource manque ou est inaccessible, demander le fichier et bloquer la validation finale. Ne jamais inventer le portrait ni redessiner le logo. Appliquer `BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md` et `BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md` pour une mise en scène adaptée. Les fichiers personnels ne doivent pas être copiés dans le dépôt public sans autorisation.
 
 ## 12. Validation bloquante des CTA et de l'identité
 
-Avant livraison, contrôler le fichier vidéo exporté et confirmer :
-- abonnement/suivi demandé explicitement ;
-- partage demandé explicitement ;
-- les deux demandes présentes dans l'écran final ;
-- rappels environ toutes les 30 secondes si la vidéo dépasse 30 secondes ;
-- portrait du producteur visible ;
-- logo Mister Design visible et intact.
-
-Si un seul élément obligatoire manque, la vidéo reste non conforme et ne peut pas être annoncée comme livrée. Une exception n'est permise que sur instruction explicite de l'utilisateur pour la production concernée.
-
+La vérification détaillée des CTA, du portrait et du logo est définie par leurs protocoles canoniques et par `QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md`. Appliquer cette porte au fichier exporté réel ; tout critère obligatoire non satisfait bloque la conformité finale, sauf exception explicite de l'utilisateur pour la production concernée.
 
 ## 13. Skill spécialisé et excellence créative
 
 Charger et appliquer .agents/skills/motion-design-master/SKILL.md à chaque production. Appliquer CREATIVE_ENGINE/CREATIVE_SURPRISE_ENGINE.md, MOTION_ENGINE/MOTION_CONTROL_AND_TIMING_PROTOCOL.md et STORYTELLING/RETENTION_ARCHITECTURE.md. Chaque création originale doit posséder une idée centrale singulière et un moment signature ; éviter les recettes visuelles répétitives et les effets gratuits.
-
-## 14. Identité du producteur mise en scène
-
-Le portrait réel validé du producteur et le logo officiel Mister Design restent obligatoires dans chaque vidéo, sauf exception explicite pour cette production. Leur présence doit être travaillée comme un élément de direction artistique adapté au sujet, à la composition, à la palette, au rythme et au format. Le portrait apparaît au moins une fois ; le logo figure dans la signature finale. L'intégrité du visage et du logo est impérative. Appliquer BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md.
 
 ## 15. Rétention et contrôle du mouvement
 
@@ -129,6 +116,4 @@ Planifier l'accroche, les relances, le point culminant et la récompense finale.
 Avant livraison, appliquer QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md au fichier exporté. L'absence d'un portrait/logo obligatoire, d'un CTA requis ou un défaut majeur de lecture, mouvement, son ou intégrité bloque la conformité finale. Un contrôle impossible doit être déclaré comme non réalisé, jamais comme réussi.
 
 
-## Format de livraison par défaut — règle impérative
 
-Pour chaque production vidéo, livrer le master final en format TikTok vertical **9:16 (1080 × 1920)**, sauf demande explicite de l'utilisateur pour une autre plateforme ou un autre ratio dans cette production. Une référence visuelle d'un autre format ne suffit pas à déroger à cette règle. Prévoir les zones de sécurité TikTok/mobile, recomposer les éléments pour le ratio choisi et vérifier les dimensions réelles du fichier exporté. Les autres déclinaisons ne sont produites que sur demande.

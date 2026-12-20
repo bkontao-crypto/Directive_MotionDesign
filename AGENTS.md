@@ -2,6 +2,8 @@
 
 Ce dépôt est le référentiel de directives du travail Motion Design. Tout agent IA qui réalise, prépare, révise ou contrôle une production Motion Design dans le cadre d'une mission liée à ce dépôt doit commencer par appliquer ce fichier.
 
+Avant toute mission, consulter `CORE_SYSTEM/INSTRUCTION_SOURCE_OF_TRUTH.md` pour comprendre la hiérarchie des instructions et le rôle des documents. En cas de conflit, appliquer cette hiérarchie sans affaiblir les instructions système, les règles de sécurité ni la demande explicite la plus récente de l'utilisateur.
+
 ## Démarrage obligatoire
 
 1. Lire `MASTER_MOTION_DESIGNER_PROMPT.md` : prompt général permanent à appliquer sans demander à l'utilisateur de le recopier.
