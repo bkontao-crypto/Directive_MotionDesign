@@ -119,6 +119,19 @@ class SkillIntegrityTests(unittest.TestCase):
                     r"(?im)(?:créée|créer|crée|base de travail)[^\n]{0,120}feature/master-motion-design-skill-v2",
                 )
 
+    def test_readme_points_to_canonical_rules_without_repeating_them(self):
+        readme = read_repo_file("README.md")
+        self.assertNotIn("## Exigences obligatoires à chaque production vidéo", readme)
+        self.assertNotIn("## Social Growth System — règle générale", readme)
+        self.assertIn("SOCIAL_CTA_MASTER_PROTOCOL.md", readme)
+        self.assertIn("PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md", readme)
+
+    def test_reference_protocol_defers_identity_and_delivery_rules(self):
+        reference = read_repo_file("REFERENCE_SYSTEM/REFERENCE_VIDEO_AND_PRODUCER_IDENTITY_PROTOCOL.md")
+        self.assertNotIn("Cette capacité est facultative", reference)
+        self.assertIn("PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md", reference)
+        self.assertIn("OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md", reference)
+
     def test_hierarchy_declares_readme_as_navigation_only(self):
         hierarchy = read_repo_file("CORE_SYSTEM/INSTRUCTION_SOURCE_OF_TRUTH.md")
         self.assertIn("10. README.md", hierarchy)
