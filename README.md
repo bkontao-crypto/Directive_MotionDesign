@@ -138,13 +138,6 @@ Chaque référence dispose de sa branche `Video_reference_DDMMYYYY_HHhMM`, cré�
 
 La bibliothèque conserve uniquement des rapports Markdown et des fiches techniques. Aucune vidéo, image, capture ou image-clé de référence n'est stockée dans le dépôt. Tous les agents peuvent consulter les rapports pertinents, et les techniques utiles sont proposées dans la bibliothèque commune au sein de la branche de référence.
 
-## Exigences obligatoires à chaque production vidéo
+## Protocoles obligatoires de production
 
-Le Social Growth System impose un CTA final demandant explicitement les deux actions : **s'abonner/suivre Mister Design sur Facebook et TikTok ET partager la vidéo**. Les deux demandes doivent apparaître sur un écran final dédié. Pour les vidéos de plus de 30 secondes, ajouter des rappels environ toutes les 30 secondes. Une absence bloque la validation finale, sauf demande explicite de désactivation par le propriétaire pour la vidéo concernée.
-
-Le portrait réel validé du producteur et le logo personnel Mister Design sont également obligatoires dans chaque vidéo : le portrait apparaît visiblement au moins une fois et le logo figure dans l'écran final. L'agent doit rechercher les fichiers dans les pièces jointes, l'espace privé de production et les dossiers personnels dédiés. Si un fichier est inaccessible, il le demande et bloque la validation finale au lieu de l'omettre. Les fichiers personnels ne sont pas publiés dans ce dépôt public sans autorisation.
-
-Protocoles de référence :
-- SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md
-- SOCIAL_GROWTH_SYSTEM/CTA_QUALITY_CONTROL.md
-- BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md
+Les exigences détaillées et leurs contrôles doivent être lus dans leurs sources canoniques : [Social Growth](SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md), [identité du producteur](BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md) et [validation des exports](QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md).
