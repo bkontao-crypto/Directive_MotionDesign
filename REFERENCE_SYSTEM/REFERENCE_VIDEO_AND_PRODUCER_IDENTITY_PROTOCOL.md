@@ -2,7 +2,7 @@
 
 ## Objectif
 
-Permettre à l'utilisateur de fournir une vidéo de référence, son portrait et son logo afin que le producteur puisse devenir un fil conducteur visuel de la création. Cette capacité est facultative et s'applique uniquement lorsque les ressources sont fournies et que l'utilisateur souhaite leur intégration.
+Définir l'analyse d'une vidéo de référence et les principes de sa traduction créative. L'intégration du portrait et du logo du producteur dans une production vidéo reste régie par le protocole obligatoire `BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md` ; elle n'est pas rendue facultative par le fait qu'une référence soit fournie.
 
 ## 1. Inventaire et analyse de la référence
 
@@ -59,11 +59,11 @@ Pour une vidéo courte, privilégier une progression narrative : indice visuel d
 
 ## 6. Ratios et déclinaisons
 
-- choisir le ratio principal à partir de la plateforme cible et de la référence fournie ;
-- formats courants : vertical 9:16, horizontal 16:9, carré 1:1 et portrait 4:5 ;
-- si une référence est verticale mais que le brief demande un master horizontal, concevoir une composition dédiée plutôt que recadrer aveuglément ;
-- pour plusieurs ratios, prévoir des recompositions, marges de sécurité et repositionnements des titres, du portrait et du logo ;
-- confirmer le ratio uniquement lorsqu'il est réellement bloquant ; sinon adopter une hypothèse et la signaler.
+- relever le ratio de la référence pour décrire sa composition, ses cadrages et ses choix visuels ;
+- ne pas déduire le format de livraison final du seul ratio de la référence ;
+- appliquer le format par défaut défini dans `BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md` ;
+- si l'utilisateur demande explicitement un autre ratio pour cette production, concevoir une composition dédiée et repositionner les titres, le portrait et le logo ;
+- pour plusieurs ratios, ne produire des déclinaisons que si elles sont demandées.
 
 ## 7. Signature du producteur
 
@@ -91,15 +91,15 @@ Documenter dans le retour d'expérience les techniques réellement utilisées, l
 
 Avant d'intégrer un logo visible dans la vidéo de référence ou demandé dans le brief, appliquer BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md. Ne jamais copier automatiquement le logo d'un tiers depuis une référence ni en générer une imitation. Rechercher une version officielle et documenter sa provenance. Si elle est introuvable, demander si l'utilisateur possède le fichier ou autorise un visuel original non officiel ; attendre un accord explicite.
 
-## 10. Format par défaut
+## 10. Format de livraison
 
-Le master final de toute vidéo doit être livré en vertical TikTok 9:16, 1080 × 1920 par défaut, même si la référence est horizontale, carrée ou portrait. Un autre format ne peut être utilisé que si l'utilisateur le demande explicitement pour cette production. Si la fidélité à une référence nécessite réellement un autre ratio, expliquer le compromis et demander une consigne explicite ; ne pas changer le format de sa propre initiative. Les autres déclinaisons ne sont créées que sur demande.
+Le format de livraison n'est pas défini par ce protocole de référence. Appliquer exclusivement `BRAND_ASSET_SYSTEM/OFFICIAL_LOGO_AND_DEFAULT_FORMAT_PROTOCOL.md` pour le ratio, la résolution et les éventuelles dérogations.
 
 
 ## Analyse de référence destinée à une reconstruction future
 
 Lorsque la finalité de la référence est de créer un guide réutilisable pour de futurs agents, appliquer `MOTION_REFERENCE_INTELLIGENCE/README.md` et ses protocoles. MRI produit un rapport Markdown durable, pas une vidéo finale. La référence originale et ses dérivés ne sont pas archivés dans le dépôt. Le degré de fidélité, les droits, les observations, les estimations et les inconnues doivent être documentés. La règle de branche par référence et l'absence de fusion automatique sont définies dans `MOTION_REFERENCE_INTELLIGENCE/BRANCH_WORKFLOW.md`.
 
-## 11. Règle obligatoire pour le portrait et le logo du propriétaire
+## 11. Identité du producteur
 
-Pour toute production vidéo, l'intégration du portrait validé du producteur et du logo Mister Design n'est pas facultative. Appliquer BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md : portrait visible au moins une fois, logo présent dans l'écran final, vérification des fichiers réellement accessibles et blocage de la validation finale si l'un des deux manque. Les indications précédentes relatives à l'utilisation « lorsque l'utilisateur le souhaite » concernent uniquement le traitement créatif d'une référence particulière ; elles ne désactivent pas cette règle permanente. Seule une demande explicite de l'utilisateur pour une vidéo précise peut autoriser une exception.
+Les exigences obligatoires de présence du portrait et du logo, les ressources autorisées, les exceptions et les critères bloquants sont définis exclusivement dans `BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md`. Ce document de référence ne crée aucune exception à ce protocole.
