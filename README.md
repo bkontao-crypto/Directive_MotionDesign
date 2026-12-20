@@ -97,7 +97,7 @@ Le dépôt peut être enrichi par son propriétaire avec de nouvelles fonctionna
 
 ## Signature de production
 
-La signature de production par défaut est exactement **Mister Design**. Aucun numéro, chiffre, code, identifiant ou coordonnée ne doit y être ajouté. Toute variante ou tout ajout de numéro nécessite une demande explicite de l'utilisateur pour la production concernée.
+La signature et les règles d'identité de marque sont définies dans les [règles permanentes](AI_SYSTEM/REGLES_PERMANENTES.md) et les protocoles de marque associés.
 
 ## Limites techniques
 
