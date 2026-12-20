@@ -29,6 +29,13 @@ REQUIRED_FILES = [
     "SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md",
     "SOCIAL_GROWTH_SYSTEM/CTA_QUALITY_CONTROL.md",
     "QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md",
+    "MOTION_REFERENCE_INTELLIGENCE/README.md",
+    "MOTION_REFERENCE_INTELLIGENCE/MASTER_MRI_PROMPT.md",
+    "MOTION_REFERENCE_INTELLIGENCE/ANALYSIS_PROTOCOL.md",
+    "MOTION_REFERENCE_INTELLIGENCE/RECONSTRUCTION_REPORT_STANDARD.md",
+    "MOTION_REFERENCE_INTELLIGENCE/BRANCH_WORKFLOW.md",
+    "MOTION_REFERENCE_INTELLIGENCE/KNOWLEDGE_LIBRARY_PROTOCOL.md",
+    "MOTION_REFERENCE_INTELLIGENCE/QUALITY_CONTROL.md",
 ]
 
 def read_repo_file(relative_path):
@@ -96,7 +103,6 @@ class SkillIntegrityTests(unittest.TestCase):
 
     def test_mri_uses_one_canonical_base_branch(self):
         expected = "feature/master-motion-designer-evolution"
-        obsolete = "feature/master-motion-design-skill-v2"
         for relative_path in (
             "AGENTS.md",
             "MOTION_REFERENCE_INTELLIGENCE/README.md",
