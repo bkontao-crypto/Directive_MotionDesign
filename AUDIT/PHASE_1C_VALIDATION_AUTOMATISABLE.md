@@ -57,3 +57,15 @@ Aucun test d'intégration sur un agent IA externe, aucun rendu vidéo et aucune 
 ## Conclusion
 
 La Phase 1C ajoute une base de validation locale sans dépendance externe et documente explicitement le point MRI qui exige un audit séparé. La validation d'exécution reste à faire dans un environnement disposant du dépôt cloné.
+
+
+## État Git après enregistrement de la Phase 1C
+
+Comparaison vérifiée après les commits de cette phase :
+- `main` : `26a28102f2a63888aa0baf9b1a43869df1165e8c`.
+- Branche de travail : `fc80bff4b7323afb1d7266d701157db30b87637c`.
+- La branche contient 3 commits propres à la Phase 1C et est en retard d'un commit de fusion par rapport à `main` (`ahead_by: 3`, `behind_by: 1`, statut `diverged`).
+
+GitHub indique que la PR #13 a été fusionnée dans `main` par le compte propriétaire le 20 décembre 2026 à 21:14 UTC. Cette fusion est intervenue avant les commits de la Phase 1C ; elle n'a pas été effectuée par les opérations de cette phase. Les deux fichiers de Phase 1C restent sur la branche de travail et ne sont pas encore dans `main`.
+
+Aucune synchronisation, fusion ou nouvelle PR n'a été tentée après cette constatation. La divergence doit être résolue explicitement avant une future proposition de PR ; ne pas réécrire l'historique ni fusionner automatiquement.
