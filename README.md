@@ -76,11 +76,9 @@ Consulter [`CORE_SYSTEM/INSTRUCTION_SOURCE_OF_TRUTH.md`](CORE_SYSTEM/INSTRUCTION
 - [`GUIDE_OPTIMISATION_TOKENS_MOTION_DESIGN.md`](GUIDE_OPTIMISATION_TOKENS_MOTION_DESIGN.md) — méthode et optimisation.
 - [`templates/BRIEF_PROJET.md`](templates/BRIEF_PROJET.md) — modèle de brief facultatif.
 
-## Social Growth System — règle générale
+## Social Growth System
 
-Chaque vidéo comprend automatiquement un appel final à suivre/s'abonner à Mister Design sur Facebook et TikTok. Si la durée totale dépasse 30 secondes, des rappels intermédiaires sont prévus à intervalles d'environ 30 secondes, avec adaptation aux respirations du récit. La règle n'est désactivée que si l'utilisateur le demande explicitement pour cette production. Le système ne fabrique jamais de faux identifiants, liens ou QR codes. Les CTA sont storyboardés et inclus dans la durée totale du master.
-
-Les protocoles sont dans `SOCIAL_GROWTH_SYSTEM/` : protocole maître, timing, bibliothèque de textes, animation/branding, configuration des comptes et contrôle qualité.
+Les règles de CTA, leur intégration au storyboard et leur contrôle sont définis dans le [protocole maître Social Growth](SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md) et son [contrôle qualité](SOCIAL_GROWTH_SYSTEM/CTA_QUALITY_CONTROL.md).
 
 ## Cycle d'une production
 
