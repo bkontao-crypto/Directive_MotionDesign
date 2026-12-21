@@ -4,7 +4,7 @@
 - Ajout de la règle 31 dans `AGENTS.md` : ce document n'est lu que lorsqu'une mission en a besoin.
 - Ajout de `CLAUDE.md`, qui importe `AGENTS.md` pour Claude Code.
 - Ajout de la capacité F-026 au registre.
-- **Statut :** documenté sur `feature/boite-a-outils-motion-design` ; liens, commandes, licences et outils non testés ; non fusionné dans `main`.
+- **Statut :** fusion dans `main` autorisée par le propriétaire ; liens, commandes, licences et outils non testés.
 
 ## 2026-12-17 — Signature de production unifiée « Mister Design »
 
