@@ -1,3 +1,11 @@
+## 2026-12-21 — Boîte à outils motion design (lecture au besoin)
+
+- Ajout de `RESOURCE_SYSTEM/BOITE_A_OUTILS_MOTION_DESIGN.md`, à partir du document fourni par le propriétaire.
+- Ajout de la règle 31 dans `AGENTS.md` : ce document n'est lu que lorsqu'une mission en a besoin.
+- Ajout de `CLAUDE.md`, qui importe `AGENTS.md` pour Claude Code.
+- Ajout de la capacité F-026 au registre.
+- **Statut :** fusion dans `main` autorisée par le propriétaire ; liens, commandes, licences et outils non testés.
+
 ## 2026-12-17 — Signature de production unifiée « Mister Design »
 
 - Standardisation de la signature par défaut sous la forme exacte **Mister Design**.

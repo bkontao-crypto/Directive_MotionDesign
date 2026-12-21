@@ -85,3 +85,10 @@ Ajouter ici uniquement les propositions réellement formulées. Ne pas inventer 
 | ID | Capacité | Source | Statut |
 |---|---|---|---|
 | F-025 | Signature de production standardisée sous la forme exacte « Mister Design », sans numéro ni coordonnée ajoutés sans demande explicite ; règle propagée dans les points d'entrée et protocoles | `AGENTS.md`, `AI_SYSTEM/REGLES_PERMANENTES.md`, `CORE_SYSTEM/MASTER_MOTION_DESIGNER_PROTOCOL.md`, prompts et protocoles de référence | Documenté — cohérence textuelle vérifiée ; essais de production à poursuivre |
+
+
+## Capacité ajoutée — boîte à outils motion design
+
+| ID | Capacité | Source | Statut |
+|---|---|---|---|
+| F-026 | Catalogue d'outils (effets, sons, médias libres, voix off, analyse musicale, animation, 3D, vidéo) consulté au besoin, avec suivi des licences et crédits | `RESOURCE_SYSTEM/BOITE_A_OUTILS_MOTION_DESIGN.md`, `AGENTS.md` | Documenté — tests pratiques à réaliser |

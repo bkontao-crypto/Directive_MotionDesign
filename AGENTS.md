@@ -82,3 +82,7 @@ Pour chaque production vidéo, lire BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATO
 28. Pour chaque vidéo, lire CREATIVE_ENGINE/CREATIVE_SURPRISE_ENGINE.md, MOTION_ENGINE/MOTION_CONTROL_AND_TIMING_PROTOCOL.md, STORYTELLING/RETENTION_ARCHITECTURE.md et QUALITY_SYSTEM/EXPORT_VERIFICATION_GATE.md.
 29. Pour chaque vidéo, lire BRAND_ASSET_SYSTEM/PRODUCER_BRAND_CINEMATIC_INTEGRATION.md en plus du protocole obligatoire du portrait et du logo. Le portrait et le logo doivent être mis en scène avec une intention créative adaptée au sujet, et non ajoutés comme des éléments génériques.
 30. La conformité finale est bloquée si le portrait réel validé, le logo officiel, les CTA ou les contrôles techniques obligatoires manquent. Aucune note globale ne peut masquer un échec bloquant.
+
+## Boîte à outils motion design — lecture au besoin
+
+31. Lorsqu'une mission a besoin d'effets visuels, de sons ou bruitages, de médias sous licence libre, de voix off, d'analyse musicale, d'animation, de 3D ou de gabarits vidéo, lire `RESOURCE_SYSTEM/BOITE_A_OUTILS_MOTION_DESIGN.md` avant d'écrire l'élément à la main. Ne pas le charger pour les autres missions. Les règles de ce dépôt priment sur ce document.
