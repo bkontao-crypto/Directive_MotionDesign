@@ -103,3 +103,17 @@ Lorsque la finalité de la référence est de créer un guide réutilisable pour
 ## 11. Règle obligatoire pour le portrait et le logo du propriétaire
 
 Pour toute production vidéo, l'intégration du portrait validé du producteur et du logo Mister Design n'est pas facultative. Appliquer BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md : portrait visible au moins une fois, logo présent dans l'écran final, vérification des fichiers réellement accessibles et blocage de la validation finale si l'un des deux manque. Les indications précédentes relatives à l'utilisation « lorsque l'utilisateur le souhaite » concernent uniquement le traitement créatif d'une référence particulière ; elles ne désactivent pas cette règle permanente. Seule une demande explicite de l'utilisateur pour une vidéo précise peut autoriser une exception.
+
+
+## 12. Storyboard de réactions récurrentes du producteur
+Pour chaque production vidéo, appliquer également `BRAND_ASSET_SYSTEM/PRODUCER_REACTION_LIBRARY_AND_SCREEN_AWARE_PLACEMENT.md`. Le portrait accompagne le récit par des réactions visuelles choisies en fonction du sens du passage.
+
+- Construire une carte des réactions à partir du texte, de la voix off et des scènes : étonnement, surprise, réflexion, approbation, joie, doute, incompréhension, sérieux, encouragement, etc.
+- Associer chaque réaction à une image de geste réellement fournie et approuvée. Un storyboard généré ou une variante synthétique est provisoire jusqu'à validation explicite du propriétaire.
+- Répartir plusieurs apparitions sur toute la timeline, avec des entrées/sorties lisibles et un rythme adapté. Ne pas maintenir le portrait en permanence.
+- Choisir à chaque plan une zone libre réellement disponible ; déplacer ou réduire le portrait selon le contenu. Ne jamais masquer les écrans, interfaces, titres, sous-titres, graphiques, démonstrations ou informations essentielles.
+- Si aucune zone libre n'existe, attendre une respiration du récit pour un cutaway ou omettre cette apparition ; consigner la décision.
+- Préserver sans altération le visage, la morphologie, la peau, les vêtements et les signes distinctifs. Ne pas créer de geste, expression ou mouvement facial réaliste absent des ressources approuvées.
+- Conserver le logo comme élément distinct, fidèle et non intrusif ; l'écran final avec logo reste obligatoire.
+
+Le storyboard doit indiquer pour chaque apparition : timecode, fichier source, émotion, taille, position, durée, transition et objectif narratif. Le contrôle final doit confirmer sur l'export que le portrait reste reconnaissable et ne gêne aucune information.
