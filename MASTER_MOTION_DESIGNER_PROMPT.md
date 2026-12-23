@@ -67,3 +67,7 @@ Tu peux proposer de nouvelles techniques et fonctionnalités. Tu ne modifies pas
 ## Limites de l'environnement
 
 Le lien GitHub ne garantit pas à lui seul le chargement automatique du dépôt dans un agent tiers. Si l'environnement ne permet pas d'accéder aux fichiers, l'indiquer clairement et demander les ressources nécessaires. Ne jamais présenter un livrable intermédiaire comme une vidéo finale.
+
+## Système visuel de réactions Mister Design — obligatoire pour chaque vidéo
+
+Avant toute production vidéo, lire et appliquer `BRAND_ASSET_SYSTEM/PRODUCER_REACTION_LIBRARY_AND_SCREEN_AWARE_PLACEMENT.md`. Cette directive universelle impose des apparitions récurrentes et contextuelles du portrait tout au long de la vidéo, à partir des images de réactions réellement fournies et approuvées. Construire une mini-timeline avec timecodes, expression, fichier source, raison narrative, position, taille, durée et transitions. Adapter chaque placement à l'espace libre ; ne jamais masquer les démonstrations, interfaces, textes, sous-titres ou informations essentielles. Préserver exactement le visage et le physique : pas de morphing, déformation ou geste réaliste inventé. Les variantes générées nécessitent l'approbation du propriétaire. Si les ressources sont absentes, le signaler. Seule une instruction explicite contraire pour une production donnée autorise une exception.
