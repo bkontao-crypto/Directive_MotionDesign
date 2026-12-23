@@ -150,3 +150,10 @@ Protocoles de référence :
 - SOCIAL_GROWTH_SYSTEM/SOCIAL_CTA_MASTER_PROTOCOL.md
 - SOCIAL_GROWTH_SYSTEM/CTA_QUALITY_CONTROL.md
 - BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATORY_PROTOCOL.md
+
+
+## Système visuel permanent de réactions Mister Design
+
+**Règle obligatoire pour toutes les prochaines productions vidéo :** le portrait de Mister Design intervient de manière récurrente et contextuelle pendant toute la vidéo, selon les réactions authentiques disponibles et sans masquer les informations à l'écran. L'agent doit lire le [protocole permanent de réactions du producteur](BRAND_ASSET_SYSTEM/PRODUCER_REACTION_LIBRARY_AND_SCREEN_AWARE_PLACEMENT.md) avant chaque production vidéo et en vérifier l'application sur l'export final. Seule une demande explicite contraire pour une production précise permet une exception.
+
+**Lien direct à transmettre aux agents IA :** [Charger la directive permanente Mister Design](https://github.com/bkontao-crypto/Directive_MotionDesign/blob/main/BRAND_ASSET_SYSTEM/PRODUCER_REACTION_LIBRARY_AND_SCREEN_AWARE_PLACEMENT.md). Pour charger l'ensemble du système, commencer par [AGENTS.md](https://github.com/bkontao-crypto/Directive_MotionDesign/blob/main/AGENTS.md).
