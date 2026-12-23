@@ -132,3 +132,8 @@ Construire une progression narrative qui capte dès le début, renouvelle la cur
 
 
 
+
+
+## 13. Système visuel permanent de réactions Mister Design
+
+Pour toute production vidéo, appliquer obligatoirement le protocole canonique `BRAND_ASSET_SYSTEM/PRODUCER_REACTION_LIBRARY_AND_SCREEN_AWARE_PLACEMENT.md`. Le portrait du producteur doit revenir à plusieurs moments narrativement pertinents, avec les réactions authentiques disponibles dans sa bibliothèque approuvée. Le storyboard indique les timecodes, les fichiers, les expressions, les raisons, les positions, les tailles, les durées et les transitions. Adapter le placement à chaque plan et ne jamais masquer les écrans, interfaces, textes, sous-titres, graphiques ou informations essentielles. Préserver intégralement le visage et la morphologie ; aucun morphing, aucune déformation ni geste réaliste inventé. Les variantes générées restent non approuvées jusqu'à validation explicite. Si les ressources manquent, le signaler au lieu d'inventer. Cette règle ne peut être suspendue que par une demande explicite pour la production concernée.
