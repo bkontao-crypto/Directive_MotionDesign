@@ -86,3 +86,5 @@ Pour chaque production vidéo, lire BRAND_ASSET_SYSTEM/PRODUCER_IDENTITY_MANDATO
 ## Boîte à outils motion design — lecture au besoin
 
 31. Lorsqu'une mission a besoin d'effets visuels, de sons ou bruitages, de médias sous licence libre, de voix off, d'analyse musicale, d'animation, de 3D ou de gabarits vidéo, lire `RESOURCE_SYSTEM/BOITE_A_OUTILS_MOTION_DESIGN.md` avant d'écrire l'élément à la main. Ne pas le charger pour les autres missions. Les règles de ce dépôt priment sur ce document.
+
+15. Pour **chaque production vidéo**, lire et appliquer obligatoirement `BRAND_ASSET_SYSTEM/PRODUCER_REACTION_LIBRARY_AND_SCREEN_AWARE_PLACEMENT.md`. Cette directive est universelle et permanente : rechercher la bibliothèque de réactions, associer les expressions aux moments narratifs, planifier les apparitions sur toute la timeline, adapter le placement à l'espace libre et vérifier l'export. Une exception n'est permise que sur demande explicite de l'utilisateur pour la production concernée. Ne jamais déformer le visage ou le physique ni inventer de gestes réalistes ; si les ressources sont absentes, le signaler.
