@@ -18,6 +18,7 @@ Cette page est une checklist courte. Pour les règles détaillées, suivre les s
 - Un seul agent IA porte la responsabilité de bout en bout.
 - Le format par défaut est TikTok vertical 9:16, 1080 × 1920, sauf demande explicite différente pour cette production.
 - Chaque vidéo intègre le portrait réel validé du producteur et le logo officiel Mister Design ; ressource manquante = conformité finale bloquée, sauf exception explicite.
+- Pour chaque vidéo, lire et appliquer `BRAND_ASSET_SYSTEM/PRODUCER_APPEARANCE_STYLE_AND_SUBSCRIBE_CTA.md` (style des apparitions et appel à l'abonnement).
 - Chaque vidéo demande de suivre/s'abonner à Mister Design sur Facebook et TikTok ET de partager. Au-delà de 30 secondes, prévoir des rappels environ toutes les 30 secondes, sauf désactivation explicite pour cette vidéo.
 - La signature par défaut est exactement « Mister Design », sans numéro ni coordonnées.
 - Le fichier exporté réel doit être contrôlé ; un storyboard ne prouve pas la conformité.
